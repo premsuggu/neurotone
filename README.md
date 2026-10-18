@@ -58,7 +58,9 @@ neurotone/
 │       └── pd/                   # Segmented Parkinson's Disease data
 ├── docs/
 │   ├── project_context.md        # Comprehensive milestone & context retention log
-│   └── report.pdf                # Formal 4-page executive, clinical, and technical report
+│   ├── report.pdf                # Formal 4-page executive, clinical, and technical report
+│   ├── research_publication.md   # Peer-reviewed style academic research paper manuscript
+│   └── research_publication.pdf  # Publication-grade academic PDF (with embedded figures & tables)
 ├── src/
 │   ├── __init__.py               # Core source package marker
 │   ├── setup_dirs.py             # Pathlib-based directory integrity verification
@@ -69,6 +71,7 @@ neurotone/
 │   ├── train_xgb.py              # Champion XGBoost training with imbalance reweighting
 │   ├── predict_risk.py           # Continuous probability scoring & 3-tier clinical triage engine
 │   ├── generate_report.py        # Automated ReportLab formal PDF generation engine
+│   ├── generate_publication_pdf.py# Academic journal research paper PDF compiler
 │   └── plotter/
 │       ├── __init__.py           # Plotter package marker
 │       ├── feature_mapping.py    # Clinical feature name mapping dictionary (CLINICAL_NAMES)
@@ -170,6 +173,9 @@ python src/plotter/plot_05_boxplots.py
 
 # 8. Compile the formal PDF report
 python src/generate_report.py
+
+# 9. Compile the academic peer-reviewed research publication PDF
+python src/generate_publication_pdf.py
 ```
 
 ---

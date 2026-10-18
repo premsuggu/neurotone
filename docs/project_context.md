@@ -19,11 +19,17 @@ A smartphone-based screening tool for Parkinson's Disease using voice acoustics 
   - `train_xgb.py`
   - `predict_risk.py`
   - `generate_report.py`
+  - `generate_publication_pdf.py`
   - `plotter/`
 - `requirements.txt`
+- `docs/`
+  - `project_context.md`
+  - `report.pdf`
+  - `research_publication.md`
+  - `research_publication.pdf`
 
 ## Current Status
-Phase 3.5: Continuous Probability Risk Scoring & 3-Tier Clinical Stratification Implemented (`src/predict_risk.py`). All 5 Visual Pitch Assets Completed. Comprehensive Project Report updated and compiled to `docs/report.pdf`.
+Phase 3.5: Continuous Probability Risk Scoring & 3-Tier Clinical Stratification Implemented (`src/predict_risk.py`). All 5 Visual Pitch Assets Completed. Peer-Reviewed Style Academic Research Publication compiled to `docs/research_publication.pdf` and `docs/research_publication.md`.
 
 ## Data Insights
 - **UCI Parkinson's Dataset**: 

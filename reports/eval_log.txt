@@ -1,0 +1,42 @@
+IPVS /a/: 99 rec, 47 subj | phone: 81 rec
+IPVS age (PD vs EHC): {'EHC': 49.9, 'PD': 50.0} | female frac: {'EHC': 0.55, 'PD': 0.31}
+phone age (PD vs HC): {'HC': 47.7, 'PD': 66.5} | female frac: {'HC': 0.61, 'PD': 0.48}
+within-IPVS core               logreg  rec AUC 0.914  subj AUC 0.927 [0.84,0.99]
+within-IPVS core               rf      rec AUC 0.890  subj AUC 0.915 [0.83,0.99]
+within-IPVS core               xgb     rec AUC 0.886  subj AUC 0.900 [0.80,0.98]
+within-IPVS core+nonlin        logreg  rec AUC 0.959  subj AUC 0.959 [0.88,1.00]
+within-IPVS core+nonlin        rf      rec AUC 0.953  subj AUC 0.959 [0.91,1.00]
+within-IPVS core+nonlin        xgb     rec AUC 0.925  subj AUC 0.918 [0.83,0.99]
+within-IPVS core+nonlin+mfcc   logreg  rec AUC 0.951  subj AUC 0.954 [0.86,1.00]
+within-IPVS core+nonlin+mfcc   rf      rec AUC 0.944  subj AUC 0.951 [0.90,0.99]
+within-IPVS core+nonlin+mfcc   xgb     rec AUC 0.907  subj AUC 0.899 [0.81,0.99]
+ipvs->phone  core               logreg  AUC 0.453
+phone->ipvs  core               logreg  AUC 0.319
+ipvs->phone  core               rf      AUC 0.434
+phone->ipvs  core               rf      AUC 0.374
+ipvs->phone  core               xgb     AUC 0.455
+phone->ipvs  core               xgb     AUC 0.383
+ipvs->phone  core+nonlin        logreg  AUC 0.485
+phone->ipvs  core+nonlin        logreg  AUC 0.235
+ipvs->phone  core+nonlin        rf      AUC 0.437
+phone->ipvs  core+nonlin        rf      AUC 0.341
+ipvs->phone  core+nonlin        xgb     AUC 0.494
+phone->ipvs  core+nonlin        xgb     AUC 0.327
+ipvs->phone  core+nonlin+mfcc   logreg  AUC 0.446
+phone->ipvs  core+nonlin+mfcc   logreg  AUC 0.310
+ipvs->phone  core+nonlin+mfcc   rf      AUC 0.292
+phone->ipvs  core+nonlin+mfcc   rf      AUC 0.176
+ipvs->phone  core+nonlin+mfcc   xgb     AUC 0.387
+phone->ipvs  core+nonlin+mfcc   xgb     AUC 0.214
+CONTROL age+sex                          logreg  rec AUC 0.531  subj AUC 0.504
+CONTROL age+sex                          rf      rec AUC 0.573  subj AUC 0.565
+CONTROL channel(sr,rms,noise_floor,snr)  logreg  rec AUC 0.873  subj AUC 0.907
+CONTROL channel(sr,rms,noise_floor,snr)  rf      rec AUC 0.931  subj AUC 0.965
+CONTROL noise_floor_only                 logreg  rec AUC 0.691  subj AUC 0.647
+CONTROL noise_floor_only                 rf      rec AUC 0.835  subj AUC 0.888
+MATCHED subset (noise floor -70..-30 dB): 58 rec, {'EHC': 22, 'PD': 16} subjects
+MATCHED channel(sr,rms,noise_floor,snr)  logreg  rec AUC 0.843  subj AUC 0.802
+MATCHED channel(sr,rms,noise_floor,snr)  rf      rec AUC 0.854  subj AUC 0.844
+MATCHED voice core+nonlin                logreg  rec AUC 0.934  subj AUC 0.940
+MATCHED voice core+nonlin                rf      rec AUC 0.914  subj AUC 0.926
+CONTROL phone: age-only AUC (higher age -> PD) = 0.859

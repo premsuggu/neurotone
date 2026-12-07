@@ -28,3 +28,12 @@ Thumbs.db
 
 # Large temporary archives (optional)
 *.zip
+
+# Large raw datasets
+data/raw/italian_dataset/
+data/raw/figshare_*/
+data/raw/uci_speech_multi/
+*.part
+
+# demo video scratch
+app/demo/_work/

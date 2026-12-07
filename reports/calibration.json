@@ -1,0 +1,18 @@
+{
+  "low": 0.69,
+  "high": 0.74,
+  "brier_raw": 0.06819551632810869,
+  "brier_platt": 0.06755079345245256,
+  "tier_vs_truth": {
+    "PD": {
+      "ELEVATED": 20,
+      "LOW": 2,
+      "MODERATE": 3
+    },
+    "healthy": {
+      "ELEVATED": 1,
+      "LOW": 21,
+      "MODERATE": 0
+    }
+  }
+}

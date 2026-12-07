@@ -1,0 +1,913 @@
+dataset,group,label,task,vowel,subject_id,age,sex,session,path,md5
+ipvs,YHC,0,B1,,ipvs|YHC|alberto r|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Alberto R\B1LBULCAAS94M100120171015.wav,72b7c9bd71f4b1679b32db119f254e76
+ipvs,YHC,0,B2,,ipvs|YHC|alberto r|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Alberto R\B2LBULCAAS94M100120171015.wav,7a05fcaa65bd40c18d052c24fcd3ed22
+ipvs,YHC,0,PR1,,ipvs|YHC|alberto r|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Alberto R\PR1LBULCAAS94M100120171015..wav,b4146f1fb714abbc771e4be7f49a16e4
+ipvs,YHC,0,B1,,ipvs|YHC|alessandro m|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Alessandro M\B1AMULCAAS94M100120171016.wav,cc9c0449942934fe215076919f3e932b
+ipvs,YHC,0,B2,,ipvs|YHC|alessandro m|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Alessandro M\B2LBULCAAS94M100120171016.wav,1a7f182e01fa25834194b62d2958323f
+ipvs,YHC,0,PR1,,ipvs|YHC|alessandro m|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Alessandro M\PR1LBULCAAS94M100120171016.wav,f8b3f3725fd7923e672e08b805ce152c
+ipvs,YHC,0,B1,,ipvs|YHC|alessandro p|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Alessandro P\B1LBULCAAS94M100120171017.wav,0437b5332c07e10f37b4662c3144084f
+ipvs,YHC,0,B2,,ipvs|YHC|alessandro p|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Alessandro P\B2LBULCAAS94M100120171017.wav,088a762cf191486d7d0320ca45646e85
+ipvs,YHC,0,PR1,,ipvs|YHC|alessandro p|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Alessandro P\PR1LBULCAAS94M100120171017.wav,c5b979e92ab936811c26854c050ef07a
+ipvs,YHC,0,B1,,ipvs|YHC|arianna p|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Arianna P\B1LBULCAAS94M100120171053.wav,f2de868d8fe7eac1dc327499fe5c6bde
+ipvs,YHC,0,B2,,ipvs|YHC|arianna p|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Arianna P\B2LBULCAAS94M100120171053.wav,9452eadd5fe5364f25e696831ac2d4b4
+ipvs,YHC,0,PR1,,ipvs|YHC|arianna p|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Arianna P\PR1LBULCAAS94M100120171053.wav,99d39a0360d44f1c62562f29c12431a0
+ipvs,YHC,0,B1,,ipvs|YHC|biagio p|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Biagio P\B1LBULCAAS94M100120171056.wav,b17290fbb7fbc0adc805b0c10c32e77f
+ipvs,YHC,0,B2,,ipvs|YHC|biagio p|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Biagio P\B2LBULCAAS94M100120171056.wav,815b487ed61d0b8546e5bac82117a16c
+ipvs,YHC,0,PR1,,ipvs|YHC|biagio p|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Biagio P\PR1LBULCAAS94M100120171056.wav,72df526a45121a714f879f0e0eeb5edf
+ipvs,YHC,0,B1,,ipvs|YHC|daniele r|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Daniele R\B1LBULCAAS94M100120171057.wav,f336c45fdc7e62ac2ac91fc92fd02ff3
+ipvs,YHC,0,B2,,ipvs|YHC|daniele r|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Daniele R\B2LBULCAAS94M100120171057.wav,46463a7ac195f195960f87dc1d0a2587
+ipvs,YHC,0,PR1,,ipvs|YHC|daniele r|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Daniele R\PR11LBULCAAS94M100120171057.wav,075dc8941659b78f9e31081bf192ead2
+ipvs,YHC,0,B1,,ipvs|YHC|davide m|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Davide M\B1LBULCAAS94M100120171020.wav,256e7c06c8f28f122268c4e8f6b80e7c
+ipvs,YHC,0,B2,,ipvs|YHC|davide m|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Davide M\B2LBULCAAS94M100120171020.wav,fc613efb513324e0377cd06009323570
+ipvs,YHC,0,PR1,,ipvs|YHC|davide m|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Davide M\PR1LBULCAAS94M100120171020.wav,9a5a3976209b32245fe33ac40269db6e
+ipvs,YHC,0,B1,,ipvs|YHC|davide s|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Davide S\B1LBULCAAS94M100120171036.wav,2c80333992790cd15942d4eff2f3495f
+ipvs,YHC,0,B2,,ipvs|YHC|davide s|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Davide S\B2LBULCAAS94M100120171036.wav,3652285d0960aedc2f5b56d12944b666
+ipvs,YHC,0,PR1,,ipvs|YHC|davide s|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Davide S\PR1LBULCAAS94M100120171036.wav,a32a2e31b38b3bea1830a3c6e552bb37
+ipvs,YHC,0,B1,,ipvs|YHC|domenico t|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Domenico T\B1TDULCAAS94M100120171065.wav,59d3834dac2b84cc355bc830517a3483
+ipvs,YHC,0,B2,,ipvs|YHC|domenico t|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Domenico T\B2LBULCAAS94M100120171065.wav,674acaa72892586e729a17b38de3c841
+ipvs,YHC,0,PR1,,ipvs|YHC|domenico t|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Domenico T\PR1LBULCAAS94M100120171065.wav,e8679ca55d72f79e7938be13dbb98b55
+ipvs,YHC,0,B1,,ipvs|YHC|gennaro t|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Gennaro T\B1LBULCAAS94M100120171064.wav,ba7414ac6b68b75f6e09a4e162a652d3
+ipvs,YHC,0,B2,,ipvs|YHC|gennaro t|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Gennaro T\B2LBULCAAS94M100120171064.wav,62d79708e10867d4d8c0ee0ee97d9b66
+ipvs,YHC,0,PR1,,ipvs|YHC|gennaro t|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Gennaro T\PR1LBULCAAS94M100120171064.wav,057b916a6c8449a0c858f06d72ceaacd
+ipvs,YHC,0,B1,,ipvs|YHC|giuseppe andrea m|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Giuseppe Andrea M\B1LBULCAAS94M100120171021.wav,80eef0f2bb9e05007ccee05dcff0291a
+ipvs,YHC,0,B2,,ipvs|YHC|giuseppe andrea m|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Giuseppe Andrea M\B2LBULCAAS94M100120171021.wav,e8bc95eafc496663c3c484f34064003f
+ipvs,YHC,0,PR1,,ipvs|YHC|giuseppe andrea m|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Giuseppe Andrea M\PR1LBULCAAS94M100120171021.wav,39fe989b8819dc03e29d2b0002dc227e
+ipvs,YHC,0,B1,,ipvs|YHC|giuseppe m|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Giuseppe M\B1LBULCAAS94M100120171043.wav,3831ba6d63f7642c673348b7674fce60
+ipvs,YHC,0,B2,,ipvs|YHC|giuseppe m|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Giuseppe M\B2LBULCAAS94M100120171043.wav,5390b889c7e396e2a052e34a250b1384
+ipvs,YHC,0,PR1,,ipvs|YHC|giuseppe m|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Giuseppe M\PR1LBULCAAS94M100120171043.wav,35261533ec73cc1a2253b78b09a47e0d
+ipvs,YHC,0,B1,,ipvs|YHC|luca s|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Luca S\B1LBULCAAS94M100120171063.wav,757a1b3a1c369a078e5b49b9ea8b94a4
+ipvs,YHC,0,B2,,ipvs|YHC|luca s|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Luca S\B2LBULCAAS94M100120171063.wav,931b40a24ff495bc74afcf0759de1571
+ipvs,YHC,0,PR1,,ipvs|YHC|luca s|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Luca S\PR1LBULCAAS94M100120171063.wav,b848c036fa8c46fda02be2a69eb9d709
+ipvs,YHC,0,B1,,ipvs|YHC|nicolas m|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Nicolas M\B1LBULCAAS94M100120171023.wav,862f2d2bae88e94774398e70a03c4bab
+ipvs,YHC,0,B2,,ipvs|YHC|nicolas m|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Nicolas M\B2LBULCAAS94M100120171023.wav,99588315e9314908389754a15ccac47d
+ipvs,YHC,0,PR1,,ipvs|YHC|nicolas m|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Nicolas M\PR1LBULCAAS94M100120171023.wav,edb494f10ecae09e8850bd8c231a8cff
+ipvs,YHC,0,B1,,ipvs|YHC|sara t|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Sara T\B1LBULCAAS94M100120171066.wav,f9c931c57336467cbe1e30fb9738618a
+ipvs,YHC,0,B2,,ipvs|YHC|sara t|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Sara T\B2LBULCAAS94M100120171066.wav,923fb026c73dcacbd88a9149180c4ab1
+ipvs,YHC,0,PR1,,ipvs|YHC|sara t|94M,94,M,10012017,data\raw\italian_dataset\15 Young Healthy Control\Sara T\PR1LBULCAAS94M100120171066.wav,cebae5c5b82037cef7b75c695071796d
+ipvs,EHC,0,B1,,ipvs|EHC|agnese p|55F,55,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\AGNESE P\B1APGANRET55F170320171104.wav,cae03b97e6b747ede2db70ceb4c6c35d
+ipvs,EHC,0,B2,,ipvs|EHC|agnese p|55F,55,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\AGNESE P\B2APGANRET55F170320171105.wav,16d3b150467c02c0424a4d590436dfcb
+ipvs,EHC,0,D1,,ipvs|EHC|agnese p|55F,55,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\AGNESE P\D1APGANRET55F170320171106.wav,29a1b8ac26db2ffbaa02eee01ba3e21d
+ipvs,EHC,0,D2,,ipvs|EHC|agnese p|55F,55,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\AGNESE P\D2APGANRET55F170320171107.wav,4c1fefd3ca6e873e691fe99e88b1a311
+ipvs,EHC,0,FB1,,ipvs|EHC|agnese p|55F,55,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\AGNESE P\FB1APGANRET55F170320171115.wav,01d24d71efcbbd912b0e5305c9176f19
+ipvs,EHC,0,PR1,,ipvs|EHC|agnese p|55F,55,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\AGNESE P\PR1APGANRET55F170320171114.wav,fe01db0f67ae0c2ce06fa31cc5cebb5e
+ipvs,EHC,0,VA1,a,ipvs|EHC|agnese p|55F,55,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\AGNESE P\VA1APGANRET55F170320171107.wav,d3db4e054ae6ec411204237a4b05bab6
+ipvs,EHC,0,VA2,a,ipvs|EHC|agnese p|55F,55,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\AGNESE P\VA2APGANRET55F170320171108.wav,e290426fb1986b56b8b1fed3b7f8507e
+ipvs,EHC,0,VE1,e,ipvs|EHC|agnese p|55F,55,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\AGNESE P\VE1APGANRET55F170320171109.wav,786c082ef58e07a70a22acc7a0eddb1d
+ipvs,EHC,0,VE2,e,ipvs|EHC|agnese p|55F,55,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\AGNESE P\VE2APGANRET55F170320171109.wav,68734c5fc07191e5a61b44b1fa5c0d05
+ipvs,EHC,0,VI1,i,ipvs|EHC|agnese p|55F,55,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\AGNESE P\VI1APGANRET55F170320171109.wav,27b8c3e98bcabf50a8425975971976c2
+ipvs,EHC,0,VI2,i,ipvs|EHC|agnese p|55F,55,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\AGNESE P\VI2APGANRET55F170320171110.wav,d03ed20457b5503fef3ffb10457dd112
+ipvs,EHC,0,VO1,o,ipvs|EHC|agnese p|55F,55,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\AGNESE P\VO1APGANRET55F170320171111.wav,5bdcbe51cfb36695c635bf918e732885
+ipvs,EHC,0,VO2,o,ipvs|EHC|agnese p|55F,55,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\AGNESE P\VO2APGANRET55F170320171111.wav,6ace255b8990db65a3108b2ddfb0d5c5
+ipvs,EHC,0,VU1,u,ipvs|EHC|agnese p|55F,55,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\AGNESE P\VU1APGANRET55F170320171112.wav,e50196508fdbb8d9f1d4abdaf230e879
+ipvs,EHC,0,VU2,u,ipvs|EHC|agnese p|55F,55,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\AGNESE P\VU2APGANRET55F170320171112.wav,60b713f61d6a295b914a2449d39ec04a
+ipvs,EHC,0,B1,,ipvs|EHC|angela c|49F,49,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA C\B1ACNAGRER49F210320170916.wav,e94affd604e760a8af8e923167035539
+ipvs,EHC,0,B2,,ipvs|EHC|angela c|49F,49,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA C\B2ACNAGRER49F210320170919.wav,5a85ccb42b577a9b129ccc009c0c8a81
+ipvs,EHC,0,D1,,ipvs|EHC|angela c|49F,49,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA C\D1ACNAGRER49F210320171134.wav,8e6d64cc328aaec8cb900940090e9528
+ipvs,EHC,0,D2,,ipvs|EHC|angela c|49F,49,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA C\D2ACNAGRER49F210320171135.wav,e8fc02aa9b6195ef9b833bc8e75cf86c
+ipvs,EHC,0,FB1,,ipvs|EHC|angela c|49F,49,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA C\FB1ACNAGRER49F210320170926.wav,3c0bd75f1995f0f561b5284e1cee1873
+ipvs,EHC,0,PR1,,ipvs|EHC|angela c|49F,49,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA C\PR1ACNAGRER49F210320170925.wav,b9bc81922e675fcf46e8bb8ff0c0519a
+ipvs,EHC,0,VA1,a,ipvs|EHC|angela c|49F,49,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA C\VA1ACNAGRER49F210320170920.wav,9afeaba2bdbbbfca4fe6477e1f43a9e5
+ipvs,EHC,0,VA2,a,ipvs|EHC|angela c|49F,49,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA C\VA2ACNAGRER49F210320170920.wav,97ada77d1af536f35ced9c4492124853
+ipvs,EHC,0,VE1,e,ipvs|EHC|angela c|49F,49,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA C\VE1ACNAGRER49F210320170921.wav,96588d5b5f9b8dcf7f9489fa402ee12a
+ipvs,EHC,0,VE2,e,ipvs|EHC|angela c|49F,49,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA C\VE2ACNAGRER49F210320170921.wav,21182d04ce67fddcc054ecfa10cae357
+ipvs,EHC,0,VI1,i,ipvs|EHC|angela c|49F,49,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA C\VI1ACNAGRER49F210320170921.wav,2df6eb217f8d6bf122debda16ab827e1
+ipvs,EHC,0,VI2,i,ipvs|EHC|angela c|49F,49,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA C\VI2ACNAGRER49F210320170922.wav,0fcdd2af5927ab6fd5ba9a4455a40d35
+ipvs,EHC,0,VO1,o,ipvs|EHC|angela c|49F,49,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA C\VO1ACNAGRER49F210320170922.wav,899d974f5448587cf0116801ac572541
+ipvs,EHC,0,VO2,o,ipvs|EHC|angela c|49F,49,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA C\VO2ACNAGRER49F210320170923.wav,38fa2194fb02b8ae93b9d9ec74bf9130
+ipvs,EHC,0,VU1,u,ipvs|EHC|angela c|49F,49,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA C\VU1ACNAGRER49F210320170923.wav,d961405ac5ebc1a233487f970a3d1a00
+ipvs,EHC,0,VU2,u,ipvs|EHC|angela c|49F,49,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA C\VU2ACNAGRER49F210320170923.wav,34a64d99ecd56bc8e721075b8f51a2c1
+ipvs,EHC,0,B1,,ipvs|EHC|angela g|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA G\B1AGNIGNEE54F230320171018.wav,06ff9fa38df9444f5da208a1a3aff838
+ipvs,EHC,0,B2,,ipvs|EHC|angela g|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA G\B2AGNIGNEE54F230320171019.wav,06f23fbc1164fd89fcee439d70296376
+ipvs,EHC,0,D1,,ipvs|EHC|angela g|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA G\D1AGNIGNEE54F230320171019.wav,62dc01c694d14fec1ead50393a8e31b4
+ipvs,EHC,0,D2,,ipvs|EHC|angela g|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA G\D2AGNIGNEE54F230320171020.wav,cbe932c2014de377bd70e36c35f7b8c8
+ipvs,EHC,0,FB1,,ipvs|EHC|angela g|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA G\FB1AGNIGNEE54F230320171025.wav,646f0aef68dbcc718b3ff66c11801fc7
+ipvs,EHC,0,PR1,,ipvs|EHC|angela g|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA G\PR1AGNIGNEE54F230320171024.wav,d16691c14d5b0ded6bc62175693fb3ef
+ipvs,EHC,0,VA1,a,ipvs|EHC|angela g|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA G\VA1AGNIGNEE54F230320171020.wav,a46aedbb6d6c232d4d584744854bc0c6
+ipvs,EHC,0,VA2,a,ipvs|EHC|angela g|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA G\VA2AGNIGNEE54F230320171021.wav,bf78a8af2366eb2abc1d21bd086a9221
+ipvs,EHC,0,VE1,e,ipvs|EHC|angela g|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA G\VE1AGNIGNEE54F230320171021.wav,33e6633c00ce9e0bbb853f15e58c7b71
+ipvs,EHC,0,VE2,e,ipvs|EHC|angela g|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA G\VE2AGNIGNEE54F230320171021.wav,8c5a1f4fd772996e23d12a00a8c36708
+ipvs,EHC,0,VI1,i,ipvs|EHC|angela g|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA G\VI1AGNIGNEE54F230320171021.wav,04ea9435ae6a9ef61d1c4d5e82058f03
+ipvs,EHC,0,VI2,i,ipvs|EHC|angela g|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA G\VI2AGNIGNEE54F230320171022.wav,afca009c4b2da670f1066e995d721a07
+ipvs,EHC,0,VO1,o,ipvs|EHC|angela g|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA G\VO1AGNIGNEE54F230320171022.wav,9968a4897b3634a91da83f691f12fc65
+ipvs,EHC,0,VO2,o,ipvs|EHC|angela g|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA G\VO2AGNIGNEE54F230320171022.wav,c60dbb728df72c8e4cab45824269d4b4
+ipvs,EHC,0,VU1,u,ipvs|EHC|angela g|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA G\VU1AGNIGNEE54F230320171022.wav,c1fbf066135ee2fcb50ec644bbe844fd
+ipvs,EHC,0,VU2,u,ipvs|EHC|angela g|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANGELA G\VU2AGNIGNEE54F230320171023.wav,2df50289ea214aa53408c6348708731d
+ipvs,EHC,0,B1,,ipvs|EHC|antonietta p|56F,56,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIETTA P\B1APNITNOT56F230320170847.wav,64feb7181cb9dc21fc20dc963417078d
+ipvs,EHC,0,B2,,ipvs|EHC|antonietta p|56F,56,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIETTA P\B2APNITNOT56F230320170849.wav,26daa390732467abf8c61b1a018c387e
+ipvs,EHC,0,D1,,ipvs|EHC|antonietta p|56F,56,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIETTA P\D1APNITNOT56F230320170849.wav,114e6376ea91c720d1e974f3bf31a8ff
+ipvs,EHC,0,D2,,ipvs|EHC|antonietta p|56F,56,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIETTA P\D2APNITNOT56F230320170850.wav,7ff331e691c21e00719428edd8282c29
+ipvs,EHC,0,FB1,,ipvs|EHC|antonietta p|56F,56,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIETTA P\FB1APNITNOT56F230320170857.wav,46b6c8940255b9441a23d9cc0d157a0c
+ipvs,EHC,0,PR1,,ipvs|EHC|antonietta p|56F,56,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIETTA P\PR1APNITNOT56F230320170856.wav,ac7a398590fab0203da5339516b7e56f
+ipvs,EHC,0,VA1,a,ipvs|EHC|antonietta p|56F,56,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIETTA P\VA1APNITNOT56F230320170850.wav,287994489e75d8cb48e97c247c455ae0
+ipvs,EHC,0,VA2,a,ipvs|EHC|antonietta p|56F,56,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIETTA P\VA2APNITNOT56F230320170851.wav,bc17a1963292eb22d2f28bf4b62339df
+ipvs,EHC,0,VE1,e,ipvs|EHC|antonietta p|56F,56,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIETTA P\VE1APNITNOT56F230320170851.wav,3fd6f3e8591ab90f11515390fae0046b
+ipvs,EHC,0,VE2,e,ipvs|EHC|antonietta p|56F,56,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIETTA P\VE2APNITNOT56F230320170852.wav,d5f515ac329c3122ea3b7ea16594d090
+ipvs,EHC,0,VI1,i,ipvs|EHC|antonietta p|56F,56,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIETTA P\VI1APNITNOT56F230320170852.wav,b15fba045d4fd82e40dd9e4c8ebb8944
+ipvs,EHC,0,VI2,i,ipvs|EHC|antonietta p|56F,56,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIETTA P\VI2APNITNOT56F230320170853.wav,2152deb2b4fd6c334954cfc1322f1b9f
+ipvs,EHC,0,VO1,o,ipvs|EHC|antonietta p|56F,56,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIETTA P\VO1APNITNOT56F230320170854.wav,58ce806d941b56c96d9e2ecca306e919
+ipvs,EHC,0,VO2,o,ipvs|EHC|antonietta p|56F,56,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIETTA P\VO2APNITNOT56F230320170854.wav,86a933f35c9a3ded36f13c9120a3d986
+ipvs,EHC,0,VU1,u,ipvs|EHC|antonietta p|56F,56,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIETTA P\VU1APNITNOT56F230320170855.wav,90806f0082c04d4c5ec11a25de8c867a
+ipvs,EHC,0,VU2,u,ipvs|EHC|antonietta p|56F,56,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIETTA P\VU2APNITNOT56F230320170855.wav,8df88a0a535b206ee1a9e7911ca6e2ed
+ipvs,EHC,0,B1,,ipvs|EHC|antonio c|40M,40,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIO C\B1ACNUTCOC40M230320171121.wav,ddf27bc27876fb14ffa64fe522ecd0db
+ipvs,EHC,0,B2,,ipvs|EHC|antonio c|40M,40,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIO C\B2ACNUTCOC40M230320171123.wav,984fde8f92ef6233f5c3eb102b4184ff
+ipvs,EHC,0,D1,,ipvs|EHC|antonio c|40M,40,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIO C\D1ACNUTCOC40M230320171124.wav,446078f22f70f67d5d260e0294ae4963
+ipvs,EHC,0,D2,,ipvs|EHC|antonio c|40M,40,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIO C\D2ACNUTCOC40M230320171124.wav,2375fd800831fcbc9ae6e6bb0f9e9264
+ipvs,EHC,0,FB1,,ipvs|EHC|antonio c|40M,40,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIO C\FB1ACNUTCOC40M230320171130.wav,eed1bce9c7fef2628a1134d31703d15d
+ipvs,EHC,0,PR1,,ipvs|EHC|antonio c|40M,40,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIO C\PR1ACNUTCOC40M230320171129.wav,d8d292cc33a3b9b003abac5325066bb7
+ipvs,EHC,0,VA1,a,ipvs|EHC|antonio c|40M,40,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIO C\VA1ACNUTCOC40M230320171125.wav,7a94e7a9877837bf4d747cdf76822d22
+ipvs,EHC,0,VA2,a,ipvs|EHC|antonio c|40M,40,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIO C\VA2ACNUTCOC40M230320171125.wav,9c729a07b6d623bfc82250acbe0e1b0e
+ipvs,EHC,0,VE1,e,ipvs|EHC|antonio c|40M,40,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIO C\VE1ACNUTCOC40M230320171126.wav,bdda796bc9d486f17729d3f373f21d9e
+ipvs,EHC,0,VE2,e,ipvs|EHC|antonio c|40M,40,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIO C\VE2ACNUTCOC40M230320171126.wav,391bbffc580226f455cdff7cfd64a92f
+ipvs,EHC,0,VI1,i,ipvs|EHC|antonio c|40M,40,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIO C\VI1ACNUTCOC40M230320171126.wav,9ed01c531f90ddfbcdc9c5fb51d18078
+ipvs,EHC,0,VI2,i,ipvs|EHC|antonio c|40M,40,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIO C\VI2ACNUTCOC40M230320171126.wav,fc3a38ae488bcaa255e488a02b388b42
+ipvs,EHC,0,VO1,o,ipvs|EHC|antonio c|40M,40,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIO C\VO1ACNUTCOC40M230320171127.wav,16fad3c092321d36547642e0e3f36975
+ipvs,EHC,0,VO2,o,ipvs|EHC|antonio c|40M,40,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIO C\VO2ACNUTCOC40M230320171127.wav,fb725d5c57bf68c9fbc765fe92c60e9e
+ipvs,EHC,0,VU1,u,ipvs|EHC|antonio c|40M,40,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIO C\VU1ACNUTCOC40M230320171128.wav,8c1d292d4ada0e77ba462112ab66c70e
+ipvs,EHC,0,VU2,u,ipvs|EHC|antonio c|40M,40,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\ANTONIO C\VU2ACNUTCOC40M230320171128.wav,fb3e5212c4d3c99b1d5ba3656476c4d7
+ipvs,EHC,0,B1,,ipvs|EHC|brigida c|48F,48,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\BRIGIDA C\B1BCRAISGS48F210320171002.wav,e89efb17bcacd3e6d54cc91011a03df1
+ipvs,EHC,0,B2,,ipvs|EHC|brigida c|48F,48,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\BRIGIDA C\B2BCRAISGS48F210320171004.wav,19a31912d3a0d6535bf8eb77cf289d76
+ipvs,EHC,0,D1,,ipvs|EHC|brigida c|48F,48,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\BRIGIDA C\D1BCRAISGS48F210320171004.wav,d27a238cfa2eab9e613c9ee910ae37c3
+ipvs,EHC,0,D2,,ipvs|EHC|brigida c|48F,48,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\BRIGIDA C\D2BCRAISGS48F210320171005.wav,7693bd0d3750f96fa0304853df10d3cd
+ipvs,EHC,0,FB1,,ipvs|EHC|brigida c|48F,48,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\BRIGIDA C\FB1BCRAISGS48F210320171013.wav,e9227d0942dc2917db0ea98ff905f7b3
+ipvs,EHC,0,PR1,,ipvs|EHC|brigida c|48F,48,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\BRIGIDA C\PR1BCRAISGS48F210320171012.wav,e4622e8d6b8589db25808819c31af98b
+ipvs,EHC,0,VA1,a,ipvs|EHC|brigida c|48F,48,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\BRIGIDA C\VA1BCRAISGS48F210320171005.wav,47c27f0c479f93a763d737e62bf8ea3e
+ipvs,EHC,0,VA2,a,ipvs|EHC|brigida c|48F,48,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\BRIGIDA C\VA2BCRAISGS48F210320171005.wav,d214d36f941942118ec2f7c84e228085
+ipvs,EHC,0,VE1,e,ipvs|EHC|brigida c|48F,48,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\BRIGIDA C\VE1BCRAISGS48F210320171006.wav,49cb6e3cb4523a015f9be0dd8f8dbdd6
+ipvs,EHC,0,VE2,e,ipvs|EHC|brigida c|48F,48,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\BRIGIDA C\VE2BCRAISGS48F210320171006.wav,165a16d821c6b7b052263a0d7fd33098
+ipvs,EHC,0,VI1,i,ipvs|EHC|brigida c|48F,48,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\BRIGIDA C\VI1BCRAISGS48F210320171007.wav,ff44a43c7b66f663f3cfbd5de6138a8c
+ipvs,EHC,0,VI2,i,ipvs|EHC|brigida c|48F,48,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\BRIGIDA C\VI2BCRAISGS48F210320171007.wav,be8c8090489aa577d51b89441b6c1110
+ipvs,EHC,0,VO1,o,ipvs|EHC|brigida c|48F,48,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\BRIGIDA C\VO1BCRAISGS48F210320171007.wav,e9e9008b1af6b959150b12ceaa1fbb06
+ipvs,EHC,0,VO2,o,ipvs|EHC|brigida c|48F,48,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\BRIGIDA C\VO2BCRAISGS48F210320171008.wav,c7a2e88307e2cf5d394b16a03481d60c
+ipvs,EHC,0,VU1,u,ipvs|EHC|brigida c|48F,48,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\BRIGIDA C\VU1BCRAISGS48F210320171009.wav,3f3ef670c8db42ea6e8ad8073c43e233
+ipvs,EHC,0,VU2,u,ipvs|EHC|brigida c|48F,48,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\BRIGIDA C\VU2BCRAISGS48F210320171010.wav,034939e82e835820046c3bccf1abfd8d
+ipvs,EHC,0,B1,,ipvs|EHC|gilda c|52F,52,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\GILDA C\B1GCIALSDA52F170320171124.wav,59c53d06f7e213e84d9bc067e37309a9
+ipvs,EHC,0,B2,,ipvs|EHC|gilda c|52F,52,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\GILDA C\B2GCIALSDA52F170320171125.wav,35e91781bb551884c5c46a738c4090cc
+ipvs,EHC,0,D1,,ipvs|EHC|gilda c|52F,52,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\GILDA C\D1GCIALSDA52F170320171126.wav,cd4b524ae484db610c234745aa199627
+ipvs,EHC,0,D2,,ipvs|EHC|gilda c|52F,52,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\GILDA C\D2GCIALSDA52F170320171126.wav,c75f6e5e4347fa9727810eed44c2a095
+ipvs,EHC,0,FB1,,ipvs|EHC|gilda c|52F,52,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\GILDA C\FB1GCIALSDA52F170320171133.wav,4c03ec1e32cc2f3a448c32d76c3a9be4
+ipvs,EHC,0,PR1,,ipvs|EHC|gilda c|52F,52,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\GILDA C\PR1GCIALSDA52F170320171132.wav,223cf0f60261e40a6da5391c6c819526
+ipvs,EHC,0,VA1,a,ipvs|EHC|gilda c|52F,52,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\GILDA C\VA1GCIALSDA52F170320171127.wav,8bf459686bd1e34754d153104c1d2db9
+ipvs,EHC,0,VA2,a,ipvs|EHC|gilda c|52F,52,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\GILDA C\VA2GCIALSDA52F170320171127.wav,df29cd2826ca85275b5440e0d6029a29
+ipvs,EHC,0,VE1,e,ipvs|EHC|gilda c|52F,52,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\GILDA C\VE1GCIALSDA52F170320171127.wav,d1a727fa4ee7432f8f423050075cc454
+ipvs,EHC,0,VE2,e,ipvs|EHC|gilda c|52F,52,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\GILDA C\VE2GCIALSDA52F170320171128.wav,2011c1d8082242a735d908296bb10989
+ipvs,EHC,0,VI1,i,ipvs|EHC|gilda c|52F,52,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\GILDA C\VI1GCIALSDA52F170320171128.wav,b8dba35de5e487ea206755e6928a46e0
+ipvs,EHC,0,VI2,i,ipvs|EHC|gilda c|52F,52,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\GILDA C\VI2GCIALSDA52F170320171129.wav,3af8fe012c7c521d0c863972c84431cc
+ipvs,EHC,0,VO1,o,ipvs|EHC|gilda c|52F,52,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\GILDA C\VO1GCIALSDA52F170320171129.wav,fa1be67f6674797a67c879f9c0a12b7d
+ipvs,EHC,0,VO2,o,ipvs|EHC|gilda c|52F,52,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\GILDA C\VO2GCIALSDA52F170320171130.wav,5cea6854bc6749a73daac5fd335f0d6c
+ipvs,EHC,0,VU1,u,ipvs|EHC|gilda c|52F,52,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\GILDA C\VU1GCIALSDA52F170320171130.wav,d51f08ca9114871856f00d0238a06aba
+ipvs,EHC,0,VU2,u,ipvs|EHC|gilda c|52F,52,F,17032017,data\raw\italian_dataset\22 Elderly Healthy Control\GILDA C\VU2GCIALSDA52F170320171130.wav,f1c31fcb741c97f7d086ca6094621590
+ipvs,EHC,0,B1,,ipvs|EHC|giovanna g|47F,47,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNA G\B1GGIAORVG47F300320171207.wav,5a423969bc60c2217d5c0b7c02e8e783
+ipvs,EHC,0,B2,,ipvs|EHC|giovanna g|47F,47,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNA G\B2GGIAORVG47F300320171210.wav,f9614aa705da85c20411ce2354a2c6d4
+ipvs,EHC,0,D1,,ipvs|EHC|giovanna g|47F,47,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNA G\D1GGIAORVG47F300320171212.wav,cbbe5636c79068223d8e301669cf410d
+ipvs,EHC,0,D2,,ipvs|EHC|giovanna g|47F,47,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNA G\D2GGIAORVG47F300320171212.wav,7647ffec67a2db9d5e943e293ddaf35a
+ipvs,EHC,0,FB1,,ipvs|EHC|giovanna g|47F,47,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNA G\FB1GGIAORVG47F300320171218.wav,43ed74110576f8d1c237cbc9b3bf1e1b
+ipvs,EHC,0,PR1,,ipvs|EHC|giovanna g|47F,47,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNA G\PR1GGIAORVG47F300320171217.wav,8427bfac9f23a8e6b758a154d2965008
+ipvs,EHC,0,VA1,a,ipvs|EHC|giovanna g|47F,47,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNA G\VA1GGIAORVG47F300320171212.wav,2268c030c357075e7baf3135b1a76118
+ipvs,EHC,0,VA2,a,ipvs|EHC|giovanna g|47F,47,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNA G\VA2GGIAORVG47F300320171213.wav,d54a6ff476966b5f08a8ac25c9a8910b
+ipvs,EHC,0,VE1,e,ipvs|EHC|giovanna g|47F,47,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNA G\VE1GGIAORVG47F300320171213.wav,3f5d06359d8c061c59dd24180a4f5f02
+ipvs,EHC,0,VE2,e,ipvs|EHC|giovanna g|47F,47,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNA G\VE2GGIAORVG47F300320171214.wav,dc863a8b621c8af74020eb915af49aab
+ipvs,EHC,0,VI1,i,ipvs|EHC|giovanna g|47F,47,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNA G\VI1GGIAORVG47F300320171214.wav,68f1235269be4f10d4902d7c72c21714
+ipvs,EHC,0,VI2,i,ipvs|EHC|giovanna g|47F,47,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNA G\VI2GGIAORVG47F300320171214.wav,b334ec4f18fe9f75efa44d96566c31bb
+ipvs,EHC,0,VO1,o,ipvs|EHC|giovanna g|47F,47,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNA G\VO1GGIAORVG47F300320171214.wav,6d5ae0fd4ca8cbaa458a50e50e5e4d31
+ipvs,EHC,0,VO2,o,ipvs|EHC|giovanna g|47F,47,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNA G\VO2GGIAORVG47F300320171215.wav,bbd0a4206d8a33811d2b57ca6bf0f670
+ipvs,EHC,0,VU1,u,ipvs|EHC|giovanna g|47F,47,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNA G\VU1GGIAORVG47F300320171215.wav,90db3a50b2cdd7db86bc9bf7058a404c
+ipvs,EHC,0,VU2,u,ipvs|EHC|giovanna g|47F,47,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNA G\VU2GGIAORVG47F300320171215.wav,5beecbc86f5327c763e76c2253edc165
+ipvs,EHC,0,B1,,ipvs|EHC|giovanni b|48M,48,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNI B\B1GBIAORVI48M230320171233.wav,89209f6b195a97b69fd31ac804875b6c
+ipvs,EHC,0,B2,,ipvs|EHC|giovanni b|48M,48,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNI B\B2GBIAORVI48M230320171234.wav,325567f840548c02390a2f7ef29e3f9c
+ipvs,EHC,0,D1,,ipvs|EHC|giovanni b|48M,48,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNI B\D1GBIAORVI48M230320171235.wav,16863a5b48e82d12418a07d4298ca382
+ipvs,EHC,0,D2,,ipvs|EHC|giovanni b|48M,48,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNI B\D2GBIAORVI48M230320171235.wav,e2121e7df7fc0b28744ec924e7bd659d
+ipvs,EHC,0,FB1,,ipvs|EHC|giovanni b|48M,48,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNI B\FB1GBIAORVI48M230320171241.wav,8772b0d3ce05b814d206174b4d4ccc1a
+ipvs,EHC,0,PR1,,ipvs|EHC|giovanni b|48M,48,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNI B\PR1GBIAORVI48M230320171240.wav,d97a2976250872e849749b269ba8f2bc
+ipvs,EHC,0,VA1,a,ipvs|EHC|giovanni b|48M,48,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNI B\VA1GBIAORVI48M230320171236.wav,62da42da7b475bd4a013e768d59a0d97
+ipvs,EHC,0,VA2,a,ipvs|EHC|giovanni b|48M,48,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNI B\VA2GBIAORVI48M230320171236.wav,93681572c369fc7b9f9c2ff448312a40
+ipvs,EHC,0,VE1,e,ipvs|EHC|giovanni b|48M,48,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNI B\VE1GBIAORVI48M230320171236.wav,c2cee464e41e54edeef6f4d76253febf
+ipvs,EHC,0,VE2,e,ipvs|EHC|giovanni b|48M,48,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNI B\VE2GBIAORVI48M230320171237.wav,b577ef95471854251d5041c6f195ddda
+ipvs,EHC,0,VI1,i,ipvs|EHC|giovanni b|48M,48,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNI B\VI1GBIAORVI48M230320171237.wav,940cddd1820f13a8c05273aa6d6cd4ea
+ipvs,EHC,0,VI2,i,ipvs|EHC|giovanni b|48M,48,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNI B\VI2GBIAORVI48M230320171238.wav,8ed4e04ae19b573b98b231f5100b014f
+ipvs,EHC,0,VO1,o,ipvs|EHC|giovanni b|48M,48,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNI B\VO1GBIAORVI48M230320171238.wav,a563ef27b2abfb19a80f0aa3b5cc7621
+ipvs,EHC,0,VO2,o,ipvs|EHC|giovanni b|48M,48,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNI B\VO2GBIAORVI48M230320171239.wav,0e067ccbc4d63749b3c3dcdd6e512af0
+ipvs,EHC,0,VU1,u,ipvs|EHC|giovanni b|48M,48,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNI B\VU1GBIAORVI48M230320171239.wav,c1ae1461df0786fe0031fa8853d7b61a
+ipvs,EHC,0,VU2,u,ipvs|EHC|giovanni b|48M,48,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\GIOVANNI B\VU2GBIAORVI48M230320171239.wav,eb79730f66245651a094f60e0c83a151
+ipvs,EHC,0,B1,,ipvs|EHC|grazia g|45F,45,F,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\GRAZIA G\B1GGRIAUZL45F020420171817.wav,8e1b9951adfa8300b2da9e10117aac2b
+ipvs,EHC,0,B2,,ipvs|EHC|grazia g|45F,45,F,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\GRAZIA G\B2GGRIAUZL45F020420171820.wav,510498c8857e7c783c47409b2f0682cf
+ipvs,EHC,0,D1,,ipvs|EHC|grazia g|45F,45,F,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\GRAZIA G\D1GGRIAUZL45F020420171820.wav,6cf3742ff2eb5077e294d290056b50de
+ipvs,EHC,0,D2,,ipvs|EHC|grazia g|45F,45,F,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\GRAZIA G\D2GGRIAUZL45F020420171820.wav,8882c3458290e666595f881d5b31e448
+ipvs,EHC,0,FB1,,ipvs|EHC|grazia g|45F,45,F,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\GRAZIA G\FB1GGRIAUZL45F020420171827.wav,2ec1e3a2446f4ab24815137ee8172774
+ipvs,EHC,0,PR1,,ipvs|EHC|grazia g|45F,45,F,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\GRAZIA G\PR1GGRIAUZL45F020420171826.wav,ac4925828e7e5319a6a8ffe99962d832
+ipvs,EHC,0,VA1,a,ipvs|EHC|grazia g|45F,45,F,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\GRAZIA G\VA1GGRIAUZL45F020420171821.wav,57918404d7cc91800154d9316835af49
+ipvs,EHC,0,VA2,a,ipvs|EHC|grazia g|45F,45,F,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\GRAZIA G\VA2GGRIAUZL45F020420171821.wav,0a3d666f1b202e57adac15cc09cc78a1
+ipvs,EHC,0,VE1,e,ipvs|EHC|grazia g|45F,45,F,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\GRAZIA G\VE1GGRIAUZL45F020420171822.wav,16aa1e3c73d42aeaa946a700f0c0f1ce
+ipvs,EHC,0,VE2,e,ipvs|EHC|grazia g|45F,45,F,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\GRAZIA G\VE2GGRIAUZL45F020420171822.wav,989791a589696ee25b725c142f199ee4
+ipvs,EHC,0,VI1,i,ipvs|EHC|grazia g|45F,45,F,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\GRAZIA G\VI1GGRIAUZL45F020420171822.wav,780f06b3a72d4cdf8276a12e0461097c
+ipvs,EHC,0,VI2,i,ipvs|EHC|grazia g|45F,45,F,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\GRAZIA G\VI2GGRIAUZL45F020420171823.wav,1a7d1ad37e80be8181b803a48c6ce72a
+ipvs,EHC,0,VO1,o,ipvs|EHC|grazia g|45F,45,F,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\GRAZIA G\VO1GGRIAUZL45F020420171823.wav,01ef1296d97b2aafa398542a697d0a96
+ipvs,EHC,0,VO2,o,ipvs|EHC|grazia g|45F,45,F,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\GRAZIA G\VO2GGRIAUZL45F020420171823.wav,e97e06c5c509023328656b2055bec108
+ipvs,EHC,0,VU1,u,ipvs|EHC|grazia g|45F,45,F,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\GRAZIA G\VU1GGRIAUZL45F020420171824.wav,16ea5244493abda7b589669396dabd8d
+ipvs,EHC,0,VU2,u,ipvs|EHC|grazia g|45F,45,F,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\GRAZIA G\VU2GGRIAUZL45F020420171824.wav,69ac6e0b9348c6d0d9f4663a9d66b9ed
+ipvs,EHC,0,B1,,ipvs|EHC|leonarda f|57F,57,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LEONARDA F\B1LFEIOONR57F210320171120.wav,1302c750bd2817333ad96baccec5474a
+ipvs,EHC,0,B2,,ipvs|EHC|leonarda f|57F,57,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LEONARDA F\B2LFEIOONR57F210320171124.wav,15dff360a5e7cca3174f93ed0340eba7
+ipvs,EHC,0,D1,,ipvs|EHC|leonarda f|57F,57,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LEONARDA F\D1LFEIOONR57F210320171125.wav,04b71f90936a868383aee95af3add823
+ipvs,EHC,0,D2,,ipvs|EHC|leonarda f|57F,57,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LEONARDA F\D2LFEIOONR57F210320171125.wav,1a949c92e54298919400cd99f7d172bc
+ipvs,EHC,0,FB1,,ipvs|EHC|leonarda f|57F,57,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LEONARDA F\FB1LFEIOONR57F210320171131.wav,397d483a3ac58e12c4d601800eb22ac5
+ipvs,EHC,0,PR1,,ipvs|EHC|leonarda f|57F,57,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LEONARDA F\PR1LFEIOONR57F210320171130.wav,8d40e532a1be526398139ebce5ac0729
+ipvs,EHC,0,VA1,a,ipvs|EHC|leonarda f|57F,57,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LEONARDA F\VA1LFEIOONR57F210320171126.wav,c76be67e00ad5810e7e351bdf27c9eb7
+ipvs,EHC,0,VA2,a,ipvs|EHC|leonarda f|57F,57,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LEONARDA F\VA2LFEIOONR57F210320171126.wav,741a3977a7a4185103dcf13d9f027972
+ipvs,EHC,0,VE1,e,ipvs|EHC|leonarda f|57F,57,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LEONARDA F\VE1LFEIOONR57F210320171126.wav,f575a1027ea13f366475b676aa8b3058
+ipvs,EHC,0,VE2,e,ipvs|EHC|leonarda f|57F,57,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LEONARDA F\VE2LFEIOONR57F210320171127.wav,aaf679a0dfc05e272a6b87fc11b25920
+ipvs,EHC,0,VI1,i,ipvs|EHC|leonarda f|57F,57,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LEONARDA F\VI1LFEIOONR57F210320171127.wav,3d1aa8415fd536a03589e92b559a91a6
+ipvs,EHC,0,VI2,i,ipvs|EHC|leonarda f|57F,57,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LEONARDA F\VI2LFEIOONR57F210320171127.wav,6fd7eba38d0a261c95c182628edd992b
+ipvs,EHC,0,VO1,o,ipvs|EHC|leonarda f|57F,57,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LEONARDA F\VO1LFEIOONR57F210320171128.wav,7afece995fd316397bfd30ce46f9aa20
+ipvs,EHC,0,VO2,o,ipvs|EHC|leonarda f|57F,57,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LEONARDA F\VO2LFEIOONR57F210320171128.wav,4f0fcc214230131abb28139b886ca507
+ipvs,EHC,0,VU1,u,ipvs|EHC|leonarda f|57F,57,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LEONARDA F\VU1LFEIOONR57F210320171128.wav,51d54f8d056d5614aec9c30c0a68a083
+ipvs,EHC,0,VU2,u,ipvs|EHC|leonarda f|57F,57,F,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LEONARDA F\VU2LFEIOONR57F210320171128.wav,b7ee8311a68a39b5d24c2ddefdecd4d1
+ipvs,EHC,0,B1,,ipvs|EHC|lisco g|57M,57,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LISCO G\B1GLIIUSSC57M210320171050.wav,0f992611c94b0e015bec6ab239128810
+ipvs,EHC,0,B2,,ipvs|EHC|lisco g|57M,57,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LISCO G\B2GLIIUSSC57M210320171051.wav,c00acf55ed795e375ff0c276805f9f8b
+ipvs,EHC,0,D1,,ipvs|EHC|lisco g|57M,57,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LISCO G\D1GLIIUSSC57M210320171052.wav,6e08703e4893c2d6dab470642099c911
+ipvs,EHC,0,D2,,ipvs|EHC|lisco g|57M,57,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LISCO G\D2GLIIUSSC57M210320171052.wav,dc707e61fbec356f14db0e973930945b
+ipvs,EHC,0,FB1,,ipvs|EHC|lisco g|57M,57,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LISCO G\FB1GLIIUSSC57M210320171058.wav,73a12e56439d8e28e5afb948a1ba3884
+ipvs,EHC,0,PR1,,ipvs|EHC|lisco g|57M,57,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LISCO G\PR1GLIIUSSC57M210320171057.wav,b4f1eeb2a43b665d99cfb735520a51b0
+ipvs,EHC,0,VA1,a,ipvs|EHC|lisco g|57M,57,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LISCO G\VA1GLIIUSSC57M210320171052.wav,f8dd5d657ae74734b9b29b1a71bc8197
+ipvs,EHC,0,VA2,a,ipvs|EHC|lisco g|57M,57,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LISCO G\VA2GLIIUSSC57M210320171053.wav,a741f5b7d19bd1982c0c6515988261de
+ipvs,EHC,0,VE1,e,ipvs|EHC|lisco g|57M,57,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LISCO G\VE1GLIIUSSC57M210320171053.wav,f32d4e5a9a365811634b1fcfc27a4239
+ipvs,EHC,0,VE2,e,ipvs|EHC|lisco g|57M,57,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LISCO G\VE2GLIIUSSC57M210320171053.wav,99e85d5cdcfeaaa2e57354986c1e4132
+ipvs,EHC,0,VI1,i,ipvs|EHC|lisco g|57M,57,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LISCO G\VI1GLIIUSSC57M210320171054.wav,df9b61d7b4cb59c0dd9beca6bfda9aac
+ipvs,EHC,0,VI2,i,ipvs|EHC|lisco g|57M,57,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LISCO G\VI2GLIIUSSC57M210320171054.wav,e81c09fb1f2a554b5ca16b48312fa256
+ipvs,EHC,0,VO1,o,ipvs|EHC|lisco g|57M,57,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LISCO G\VO1GLIIUSSC57M210320171055.wav,5193c5098b38ecc653da2ad46f8509e9
+ipvs,EHC,0,VO2,o,ipvs|EHC|lisco g|57M,57,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LISCO G\VO2GLIIUSSC57M210320171055.wav,fb9331fc5a03539afd7ef9a5034273d8
+ipvs,EHC,0,VU1,u,ipvs|EHC|lisco g|57M,57,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LISCO G\VU1GLIIUSSC57M210320171055.wav,03b86598d1e3472dbdd65277b61dbf58
+ipvs,EHC,0,VU2,u,ipvs|EHC|lisco g|57M,57,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\LISCO G\VU2GLIIUSSC57M210320171056.wav,a89f95007d262c8d23699c7571d26cb7
+ipvs,EHC,0,B1,,ipvs|EHC|luigi p|41M,41,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\LUIGI P\B1LPUUITGI41M230320171109.wav,b8d94482a81f260b91ff85ff6701dd7e
+ipvs,EHC,0,B2,,ipvs|EHC|luigi p|41M,41,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\LUIGI P\B2LPUUITGI41M230320171110.wav,344f0eafce2c1fad20becf45c20f27f2
+ipvs,EHC,0,D1,,ipvs|EHC|luigi p|41M,41,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\LUIGI P\D1LPUUITGI41M230320171110.wav,3b9c59ce5e6a75c1b59773b762cf289e
+ipvs,EHC,0,D2,,ipvs|EHC|luigi p|41M,41,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\LUIGI P\D2LPUUITGI41M230320171111.wav,1133b58b4f041c0795770f27884a3963
+ipvs,EHC,0,FB1,,ipvs|EHC|luigi p|41M,41,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\LUIGI P\FB1LPUUITGI41M230320171116.wav,a70058fc845f1e768498520da511cf98
+ipvs,EHC,0,PR1,,ipvs|EHC|luigi p|41M,41,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\LUIGI P\PR1LPUUITGI41M230320171115.wav,5cbafde3ee49b741206ef34ad7880cab
+ipvs,EHC,0,VA1,a,ipvs|EHC|luigi p|41M,41,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\LUIGI P\VA1LPUUITGI41M230320171111.wav,d16b540d8e14e2d4c060104ab05142e1
+ipvs,EHC,0,VA2,a,ipvs|EHC|luigi p|41M,41,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\LUIGI P\VA2LPUUITGI41M230320171111.wav,56b3a01f913ffc2747010e00a887a34b
+ipvs,EHC,0,VE1,e,ipvs|EHC|luigi p|41M,41,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\LUIGI P\VE1LPUUITGI41M230320171112.wav,ce810190371824b2b2ade83e7fe35211
+ipvs,EHC,0,VE2,e,ipvs|EHC|luigi p|41M,41,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\LUIGI P\VE2LPUUITGI41M230320171112.wav,b1dfdba17f285b3d926c15b3763103c0
+ipvs,EHC,0,VI1,i,ipvs|EHC|luigi p|41M,41,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\LUIGI P\VI1LPUUITGI41M230320171113.wav,25a2e0f39cce6cba04ab2b9830cdf54b
+ipvs,EHC,0,VI2,i,ipvs|EHC|luigi p|41M,41,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\LUIGI P\VI2LPUUITGI41M230320171113.wav,98f8d7dd865d09f5a1ea8696862593a0
+ipvs,EHC,0,VO1,o,ipvs|EHC|luigi p|41M,41,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\LUIGI P\VO1LPUUITGI41M230320171113.wav,40ae0da747cfbdcf5ce9ca60141fdf7e
+ipvs,EHC,0,VO2,o,ipvs|EHC|luigi p|41M,41,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\LUIGI P\VO2LPUUITGI41M230320171113.wav,faa40b96a491c730fe7aad79d719603b
+ipvs,EHC,0,VU1,u,ipvs|EHC|luigi p|41M,41,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\LUIGI P\VU1LPUUITGI41M230320171114.wav,8399764c63f27eb136ad70ae30a37693
+ipvs,EHC,0,VU2,u,ipvs|EHC|luigi p|41M,41,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\LUIGI P\VU2LPUUITGI41M230320171114.wav,ca329c60840a96ca5bb42343bf2ed91f
+ipvs,EHC,0,B1,,ipvs|EHC|mariacristina p|56F,56,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\MARIACRISTINA P\B1MPAERRIR56F300320171143.wav,ef30cc75d6459825460853338aaef79b
+ipvs,EHC,0,B2,,ipvs|EHC|mariacristina p|56F,56,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\MARIACRISTINA P\B2MPAERRIR56F300320171145.wav,dcf2a4cd6b1a1b9374b03c524d2585b6
+ipvs,EHC,0,D1,,ipvs|EHC|mariacristina p|56F,56,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\MARIACRISTINA P\D1MPAERRIR56F300320171145.wav,9e98d54d33ce25bb1ecf1fdbe1cea999
+ipvs,EHC,0,D2,,ipvs|EHC|mariacristina p|56F,56,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\MARIACRISTINA P\D2MPAERRIR56F300320171145.wav,67912f5dd2ba89289fd548d0fb674908
+ipvs,EHC,0,FB1,,ipvs|EHC|mariacristina p|56F,56,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\MARIACRISTINA P\FB1MPAERRIR56F300320171151.wav,11cacbfcf73adf7ce4e3bc801b95b193
+ipvs,EHC,0,PR1,,ipvs|EHC|mariacristina p|56F,56,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\MARIACRISTINA P\PR1MPAERRIR56F300320171150.wav,75bea8f5e0d28d69b89f0c36d2fb53fc
+ipvs,EHC,0,VA1,a,ipvs|EHC|mariacristina p|56F,56,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\MARIACRISTINA P\VA1MPAERRIR56F300320171146.wav,bbab53eac0fdb41d8a3aacdb08e0c32e
+ipvs,EHC,0,VA2,a,ipvs|EHC|mariacristina p|56F,56,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\MARIACRISTINA P\VA2MPAERRIR56F300320171146.wav,cde4af901746921d7a98b4cd6b18e4f2
+ipvs,EHC,0,VE1,e,ipvs|EHC|mariacristina p|56F,56,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\MARIACRISTINA P\VE1MPAERRIR56F300320171147.wav,85bdf5f606a7aefe2423126f3f9e556e
+ipvs,EHC,0,VE2,e,ipvs|EHC|mariacristina p|56F,56,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\MARIACRISTINA P\VE2MPAERRIR56F300320171147.wav,e52a649160848c03c8dafd5e604ce4f7
+ipvs,EHC,0,VI1,i,ipvs|EHC|mariacristina p|56F,56,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\MARIACRISTINA P\VI1MPAERRIR56F300320171147.wav,2d71fa2ec3c0886b9086584fa87f9b5d
+ipvs,EHC,0,VI2,i,ipvs|EHC|mariacristina p|56F,56,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\MARIACRISTINA P\VI2MPAERRIR56F300320171148.wav,6b3e86302dc9ea15c74a97cab3fdd3d1
+ipvs,EHC,0,VO1,o,ipvs|EHC|mariacristina p|56F,56,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\MARIACRISTINA P\VO1MPAERRIR56F300320171148.wav,3d82afa7e7e4bafdc30eba5ff92cbd4e
+ipvs,EHC,0,VO2,o,ipvs|EHC|mariacristina p|56F,56,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\MARIACRISTINA P\VO2MPAERRIR56F300320171148.wav,3380067a72c705c7fcc5a760e4239a96
+ipvs,EHC,0,VU1,u,ipvs|EHC|mariacristina p|56F,56,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\MARIACRISTINA P\VU1MPAERRIR56F300320171149.wav,da568a1f0d87797a424bf72550086eb2
+ipvs,EHC,0,VU2,u,ipvs|EHC|mariacristina p|56F,56,F,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\MARIACRISTINA P\VU2MPAERRIR56F300320171149.wav,e215fe18ad16de3c75efa6f082ff39b6
+ipvs,EHC,0,B1,,ipvs|EHC|michele g|49M,49,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\MICHELE G\B1MGIACTHT49M210320170848.wav,23f744a14af6cffd5b461d499c15722f
+ipvs,EHC,0,B2,,ipvs|EHC|michele g|49M,49,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\MICHELE G\B2MGIACTHT49M210320170850.wav,96ee4b33b07957165ab4d18cf96c53c9
+ipvs,EHC,0,D1,,ipvs|EHC|michele g|49M,49,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\MICHELE G\D1MGIACTHT49M210320170854.wav,6e890666c412bd5197b1b3c5d411bbb2
+ipvs,EHC,0,D2,,ipvs|EHC|michele g|49M,49,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\MICHELE G\D2MGIACTHT49M210320170855.wav,356b2503dfdb804295a3742e65a5531c
+ipvs,EHC,0,FB1,,ipvs|EHC|michele g|49M,49,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\MICHELE G\FB1MGIACTHT49M210320170904.wav,c31d06d3288ee26c19625a23d12db0b2
+ipvs,EHC,0,PR1,,ipvs|EHC|michele g|49M,49,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\MICHELE G\PR1MGIACTHT49M210320170903.wav,19416d38d8f94af9430851108ae3113e
+ipvs,EHC,0,VA1,a,ipvs|EHC|michele g|49M,49,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\MICHELE G\VA1MGIACTHT49M210320170855.wav,f617f100e8766caee50d6f1db68124d4
+ipvs,EHC,0,VA2,a,ipvs|EHC|michele g|49M,49,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\MICHELE G\VA2MGIACTHT49M210320170856.wav,a4f6a25f1da940a80563c69c20d91d2b
+ipvs,EHC,0,VE1,e,ipvs|EHC|michele g|49M,49,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\MICHELE G\VE1MGIACTHT49M210320170856.wav,9aea131ccfb38bd988aa1e36dfff5907
+ipvs,EHC,0,VE2,e,ipvs|EHC|michele g|49M,49,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\MICHELE G\VE2MGIACTHT49M210320170857.wav,8de53f87d72ef2910ee9387c47795a3e
+ipvs,EHC,0,VI1,i,ipvs|EHC|michele g|49M,49,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\MICHELE G\VI1MGIACTHT49M210320170859.wav,38c5312b107dce24e96f4211feea5b1f
+ipvs,EHC,0,VI2,i,ipvs|EHC|michele g|49M,49,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\MICHELE G\VI2MGIACTHT49M210320170859.wav,0413630a294b6c89ff76a87cea4e5876
+ipvs,EHC,0,VO1,o,ipvs|EHC|michele g|49M,49,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\MICHELE G\VO1MGIACTHT49M210320170859.wav,d0b655b92b9bf72341473d54f3ffe6d4
+ipvs,EHC,0,VO2,o,ipvs|EHC|michele g|49M,49,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\MICHELE G\VO2MGIACTHT49M210320170900.wav,a905dd8b5fc846c2284c06275ec14120
+ipvs,EHC,0,VU1,u,ipvs|EHC|michele g|49M,49,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\MICHELE G\VU1MGIACTHT49M210320170900.wav,9d0192bb9888f8478ceb68feb725c688
+ipvs,EHC,0,VU2,u,ipvs|EHC|michele g|49M,49,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\MICHELE G\VU2MGIACTHT49M210320170901.wav,5105d58f213125d561d3ef36fd505002
+ipvs,EHC,0,B1,,ipvs|EHC|nicola p|42M,42,M,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\NICOLA P\B1NPIICEOR42M020420171805.wav,f9b7db16c5a26ddddbe28e40dd3d5787
+ipvs,EHC,0,B2,,ipvs|EHC|nicola p|42M,42,M,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\NICOLA P\B2NPIICEOR42M020420171807.wav,131f5fc0228c5f1d0d888e39302e1c00
+ipvs,EHC,0,D1,,ipvs|EHC|nicola p|42M,42,M,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\NICOLA P\D1NPIICEOR42M020420171807.wav,d6165c3dac7f9f836aa300230b7ebb1d
+ipvs,EHC,0,D2,,ipvs|EHC|nicola p|42M,42,M,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\NICOLA P\D2NPIICEOR42M020420171807.wav,9022c01f7a5102924f3b2bd4dd2b4546
+ipvs,EHC,0,FB1,,ipvs|EHC|nicola p|42M,42,M,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\NICOLA P\FB1NPIICEOR42M020420171814.wav,46215e7b68f578d8723897e5523eb892
+ipvs,EHC,0,PR1,,ipvs|EHC|nicola p|42M,42,M,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\NICOLA P\PR1NPIICEOR42M020420171813.wav,5e2d52bbe6be38a243c14ef78e1a2b8e
+ipvs,EHC,0,VA1,a,ipvs|EHC|nicola p|42M,42,M,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\NICOLA P\VA1NPIICEOR42M020420171808.wav,8655f1b9d4fdeacaa4995929400ad689
+ipvs,EHC,0,VA2,a,ipvs|EHC|nicola p|42M,42,M,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\NICOLA P\VA2NPIICEOR42M020420171809.wav,1ae9e16b3dcdcad9479914e617306c6c
+ipvs,EHC,0,VE1,e,ipvs|EHC|nicola p|42M,42,M,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\NICOLA P\VE1NPIICEOR42M020420171810.wav,6ad7a9f00305ff625f65cc04eb866785
+ipvs,EHC,0,VE2,e,ipvs|EHC|nicola p|42M,42,M,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\NICOLA P\VE2NPIICEOR42M020420171810.wav,7558cb526c26c6fc8bd561f8f2657162
+ipvs,EHC,0,VI1,i,ipvs|EHC|nicola p|42M,42,M,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\NICOLA P\VI1NPIICEOR42M020420171811.wav,c90a457edcb0770b05598d9292e6a604
+ipvs,EHC,0,VI2,i,ipvs|EHC|nicola p|42M,42,M,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\NICOLA P\VI2NPIICEOR42M020420171811.wav,6ede4be52a3d45270e1edb9b144317c9
+ipvs,EHC,0,VO1,o,ipvs|EHC|nicola p|42M,42,M,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\NICOLA P\VO1NPIICEOR42M020420171811.wav,d45d7ab6ee3222818d37b2ed53063cd8
+ipvs,EHC,0,VO2,o,ipvs|EHC|nicola p|42M,42,M,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\NICOLA P\VO2NPIICEOR42M020420171811.wav,ad22cca54597e8fe85c7f97d7c1498e2
+ipvs,EHC,0,VU1,u,ipvs|EHC|nicola p|42M,42,M,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\NICOLA P\VU1NPIICEOR42M020420171812.wav,e61d44a218fad3169c38f2f8fb991b4e
+ipvs,EHC,0,VU2,u,ipvs|EHC|nicola p|42M,42,M,02042017,data\raw\italian_dataset\22 Elderly Healthy Control\NICOLA P\VU2NPIICEOR42M020420171812.wav,31380dda6e2e6a27323d15ad5ea66bc6
+ipvs,EHC,0,B1,,ipvs|EHC|porcelli a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\PORCELLI A\B1APNOTROC49M230320170926.wav,386165cc33cff3208a637aeed9798d14
+ipvs,EHC,0,B2,,ipvs|EHC|porcelli a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\PORCELLI A\B2APNOTROC49M230320170927.wav,0a76f80c1c01229b21962cf4096a85d7
+ipvs,EHC,0,D1,,ipvs|EHC|porcelli a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\PORCELLI A\D1APNOTROC49M230320170928.wav,75c036fa54fcff22068c85b276a857cd
+ipvs,EHC,0,D2,,ipvs|EHC|porcelli a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\PORCELLI A\D2APNOTROC49M230320170928.wav,70ddbe950b6cf77a1ca853c6e2957b6d
+ipvs,EHC,0,FB1,,ipvs|EHC|porcelli a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\PORCELLI A\FB1APNOTROC49M230320170934.wav,c886139c037c686770e4e6160dea0e17
+ipvs,EHC,0,PR1,,ipvs|EHC|porcelli a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\PORCELLI A\PR1APNOTROC49M230320170933.wav,297182ddbcf0fcb3af5181b7f3b26d4c
+ipvs,EHC,0,VA1,a,ipvs|EHC|porcelli a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\PORCELLI A\VA1APNOTROC49M230320170928.wav,205ad03068a178f991fc2a13e29ac7b8
+ipvs,EHC,0,VA2,a,ipvs|EHC|porcelli a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\PORCELLI A\VA2APNOTROC49M230320170929.wav,74f5e1cd02498f6e83f9f834bcb5989f
+ipvs,EHC,0,VE1,e,ipvs|EHC|porcelli a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\PORCELLI A\VE1APNOTROC49M230320170929.wav,a5986e97a19619d579b20f35f11dfb7d
+ipvs,EHC,0,VE2,e,ipvs|EHC|porcelli a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\PORCELLI A\VE2APNOTROC49M230320170930.wav,2b1a575ba85b724a9a5ac10faa90e3c6
+ipvs,EHC,0,VI1,i,ipvs|EHC|porcelli a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\PORCELLI A\VI1APNOTROC49M230320170930.wav,c0c9d4d92d9f9a54630f6cb3c0a65a66
+ipvs,EHC,0,VI2,i,ipvs|EHC|porcelli a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\PORCELLI A\VI2APNOTROC49M230320170930.wav,78100c1b2f8bbc2e067dae0570f25c57
+ipvs,EHC,0,VO1,o,ipvs|EHC|porcelli a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\PORCELLI A\VO1APNOTROC49M230320170931.wav,c2daa742d780c69ee330113e8549364f
+ipvs,EHC,0,VO2,o,ipvs|EHC|porcelli a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\PORCELLI A\VO2APNOTROC49M230320170931.wav,97279332b60bbfd50acc42113b42f4cf
+ipvs,EHC,0,VU1,u,ipvs|EHC|porcelli a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\PORCELLI A\VU1APNOTROC49M230320170932.wav,48a9a9c8cbd7a1ec49235cf7bc301aa8
+ipvs,EHC,0,VU2,u,ipvs|EHC|porcelli a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\PORCELLI A\VU2APNOTROC49M230320170932.wav,fae95aa34ef71f00e067b96e45abbcc9
+ipvs,EHC,0,B1,,ipvs|EHC|summo l|48F,48,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\SUMMO L\B1LSUUIMGM48F230320171049.wav,a275090607c8ab474fc09ed47fdab7d7
+ipvs,EHC,0,B2,,ipvs|EHC|summo l|48F,48,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\SUMMO L\B2LSUUIMGM48F230320171050.wav,a94ef0b1601f79d9d31fc051792a3de4
+ipvs,EHC,0,D1,,ipvs|EHC|summo l|48F,48,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\SUMMO L\D1LSUUIMGM48F230320171051.wav,22d0d354d342d573c5e6294e8fab839c
+ipvs,EHC,0,D2,,ipvs|EHC|summo l|48F,48,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\SUMMO L\D2LSUUIMGM48F230320171051.wav,68ebde212099d9b68e4d46c32f68b82a
+ipvs,EHC,0,FB1,,ipvs|EHC|summo l|48F,48,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\SUMMO L\FB1LSUUIMGM48F230320171059.wav,23425f6744acf37b16451e9f526989d0
+ipvs,EHC,0,PR1,,ipvs|EHC|summo l|48F,48,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\SUMMO L\PR1LSUUIMGM48F230320171058.wav,47c4da4ea9d2583175c9802966bfac32
+ipvs,EHC,0,VA1,a,ipvs|EHC|summo l|48F,48,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\SUMMO L\VA1LSUUIMGM48F230320171053.wav,d7ccbde937abf3db209973c3682ec6ca
+ipvs,EHC,0,VA2,a,ipvs|EHC|summo l|48F,48,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\SUMMO L\VA2LSUUIMGM48F230320171053.wav,6385cd7b6101ae466e2b7fd258d2e574
+ipvs,EHC,0,VE1,e,ipvs|EHC|summo l|48F,48,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\SUMMO L\VE1LSUUIMGM48F230320171054.wav,e1224339f88012ab8a38f0a65b337c7a
+ipvs,EHC,0,VE2,e,ipvs|EHC|summo l|48F,48,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\SUMMO L\VE2LSUUIMGM48F230320171054.wav,69a37f4aad3cd0182252188b4f47fae5
+ipvs,EHC,0,VI1,i,ipvs|EHC|summo l|48F,48,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\SUMMO L\VI1LSUUIMGM48F230320171055.wav,f829e5d02787acf22df45375fa43ff00
+ipvs,EHC,0,VI2,i,ipvs|EHC|summo l|48F,48,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\SUMMO L\VI2LSUUIMGM48F230320171055.wav,5825dab376801567dd932deb2bc359a3
+ipvs,EHC,0,VO1,o,ipvs|EHC|summo l|48F,48,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\SUMMO L\VO1LSUUIMGM48F230320171056.wav,2c7ca6d69eec66568209ec3ab68f1b67
+ipvs,EHC,0,VO2,o,ipvs|EHC|summo l|48F,48,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\SUMMO L\VO2LSUUIMGM48F230320171056.wav,c020128481a8c373a79764085ecc8b1e
+ipvs,EHC,0,VU1,u,ipvs|EHC|summo l|48F,48,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\SUMMO L\VU1LSUUIMGM48F230320171057.wav,1439cdaaf8cf61063c537bbe63285a14
+ipvs,EHC,0,VU2,u,ipvs|EHC|summo l|48F,48,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\SUMMO L\VU2LSUUIMGM48F230320171057.wav,f5e232e5c2e962d06eef838a0d9929e9
+ipvs,EHC,0,B1,,ipvs|EHC|teresa m|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\TERESA M\B1TMEIRAEC54F230320171150.wav,6a25b72dcfdb99f0a937b5d3c49a2317
+ipvs,EHC,0,B2,,ipvs|EHC|teresa m|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\TERESA M\B2TMEIRAEC54F230320171152.wav,6f57d86076bfdcad768799443648ba4d
+ipvs,EHC,0,D1,,ipvs|EHC|teresa m|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\TERESA M\D1TMEIRAEC54F230320171152.wav,63ca92df0ce00212f0b64a425969a1e3
+ipvs,EHC,0,D2,,ipvs|EHC|teresa m|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\TERESA M\D2TMEIRAEC54F230320171152.wav,ae2120838813263877a7d031007cd548
+ipvs,EHC,0,FB1,,ipvs|EHC|teresa m|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\TERESA M\FB1TMEIRAEC54F230320171158.wav,54ab6c5cb610bb6ab1b6403755aa61a0
+ipvs,EHC,0,PR1,,ipvs|EHC|teresa m|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\TERESA M\PR1TMEIRAEC54F230320171157.wav,65bd2709f209e0279de79f10784c2b51
+ipvs,EHC,0,VA1,a,ipvs|EHC|teresa m|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\TERESA M\VA1TMEIRAEC54F230320171153.wav,3a8c7e18e4b4d3e5845956e66093fe88
+ipvs,EHC,0,VA2,a,ipvs|EHC|teresa m|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\TERESA M\VA2TMEIRAEC54F230320171153.wav,40a73f5d330694bc04b62867003b1cb1
+ipvs,EHC,0,VE1,e,ipvs|EHC|teresa m|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\TERESA M\VE1TMEIRAEC54F230320171154.wav,1a0c882321c5d4eed49fad40bf090dd4
+ipvs,EHC,0,VE2,e,ipvs|EHC|teresa m|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\TERESA M\VE2TMEIRAEC54F230320171154.wav,b18ede392aad0bbd2509781fd1f53741
+ipvs,EHC,0,VI1,i,ipvs|EHC|teresa m|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\TERESA M\VI1TMEIRAEC54F230320171154.wav,aa6bd853798e7e5e8a758f820c745fbe
+ipvs,EHC,0,VI2,i,ipvs|EHC|teresa m|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\TERESA M\VI2TMEIRAEC54F230320171154.wav,e8cc7f9bc52a81143d9ae3f9badf976c
+ipvs,EHC,0,VO1,o,ipvs|EHC|teresa m|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\TERESA M\VO1TMEIRAEC54F230320171155.wav,b84c5758ca775ccfd35236abd10dfde6
+ipvs,EHC,0,VO2,o,ipvs|EHC|teresa m|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\TERESA M\VO2TMEIRAEC54F230320171155.wav,ba34114af564bd32cc75a38a281b90c4
+ipvs,EHC,0,VU1,u,ipvs|EHC|teresa m|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\TERESA M\VU1TMEIRAEC54F230320171155.wav,95e3dbdb52896d5e7b5e1b4e9ccb6374
+ipvs,EHC,0,VU2,u,ipvs|EHC|teresa m|54F,54,F,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\TERESA M\VU2TMEIRAEC54F230320171155.wav,d09e133933680a82484ab32891642af0
+ipvs,EHC,0,D1,,ipvs|EHC|vitantonio d|47M,47,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITANTONIO D\D1VDIET AS47M210320170946.wav,5d5ec05f473ff767a7e2dd3766682835
+ipvs,EHC,0,D2,,ipvs|EHC|vitantonio d|47M,47,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITANTONIO D\D2VDIET AS47M210320170946.wav,1a2360c86ca169bc0b1bbd908eca12e1
+ipvs,EHC,0,PR1,,ipvs|EHC|vitantonio d|47M,47,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITANTONIO D\PR1VDIETAS47M210320170948.wav,dc7bbd56dbf1f61081a068966392e48b
+ipvs,EHC,0,VA1,a,ipvs|EHC|vitantonio d|47M,47,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITANTONIO D\VA1VDIET AS47M210320170942.wav,3bbca9d0bf42acdcfcacc6867445a5f4
+ipvs,EHC,0,VA2,a,ipvs|EHC|vitantonio d|47M,47,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITANTONIO D\VA2VDIET AS47M210320170943.wav,1d085cd9258bcccc3c4cf73b0774d132
+ipvs,EHC,0,VE1,e,ipvs|EHC|vitantonio d|47M,47,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITANTONIO D\VE1VDIET AS47M210320170943.wav,49e03c7bf0c9e86522b27a919cc03e30
+ipvs,EHC,0,VE2,e,ipvs|EHC|vitantonio d|47M,47,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITANTONIO D\VE2VDIET AS47M210320170944.wav,6122c4b0274363232b9bce443c8080a4
+ipvs,EHC,0,VI1,i,ipvs|EHC|vitantonio d|47M,47,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITANTONIO D\VI1VDIET AS47M210320170944.wav,c218d1af7cf10f8ab0c55c443a8f0b06
+ipvs,EHC,0,VI2,i,ipvs|EHC|vitantonio d|47M,47,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITANTONIO D\VI2VDIET AS47M210320170944.wav,44be13428bab1ac6688ec51dc66840dd
+ipvs,EHC,0,VO1,o,ipvs|EHC|vitantonio d|47M,47,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITANTONIO D\VO1VDIET AS47M210320170945.wav,626ddd34b28377b586862fdb218c49be
+ipvs,EHC,0,VO2,o,ipvs|EHC|vitantonio d|47M,47,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITANTONIO D\VO2VDIET AS47M210320170945.wav,6caa58429667b0833cb00d4dfa707305
+ipvs,EHC,0,VU1,u,ipvs|EHC|vitantonio d|47M,47,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITANTONIO D\VU1VDIET AS47M210320170945.wav,729f4b5e8edab82e70770c18c8fb33f8
+ipvs,EHC,0,VU2,u,ipvs|EHC|vitantonio d|47M,47,M,21032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITANTONIO D\VU2VDIET AS47M210320170945.wav,76009e878c99096806ef3d5dbb94a50d
+ipvs,EHC,0,B1,,ipvs|EHC|vito a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO A\B1VAILTFOO49M230320171029.wav,9fe75b8717c082c8eb70f83c1ac38291
+ipvs,EHC,0,B2,,ipvs|EHC|vito a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO A\B2VAILTFOO49M230320171030.wav,49f248f076e3da612e2f950329c3dde5
+ipvs,EHC,0,D1,,ipvs|EHC|vito a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO A\D1VAILTFOO49M230320171030.wav,173dbcd414015f333d698bed4e25cfee
+ipvs,EHC,0,D2,,ipvs|EHC|vito a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO A\D2VAILTFOO49M230320171031.wav,94b15eee83200276ea50205260066071
+ipvs,EHC,0,FB1,,ipvs|EHC|vito a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO A\FB1VAILTFOO49M230320171036.wav,fa7f6603ae9695e3e56e7e4e304cabf9
+ipvs,EHC,0,PR1,,ipvs|EHC|vito a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO A\PR1VAILTFOO49M230320171035.wav,fa7f41a87e7d83dcce79706c9e94c45d
+ipvs,EHC,0,VA1,a,ipvs|EHC|vito a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO A\VA1VAILTFOO49M230320171031.wav,45b0b021e6c8af74514e43a26ae8cf59
+ipvs,EHC,0,VA2,a,ipvs|EHC|vito a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO A\VA2VAILTFOO49M230320171031.wav,c77058e53e33d7343332a3a507e7c90c
+ipvs,EHC,0,VE1,e,ipvs|EHC|vito a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO A\VE1VAILTFOO49M230320171032.wav,a6c80eab52139d7940b92b61025fdede
+ipvs,EHC,0,VE2,e,ipvs|EHC|vito a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO A\VE2VAILTFOO49M230320171032.wav,14598c1d11af6f68733c83a36a7e09f0
+ipvs,EHC,0,VI1,i,ipvs|EHC|vito a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO A\VI1VAILTFOO49M230320171032.wav,62fcb8901a4211a965c46f828338735d
+ipvs,EHC,0,VI2,i,ipvs|EHC|vito a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO A\VI2VAILTFOO49M230320171033.wav,efe17874579174ae938446bfbbcdf5c4
+ipvs,EHC,0,VO1,o,ipvs|EHC|vito a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO A\VO1VAILTFOO49M230320171033.wav,4c59d892940ae75f7971c32715d801be
+ipvs,EHC,0,VO2,o,ipvs|EHC|vito a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO A\VO2VAILTFOO49M230320171033.wav,9cf5b24bcec2a5035bda383c938a48ab
+ipvs,EHC,0,VU1,u,ipvs|EHC|vito a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO A\VU1VAILTFOO49M230320171033.wav,de5ce6879a35321518478a6477fa9156
+ipvs,EHC,0,VU2,u,ipvs|EHC|vito a|49M,49,M,23032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO A\VU2VAILTFOO49M230320171034.wav,9b66ae1aa61ea2b93a57886b718a953f
+ipvs,EHC,0,B1,,ipvs|EHC|vito l|55M,55,M,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO L\B1VLIATFOO55M300320171237.wav,760603024dfccce9aff6116eb9f718ef
+ipvs,EHC,0,B2,,ipvs|EHC|vito l|55M,55,M,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO L\B2VLIATFOO55M300320171238.wav,6d1f8593f17423decfa49e5af374c758
+ipvs,EHC,0,D1,,ipvs|EHC|vito l|55M,55,M,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO L\D1VLIATFOO55M300320171244.wav,18fc707b9d8af29487e49937306f345d
+ipvs,EHC,0,D2,,ipvs|EHC|vito l|55M,55,M,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO L\D2VLIATFOO55M300320171244.wav,72f5b94e8497062fae12f2fbfddf5d39
+ipvs,EHC,0,FB1,,ipvs|EHC|vito l|55M,55,M,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO L\FB1VLIATFOO55M300320171243.wav,5e972985b41e52ab38693e16304c87d7
+ipvs,EHC,0,PR1,,ipvs|EHC|vito l|55M,55,M,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO L\PR1VLIATFOO55M300320171241.wav,fda425ce5d259b18d1d8f10a5ba9506b
+ipvs,EHC,0,VA1,a,ipvs|EHC|vito l|55M,55,M,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO L\VA1VLIATFOO55M300320171245.wav,521a81e9583d88552e941992658a7c09
+ipvs,EHC,0,VA2,a,ipvs|EHC|vito l|55M,55,M,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO L\VA2VLIATFOO55M300320171245.wav,43ee72693e4b771233b8191f26982115
+ipvs,EHC,0,VE1,e,ipvs|EHC|vito l|55M,55,M,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO L\VE1VLIATFOO55M300320171246.wav,9b1da75b2a080f139dc0f301fe02aaf0
+ipvs,EHC,0,VE2,e,ipvs|EHC|vito l|55M,55,M,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO L\VE2VLIATFOO55M300320171246.wav,2d6b976613ef58190d3e3143d57f3d22
+ipvs,EHC,0,VI1,i,ipvs|EHC|vito l|55M,55,M,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO L\VI1VLIATFOO55M300320171247.wav,a3abef402067847d03dd3f5a9af2a5c7
+ipvs,EHC,0,VI2,i,ipvs|EHC|vito l|55M,55,M,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO L\VI2VLIATFOO55M300320171247.wav,4217875d3b58e7629bd6ef45f5075faa
+ipvs,EHC,0,VO1,o,ipvs|EHC|vito l|55M,55,M,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO L\VO1VLIATFOO55M300320171247.wav,dba17b475c01f7d8d252db24dda5f655
+ipvs,EHC,0,VO2,o,ipvs|EHC|vito l|55M,55,M,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO L\VO2VLIATFOO55M300320171248.wav,c7c5c69bb08dbc4c41b131ef93c47f06
+ipvs,EHC,0,VU1,u,ipvs|EHC|vito l|55M,55,M,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO L\VU1VLIATFOO55M300320171248.wav,ea6b7d1f20a4f69f9024e52699e07515
+ipvs,EHC,0,VU2,u,ipvs|EHC|vito l|55M,55,M,30032017,data\raw\italian_dataset\22 Elderly Healthy Control\VITO L\VU2VLIATFOO55M300320171249.wav,fb4b138f949cb9f30178cabfe9ca4822
+ipvs,PD,1,B1,,ipvs|PD|domenico c|67M,67,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Domenico C\B1cdaopmoe67M2605161902.wav,cc0a021ce537fa3cfc20fe99a6907bfe
+ipvs,PD,1,B2,,ipvs|PD|domenico c|67M,67,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Domenico C\B2cdaopmoe67M2605161904.wav,6942961063a1435fd8e06c10da30bde6
+ipvs,PD,1,D1,,ipvs|PD|domenico c|67M,67,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Domenico C\D1cdaopmoe67M2605161905.wav,51b90591e0113dc433558585751a9747
+ipvs,PD,1,D2,,ipvs|PD|domenico c|67M,67,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Domenico C\D2cdaopmoe67M2605161905.wav,739c9f17f1b345689064702f7157682e
+ipvs,PD,1,FB1,,ipvs|PD|domenico c|67M,67,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Domenico C\FB1cdaopmoe67M2605161917.wav,8c4c5c20dfd90bf843c2d785e21509a4
+ipvs,PD,1,PR1,,ipvs|PD|domenico c|67M,67,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Domenico C\PR1cdaopmoe67M2605161916.wav,bfeb21b2a0f8c9148c81cc51536de9e9
+ipvs,PD,1,VA1,a,ipvs|PD|domenico c|67M,67,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Domenico C\VA1cdaopmoe67M2605161906.wav,61da17d266bbc3673e6f0316a94e092a
+ipvs,PD,1,VA2,a,ipvs|PD|domenico c|67M,67,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Domenico C\VA2cdaopmoe67M2605161907.wav,e20a504d961a27c0040a18b77c01761f
+ipvs,PD,1,VE1,e,ipvs|PD|domenico c|67M,67,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Domenico C\VE1cdaopmoe67M2605161909.wav,70e93113cc822ccbd03a0f7b3776c90b
+ipvs,PD,1,VE2,e,ipvs|PD|domenico c|67M,67,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Domenico C\VE2cdaopmoe67M2605161909.wav,8a62dcaf462abc63cb351c60775b5a88
+ipvs,PD,1,VI1,i,ipvs|PD|domenico c|67M,67,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Domenico C\VI1cdaopmoe67M2605161910.wav,67525b56995a7073cc232f70021b64ba
+ipvs,PD,1,VI2,i,ipvs|PD|domenico c|67M,67,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Domenico C\VI2cdaopmoe67M2605161911.wav,23b7cbd08bcb16f4359cd2966b5fc839
+ipvs,PD,1,VO1,o,ipvs|PD|domenico c|67M,67,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Domenico C\VO1cdaopmoe67M2605161911.wav,367f4cdd134987599c4b931f96df6b12
+ipvs,PD,1,VO2,o,ipvs|PD|domenico c|67M,67,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Domenico C\VO2cdaopmoe67M2605161912.wav,02efa151e768355a6605d3f41456e056
+ipvs,PD,1,VU1,u,ipvs|PD|domenico c|67M,67,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Domenico C\VU1cdaopmoe67M2605161913.wav,f88b7444efac6189bcb0d2eead25e30c
+ipvs,PD,1,VU2,u,ipvs|PD|domenico c|67M,67,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Domenico C\VU2cdaopmoe67M2605161913.wav,b436a3b2b2e80f964bcf35259329c253
+ipvs,PD,1,B1,,ipvs|PD|felicetta c|54F,54,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Felicetta C\B1cfaerlei54F2605161738.wav,f38620236326f2069285e66a23fda6c8
+ipvs,PD,1,B2,,ipvs|PD|felicetta c|54F,54,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Felicetta C\B2cfaerlei54F2605161740.wav,f6e34f3c724051ac2fc92ea6ad21bf04
+ipvs,PD,1,D1,,ipvs|PD|felicetta c|54F,54,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Felicetta C\D1cfaerlei54F2605161742.wav,0e5f489b867b284d3cf2db6d1b91832a
+ipvs,PD,1,D2,,ipvs|PD|felicetta c|54F,54,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Felicetta C\D2cfaerlei54F2605161742.wav,5315a0821d2d6e1df9a0174e05b8751b
+ipvs,PD,1,FB1,,ipvs|PD|felicetta c|54F,54,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Felicetta C\FB1cfaerlei54F2605161816.wav,84aa64a698105714b280f748f0761546
+ipvs,PD,1,PR1,,ipvs|PD|felicetta c|54F,54,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Felicetta C\PR1cfaerlei54F2605161815.wav,dfccceafbc9da903c0aae594f0df1b4e
+ipvs,PD,1,VA1,a,ipvs|PD|felicetta c|54F,54,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Felicetta C\VA1cfaerlei54F2605161745.wav,7bd2aa1569e31e5b00ed39934cbcd139
+ipvs,PD,1,VA2,a,ipvs|PD|felicetta c|54F,54,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Felicetta C\VA2cfaerlei54F2605161745.wav,a7cda6cfe31cd67112e747a9b2f78a7d
+ipvs,PD,1,VE1,e,ipvs|PD|felicetta c|54F,54,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Felicetta C\VE1cfaerlei54F2605161747.wav,f5fa7802d6ba365a4d25bb16ac706723
+ipvs,PD,1,VE2,e,ipvs|PD|felicetta c|54F,54,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Felicetta C\VE2cfaerlei54F2605161748.wav,2ee66ad4ac0e806697a0e2c6ac0cc3d4
+ipvs,PD,1,VI1,i,ipvs|PD|felicetta c|54F,54,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Felicetta C\VI1cfaerlei54F2605161751.wav,f31672d5e80dadeff4a5c825305addee
+ipvs,PD,1,VI2,i,ipvs|PD|felicetta c|54F,54,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Felicetta C\VI2cfaerlei54F2605161752.wav,21faa4793da73bf4ff47414e119a29cf
+ipvs,PD,1,VO1,o,ipvs|PD|felicetta c|54F,54,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Felicetta C\VO1cfaerlei54F2605161755.wav,e5851365af92adc3f4c5da7e76f37581
+ipvs,PD,1,VO2,o,ipvs|PD|felicetta c|54F,54,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Felicetta C\VO2cfaerlei54F2605161756.wav,4ab2d35ef5de1a4c662fff0dc6e11600
+ipvs,PD,1,VU1,u,ipvs|PD|felicetta c|54F,54,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Felicetta C\VU1cfaerlei54F2605161808.wav,dc737144da7940aa300d98b77768205b
+ipvs,PD,1,VU2,u,ipvs|PD|felicetta c|54F,54,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Felicetta C\VU2cfaerlei54F2605161810.wav,ca99bc2805e9386cfe152ed72344fe7b
+ipvs,PD,1,B1,,ipvs|PD|leonarda l|56F,56,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Leonarda L\B1lloeroun56F2605161922.wav,1f64455cf37975080d6907734ba3f532
+ipvs,PD,1,B2,,ipvs|PD|leonarda l|56F,56,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Leonarda L\B2lloeroun56F2605161923.wav,a2d8dd17e89e676ea7f470387499dda0
+ipvs,PD,1,D1,,ipvs|PD|leonarda l|56F,56,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Leonarda L\D1lloeroun56F2605161924.wav,0c63de9520f39a2f4a4fb9f52cdd1d09
+ipvs,PD,1,D2,,ipvs|PD|leonarda l|56F,56,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Leonarda L\D2lloeroun56F2605161924.wav,ccf8fb15baaa761031a4129f20cc5347
+ipvs,PD,1,FB1,,ipvs|PD|leonarda l|56F,56,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Leonarda L\FB1lloeroun56F2605161937.wav,b885f8750709de7ad00eeab3479abf41
+ipvs,PD,1,PR1,,ipvs|PD|leonarda l|56F,56,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Leonarda L\PR1lloeroun56F2605161936.wav,05d896d76f413677085910d29e14245d
+ipvs,PD,1,VA1,a,ipvs|PD|leonarda l|56F,56,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Leonarda L\VA1lloeroun56F2605161926.wav,2b8c492ac347b24c9af7d19fe3dcbafa
+ipvs,PD,1,VA2,a,ipvs|PD|leonarda l|56F,56,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Leonarda L\VA2lloeroun56F2605161927.wav,6bbf4193d67b59fc09e9287ea42899e3
+ipvs,PD,1,VE1,e,ipvs|PD|leonarda l|56F,56,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Leonarda L\VE1lloeroun56F2605161927.wav,5bed5968d02cc4e6e72f85d639183a3c
+ipvs,PD,1,VE2,e,ipvs|PD|leonarda l|56F,56,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Leonarda L\VE2lloeroun56F2605161928.wav,e7d47e74d35ad3e56f03c90ea2d31382
+ipvs,PD,1,VI1,i,ipvs|PD|leonarda l|56F,56,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Leonarda L\VI1lloeroun56F2605161929.wav,2d75ea9ceac0a70cb891caf6218069fb
+ipvs,PD,1,VI2,i,ipvs|PD|leonarda l|56F,56,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Leonarda L\VI2lloeroun56F2605161930.wav,c30673460769b25634c2c7047e5eed18
+ipvs,PD,1,VO1,o,ipvs|PD|leonarda l|56F,56,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Leonarda L\VO1lloeroun56F2605161931.wav,a519b4afa817e1be3aef54fed790b6a7
+ipvs,PD,1,VO2,o,ipvs|PD|leonarda l|56F,56,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Leonarda L\VO2lloeroun56F2605161931.wav,1b2750ad768188a2698cc3675b5bc1e0
+ipvs,PD,1,VU1,u,ipvs|PD|leonarda l|56F,56,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Leonarda L\VU1lloeroun56F2605161932.wav,72eb260f456754ef935f58be6c0165cb
+ipvs,PD,1,VU2,u,ipvs|PD|leonarda l|56F,56,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Leonarda L\VU2lloeroun56F2605161933.wav,5a6b2cd30a085e6955f79f3fdf2c8420
+ipvs,PD,1,B1,,ipvs|PD|lucia r|77F,77,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Lucia R\B1rlouscsi77F2605161820.wav,d45b801fc9a19a057a9c1ff2e951a160
+ipvs,PD,1,B2,,ipvs|PD|lucia r|77F,77,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Lucia R\B2rlouscsi77F2605161822.wav,daef7a0578d95f7a2906f15fa3bfd118
+ipvs,PD,1,D1,,ipvs|PD|lucia r|77F,77,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Lucia R\D1rlouscsi77F2605161822.wav,edc3accd696e496a89ae11f803adad2c
+ipvs,PD,1,D2,,ipvs|PD|lucia r|77F,77,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Lucia R\D2rlouscsi77F2605161823.wav,f006d65bd4f9a5d14bf727b819d28c88
+ipvs,PD,1,FB1,,ipvs|PD|lucia r|77F,77,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Lucia R\FB1rlouscsi77F2605161834.wav,5b976161b7c96283819f75b703661098
+ipvs,PD,1,PR1,,ipvs|PD|lucia r|77F,77,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Lucia R\PR1rlouscsi77F2605161834.wav,1c7fc028f49a8795a805a0e2e521a464
+ipvs,PD,1,VA1,a,ipvs|PD|lucia r|77F,77,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Lucia R\VA1rlouscsi77F2605161825.wav,057cf73217fc3830c22c3524bd434eff
+ipvs,PD,1,VA2,a,ipvs|PD|lucia r|77F,77,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Lucia R\VA2rlouscsi77F2605161825.wav,f3f43039596464f292d5ad15eec155af
+ipvs,PD,1,VE1,e,ipvs|PD|lucia r|77F,77,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Lucia R\VE1rlouscsi77F2605161826.wav,b311f3dc5a734e837da9016cf94ea2a5
+ipvs,PD,1,VE2,e,ipvs|PD|lucia r|77F,77,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Lucia R\VE2rlouscsi77F2605161826.wav,c6ad5fd2af06426b79f572ecfa2ab180
+ipvs,PD,1,VI1,i,ipvs|PD|lucia r|77F,77,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Lucia R\VI1rlouscsi77F2605161827.wav,e6721c9cb3cc8c75b4fc9f5deba870ce
+ipvs,PD,1,VI2,i,ipvs|PD|lucia r|77F,77,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Lucia R\VI2rlouscsi77F2605161828.wav,c18b62c10d64ce7ef8a16632ebcabe65
+ipvs,PD,1,VO1,o,ipvs|PD|lucia r|77F,77,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Lucia R\VO1rlouscsi77F2605161828.wav,342a7e0c3f1bb16daef1973f428829f8
+ipvs,PD,1,VO2,o,ipvs|PD|lucia r|77F,77,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Lucia R\VO2rlouscsi77F2605161829.wav,e5a9d76dda6e662272dceec5c6bab96d
+ipvs,PD,1,VU1,u,ipvs|PD|lucia r|77F,77,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Lucia R\VU1rlouscsi77F2605161830.wav,6c1c67b605b40f9037fd5e44ec6e055a
+ipvs,PD,1,VU2,u,ipvs|PD|lucia r|77F,77,F,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Lucia R\VU2rlouscsi77F2605161830.wav,220c7bcd205708f81378b98a06e94133
+ipvs,PD,1,B1,,ipvs|PD|roberto r|49M,49,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Roberto R\B1rriovbie49M2605161841.wav,83cdb0bb33c6e3e1d193c611e2ad6086
+ipvs,PD,1,B2,,ipvs|PD|roberto r|49M,49,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Roberto R\B2rriovbie49M2605161842.wav,0b851360fe87f8f5c90daf45faec0691
+ipvs,PD,1,D1,,ipvs|PD|roberto r|49M,49,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Roberto R\D1rriovbie49M2605161843.wav,565bdadc1e3a77d08bd2715fdc0921d7
+ipvs,PD,1,D2,,ipvs|PD|roberto r|49M,49,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Roberto R\D2rriovbie49M2605161843.wav,b59b0404fc9b18eae39e989b9d45da75
+ipvs,PD,1,FB1,,ipvs|PD|roberto r|49M,49,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Roberto R\FB1rriovbie49M2605161855.wav,d36b8f544377faf90a6597d3078217b3
+ipvs,PD,1,PR1,,ipvs|PD|roberto r|49M,49,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Roberto R\PR1rriovbie49M2605161853.wav,aea64aebd2dff7e121aaae5dbc565ae7
+ipvs,PD,1,VA1,a,ipvs|PD|roberto r|49M,49,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Roberto R\VA1rriovbie49M2605161845.wav,0c40f3b2a437aabc56a5727806145fca
+ipvs,PD,1,VA2,a,ipvs|PD|roberto r|49M,49,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Roberto R\VA2rriovbie49M2605161845.wav,0d0527361c2c60da13e16d7558a16e18
+ipvs,PD,1,VE1,e,ipvs|PD|roberto r|49M,49,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Roberto R\VE1rriovbie49M2605161846.wav,56666bcba273ef150006bf8b02929a26
+ipvs,PD,1,VE2,e,ipvs|PD|roberto r|49M,49,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Roberto R\VE2rriovbie49M2605161846.wav,db9b7140f25e048375ccec60dda7cbe2
+ipvs,PD,1,VI1,i,ipvs|PD|roberto r|49M,49,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Roberto R\VI1rriovbie49M2605161847.wav,3f82016363b22be36ba9931f6f25daee
+ipvs,PD,1,VI2,i,ipvs|PD|roberto r|49M,49,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Roberto R\VI2rriovbie49M2605161848.wav,4419c6fa47446693caa24c1d6a05c393
+ipvs,PD,1,VO1,o,ipvs|PD|roberto r|49M,49,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Roberto R\VO1rriovbie49M2605161848.wav,46aee2c41d24e18a57f3e69649861d47
+ipvs,PD,1,VO2,o,ipvs|PD|roberto r|49M,49,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Roberto R\VO2rriovbie49M2605161849.wav,23203344e9100480fb0257f3bb0cfbe1
+ipvs,PD,1,VU1,u,ipvs|PD|roberto r|49M,49,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Roberto R\VU1rriovbie49M2605161849.wav,9a4379611267119e87d2de64e1fe6c9f
+ipvs,PD,1,VU2,u,ipvs|PD|roberto r|49M,49,M,260516,data\raw\italian_dataset\28 People with Parkinson's disease\1-5\Roberto R\VU2rriovbie49M2605161850.wav,e779b8373f1eece63cca6e833f3eaa84
+ipvs,PD,1,B1,,ipvs|PD|anna b|46F,46,F,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Anna B\B1ABNINSAC46F240120171753.wav,b020b2b49d6eb26aa35ff40e695f3e9c
+ipvs,PD,1,B2,,ipvs|PD|anna b|46F,46,F,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Anna B\B2ABNINSAC46F240120171755.wav,daa6c815ec85c45c0e0a3683cf5eb0f5
+ipvs,PD,1,D1,,ipvs|PD|anna b|46F,46,F,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Anna B\D1ABNINSAC46F240120171756.wav,7b177d9ffbc7f50ed20bbdcd89a70f6b
+ipvs,PD,1,D2,,ipvs|PD|anna b|46F,46,F,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Anna B\D2ABNINSAC46F240120171756.wav,541b7c0b9ee116cec9a5018ca8c978bb
+ipvs,PD,1,FB1,,ipvs|PD|anna b|46F,46,F,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Anna B\FB1ABNINSAC46F240120171808.wav,c78a863bb9229a9794861b8369e6eeb6
+ipvs,PD,1,PR1,,ipvs|PD|anna b|46F,46,F,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Anna B\PR1ABNINSAC46F240120171807.wav,08dc372a13e658c9c6b9b7d7491ad387
+ipvs,PD,1,VA1,a,ipvs|PD|anna b|46F,46,F,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Anna B\VA1ABNINSAC46F240120171758.wav,4c214a79573f68de4943250aa4b067d2
+ipvs,PD,1,VA2,a,ipvs|PD|anna b|46F,46,F,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Anna B\VA2ABNINSAC46F240120171759.wav,d2f12d9c8844d575cb33da26bed08863
+ipvs,PD,1,VE1,e,ipvs|PD|anna b|46F,46,F,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Anna B\VE1ABNINSAC46F240120171800.wav,f04e030ac4c1e5c0efe450dbf105dde0
+ipvs,PD,1,VE2,e,ipvs|PD|anna b|46F,46,F,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Anna B\VE2ABNINSAC46F240120171801.wav,312b427f376cb8a83e0eac92bd3ce727
+ipvs,PD,1,VI1,i,ipvs|PD|anna b|46F,46,F,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Anna B\VI1ABNINSAC46F240120171801.wav,fdf9eea07c0e6603af0e283ba28da541
+ipvs,PD,1,VI2,i,ipvs|PD|anna b|46F,46,F,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Anna B\VI2ABNINSAC46F240120171802.wav,15f1e624907c2134e9096af23a3e2f13
+ipvs,PD,1,VO1,o,ipvs|PD|anna b|46F,46,F,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Anna B\VO1ABNINSAC46F240120171802.wav,789f210897e0b6dbf2e3520099152276
+ipvs,PD,1,VO2,o,ipvs|PD|anna b|46F,46,F,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Anna B\VO2ABNINSAC46F240120171803.wav,1932a9e7634be1b8d557ee41f417c859
+ipvs,PD,1,VU1,u,ipvs|PD|anna b|46F,46,F,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Anna B\VU1ABNINSAC46F240120171804.wav,4aa01051a1c8006e405fb83ceff620e1
+ipvs,PD,1,VU2,u,ipvs|PD|anna b|46F,46,F,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Anna B\VU2ABNINSAC46F240120171804.wav,616e5744221dec67abf03f26e723ddca
+ipvs,PD,1,B1,,ipvs|PD|michele c|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Michele C\B1MCIICLHL46M240120171825.wav,5fddea4a89c18dcab9d306b2d73aaa66
+ipvs,PD,1,B2,,ipvs|PD|michele c|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Michele C\B2MCIICLHL46M240120171827.wav,d20fc4bdc00f8180d3240b9b1d4bc7a7
+ipvs,PD,1,D1,,ipvs|PD|michele c|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Michele C\D1MCIICLHL46M240120171828.wav,a65e036f1e681561981eb3f86a70b660
+ipvs,PD,1,D2,,ipvs|PD|michele c|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Michele C\D2MCIICLHL46M240120171828.wav,d28eda2c77815608432755b170c7e997
+ipvs,PD,1,FB1,,ipvs|PD|michele c|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Michele C\FB1MCIICLHL46M240120171837.wav,37b745659e709ad1a7a6d161bce386b2
+ipvs,PD,1,PR1,,ipvs|PD|michele c|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Michele C\PR1MCIICLHL46M240120171836.wav,13937eb13c1c7e553e3bc31c25fa55f2
+ipvs,PD,1,VA1,a,ipvs|PD|michele c|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Michele C\VA1MCIICLHL46M240120171830.wav,685d1ad005d4d41bc0fce63b360e5b63
+ipvs,PD,1,VA2,a,ipvs|PD|michele c|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Michele C\VA2MCIICLHL46M240120171829.wav,b0b51ede988720b1892869f78c103dd6
+ipvs,PD,1,VE1,e,ipvs|PD|michele c|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Michele C\VE1MCIICLHL46M240120171830.wav,8f20082aeba37f0f82a4d4f8078dcc20
+ipvs,PD,1,VE2,e,ipvs|PD|michele c|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Michele C\VE2MCIICLHL46M240120171831.wav,230d3671be8446e20cac0c440ccaf8f0
+ipvs,PD,1,VI1,i,ipvs|PD|michele c|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Michele C\VI1MCIICLHL46M240120171831.wav,866f88a30aa6b4f0ca587fe7eb274b6d
+ipvs,PD,1,VI2,i,ipvs|PD|michele c|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Michele C\VI2MCIICLHL46M240120171832.wav,02f01cc5cd50b90ffd67359ec308519a
+ipvs,PD,1,VO1,o,ipvs|PD|michele c|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Michele C\VO1MCIICLHL46M240120171833.wav,3fc6a3a344f98a6ca753b2d20e94cd9f
+ipvs,PD,1,VO2,o,ipvs|PD|michele c|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Michele C\VO2MCIICLHL46M240120171834.wav,fb12e27afe84abff46ac5355793c32d9
+ipvs,PD,1,VU1,u,ipvs|PD|michele c|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Michele C\VU1MCIICLHL46M240120171834.wav,5b5d35a0b52fcddcd0982522005f3226
+ipvs,PD,1,VU2,u,ipvs|PD|michele c|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Michele C\VU2MCIICLHL46M240120171835.wav,d0930de9a9ea9d6266778bed796a9037
+ipvs,PD,1,B1,,ipvs|PD|nicola s|44M,44,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Nicola S\B1NSICCHOI44M240120171842.wav,4b985c90927e48d8585b74a503c7332d
+ipvs,PD,1,B2,,ipvs|PD|nicola s|44M,44,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Nicola S\B2NSICCHOI44M240120171843.wav,cddfb6ce8b504beb19ea03e2aa6e29de
+ipvs,PD,1,D1,,ipvs|PD|nicola s|44M,44,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Nicola S\D1NSICCHOI44M240120171845.wav,e5d25502d792cb2af4cebb54c92c99de
+ipvs,PD,1,D2,,ipvs|PD|nicola s|44M,44,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Nicola S\D2NSICCHOI44M240120171845.wav,3a0e9c05683b43d65b2b1cf18e7eb7d9
+ipvs,PD,1,FB1,,ipvs|PD|nicola s|44M,44,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Nicola S\FB1NSICCHOI44M240120171852.wav,02fc930cf5dc0f7348620bd82567fa13
+ipvs,PD,1,PR1,,ipvs|PD|nicola s|44M,44,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Nicola S\PR1NSICCHOI44M240120171851.wav,7ad64508c67bd6ccb1b1309d9ab5a90d
+ipvs,PD,1,VA1,a,ipvs|PD|nicola s|44M,44,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Nicola S\VA1NSICCHOI44M240120171845.wav,b0cc7e5108f696cc2dad42a2a5646de5
+ipvs,PD,1,VA2,a,ipvs|PD|nicola s|44M,44,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Nicola S\VA2NSICCHOI44M240120171846.wav,c41669b052af588b1cecbbbe9b51795b
+ipvs,PD,1,VE1,e,ipvs|PD|nicola s|44M,44,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Nicola S\VE1NSICCHOI44M240120171847.wav,1d41cf0cd86782eae1f7ee1cd2b7b837
+ipvs,PD,1,VE2,e,ipvs|PD|nicola s|44M,44,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Nicola S\VE2NSICCHOI44M240120171847.wav,394300c52693a9faa300359bd3b7a0e3
+ipvs,PD,1,VI1,i,ipvs|PD|nicola s|44M,44,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Nicola S\VI1NSICCHOI44M240120171848.wav,01b03ccf88faeaae816df8a80f1d3667
+ipvs,PD,1,VI2,i,ipvs|PD|nicola s|44M,44,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Nicola S\VI2NSICCHOI44M240120171848.wav,ab4ba5e43043874cbc22337bcebfef0b
+ipvs,PD,1,VO1,o,ipvs|PD|nicola s|44M,44,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Nicola S\VO1NSICCHOI44M240120171848.wav,fac6df89882e50d40b54f2723002e376
+ipvs,PD,1,VO2,o,ipvs|PD|nicola s|44M,44,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Nicola S\VO2NSICCHOI44M240120171849.wav,92db111ca47c598637bbe7d785a58599
+ipvs,PD,1,VU1,u,ipvs|PD|nicola s|44M,44,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Nicola S\VU1NSICCHOI44M240120171849.wav,a7c3b19739728949a0c59c5f8c580854
+ipvs,PD,1,VU2,u,ipvs|PD|nicola s|44M,44,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Nicola S\VU2NSICCHOI44M240120171850.wav,2efa2ce242cf2db7f20898a08436b378
+ipvs,PD,1,B1,,ipvs|PD|roberto l|42M,42,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto L\B1RLOABREE42M240120171942.wav,f9d28407c88718b1b664c3b649af9961
+ipvs,PD,1,B2,,ipvs|PD|roberto l|42M,42,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto L\B2RLOABREE42M240120171944.wav,b87a9f4afc8204cb981f8963e91b5e27
+ipvs,PD,1,D1,,ipvs|PD|roberto l|42M,42,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto L\D1RLOABREE42M240120171944.wav,54e339582da64a5fc4bbe703a0293bbe
+ipvs,PD,1,D2,,ipvs|PD|roberto l|42M,42,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto L\D2RLOABREE42M240120171946.wav,e5141061546ce335df998eeb006de1a5
+ipvs,PD,1,FB1,,ipvs|PD|roberto l|42M,42,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto L\FB1RLOABREE42M240120171955.wav,242844d23e6548f27cd7fa0aaacc34d3
+ipvs,PD,1,PR1,,ipvs|PD|roberto l|42M,42,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto L\PR1RLOABREE42M240120171954.wav,dfedb00af4868ac8cd44da1cfe70add0
+ipvs,PD,1,VA1,a,ipvs|PD|roberto l|42M,42,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto L\VA1RLOABREE42M240120171947.wav,0b6b8a53c777a1e9eee36df16782276e
+ipvs,PD,1,VA2,a,ipvs|PD|roberto l|42M,42,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto L\VA2RLOABREE42M240120171947.wav,cd5d6c0d573425696cd108686d38226a
+ipvs,PD,1,VE1,e,ipvs|PD|roberto l|42M,42,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto L\VE1RLOABREE42M240120171948.wav,d1f0f471e8466e304f0bc17ab432d015
+ipvs,PD,1,VE2,e,ipvs|PD|roberto l|42M,42,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto L\VE2RLOABREE42M240120171949.wav,3690bf9553cf1230a4161cd8117eb4dd
+ipvs,PD,1,VI1,i,ipvs|PD|roberto l|42M,42,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto L\VI1RLOABREE42M240120171949.wav,178009f3e106ad4663be8502965de250
+ipvs,PD,1,VI2,i,ipvs|PD|roberto l|42M,42,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto L\VI2RLOABREE42M240120171950.wav,8d8b39b501045444ade6c561b0d12e5c
+ipvs,PD,1,VO1,o,ipvs|PD|roberto l|42M,42,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto L\VO1RLOABREE42M240120171950.wav,d3323bb10d0a2a4e6031de00a3d20186
+ipvs,PD,1,VO2,o,ipvs|PD|roberto l|42M,42,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto L\VO2RLOABREE42M240120171951.wav,ad13e80276f1347ed46b7cb292d76025
+ipvs,PD,1,VU1,u,ipvs|PD|roberto l|42M,42,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto L\VU1RLOABREE42M240120171951.wav,c2137c3a03a26524938afb3c34078fba
+ipvs,PD,1,VU2,u,ipvs|PD|roberto l|42M,42,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto L\VU2RLOABREE42M240120171952.wav,a1988189510e01c97e890ba008e31e90
+ipvs,PD,1,B1,,ipvs|PD|roberto r|49M,49,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto R\B1RROIBVEI49M240120171859.wav,bc7330b705f4ed16340b95d52311d223
+ipvs,PD,1,B2,,ipvs|PD|roberto r|49M,49,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto R\B2RROIBVEI49M240120171902.wav,c0beb4f60cbb88a811ccad8329c4d747
+ipvs,PD,1,D1,,ipvs|PD|roberto r|49M,49,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto R\D1RROIBVEI49M240120171903.wav,150835ef3c5a35ae925860e684b3ae42
+ipvs,PD,1,D2,,ipvs|PD|roberto r|49M,49,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto R\D2RROIBVEI49M240120171903.wav,396ecd13e35f5d8453faec836d671b87
+ipvs,PD,1,FB1,,ipvs|PD|roberto r|49M,49,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto R\FB1RROIBVEI49M240120171914.wav,6a1c8988cdff1dae44e93963d8c75209
+ipvs,PD,1,PR1,,ipvs|PD|roberto r|49M,49,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto R\PR1RROIBVEI49M240120171913.wav,3ed0e073607d0ae18b50140f2131d5f0
+ipvs,PD,1,VA1,a,ipvs|PD|roberto r|49M,49,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto R\VA1RROIBVEI49M240120171904.wav,4c2502566c6fd42ecc1ca166880ed1a0
+ipvs,PD,1,VA2,a,ipvs|PD|roberto r|49M,49,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto R\VA2RROIBVEI49M240120171905.wav,74b5e759a4ca63982ed63fdac318c17c
+ipvs,PD,1,VE1,e,ipvs|PD|roberto r|49M,49,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto R\VE1RROIBVEI49M240120171906.wav,6a4be5856f9747a671023f15338bd2d7
+ipvs,PD,1,VE2,e,ipvs|PD|roberto r|49M,49,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto R\VE2RROIBVEI49M240120171907.wav,41a8f2a2b6245178eb42eacd30684469
+ipvs,PD,1,VI1,i,ipvs|PD|roberto r|49M,49,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto R\VI1RROIBVEI49M240120171908.wav,bbfadf473b3eea8094db293e2538c9cd
+ipvs,PD,1,VI2,i,ipvs|PD|roberto r|49M,49,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto R\VI2RROIBVEI49M240120171909.wav,d814f1faabd283b7003eb716a8475452
+ipvs,PD,1,VO1,o,ipvs|PD|roberto r|49M,49,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto R\VO1RROIBVEI49M240120171910.wav,764edcb6c59cc2b7044828700165e76b
+ipvs,PD,1,VO2,o,ipvs|PD|roberto r|49M,49,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto R\VO2RROIBVEI49M240120171910.wav,8c06f5602f6d9576d9eb165cce791461
+ipvs,PD,1,VU1,u,ipvs|PD|roberto r|49M,49,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto R\VU1RROIBVEI49M240120171911.wav,72c3d9cf631ad20087f16fbf72d5cc3a
+ipvs,PD,1,VU2,u,ipvs|PD|roberto r|49M,49,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Roberto R\VU2RROIBVEI49M240120171911.wav,f04c713c4c5b72de0df1b3b10e0f3965
+ipvs,PD,1,B1,,ipvs|PD|vito s|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Vito S\B1VSIPTIOZ46M240120171920.wav,b8160f0f6a18fafef27a3c3c18c8c8a0
+ipvs,PD,1,B2,,ipvs|PD|vito s|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Vito S\B2VSIPTIOZ46M240120171922.wav,168772f0187e6f36a1e2e1f1810df229
+ipvs,PD,1,D1,,ipvs|PD|vito s|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Vito S\D1VSIPTIOZ46M240120171923.wav,3476484731d86360a33b806adf02c95b
+ipvs,PD,1,D2,,ipvs|PD|vito s|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Vito S\D2VSIPTIOZ46M240120171923.wav,fb760821b03e0b817d8ec7f53b0c9b11
+ipvs,PD,1,FB1,,ipvs|PD|vito s|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Vito S\FB1VSIPTIOZ46M240120171936.wav,6b6009bd27acf363ec085adb2843630c
+ipvs,PD,1,PR1,,ipvs|PD|vito s|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Vito S\PR1VSIPTIOZ46M240120171935.wav,c38430d5e2092ccec4ebc62c97cdc67e
+ipvs,PD,1,VA1,a,ipvs|PD|vito s|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Vito S\VA1VSIPTIOZ46M240120171924.wav,84605d981100a14b66e57266c6f1b1e3
+ipvs,PD,1,VA2,a,ipvs|PD|vito s|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Vito S\VA2VSIPTIOZ46M240120171925.wav,afa951989ae5a0e1776f1ebf65fb84cc
+ipvs,PD,1,VE1,e,ipvs|PD|vito s|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Vito S\VE1VSIPTIOZ46M240120171926.wav,b548f01e6029473d43a2eb02dbd029b7
+ipvs,PD,1,VE2,e,ipvs|PD|vito s|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Vito S\VE2VSIPTIOZ46M240120171927.wav,be1d4ee1aaa165298b4f863f46534636
+ipvs,PD,1,VI1,i,ipvs|PD|vito s|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Vito S\VI1VSIPTIOZ46M240120171928.wav,6951811f1c8867acd6a1807a412b0b58
+ipvs,PD,1,VI2,i,ipvs|PD|vito s|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Vito S\VI2VSIPTIOZ46M240120171928.wav,d670492f2e5bfe16eeff7c1eddbc7dbc
+ipvs,PD,1,VO1,o,ipvs|PD|vito s|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Vito S\VO1VSIPTIOZ46M240120171929.wav,73f5f85a358aeb9585ee527f5c9b5548
+ipvs,PD,1,VO2,o,ipvs|PD|vito s|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Vito S\VO2VSIPTIOZ46M240120171930.wav,5b1e454ddf4d1f8296318c308e2c1552
+ipvs,PD,1,VU1,u,ipvs|PD|vito s|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Vito S\VU1VSIPTIOZ46M240120171932.wav,67d29db97816cf3e9c54576e4cda5db3
+ipvs,PD,1,VU2,u,ipvs|PD|vito s|46M,46,M,24012017,data\raw\italian_dataset\28 People with Parkinson's disease\11-16\Vito S\VU2VSIPTIOZ46M240120171932.wav,bfe26252068b2d99b03652f58284080b
+ipvs,PD,1,B1,,ipvs|PD|antonia g|52F,52,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Antonia G\B1AGNUTGOL52F100220171041.wav,5b0d2e95322466710277f43c7502b050
+ipvs,PD,1,B2,,ipvs|PD|antonia g|52F,52,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Antonia G\B2AGNUTGOL52F100220171045.wav,6e9ed7961fed4a3a66b429f56a3b5ec3
+ipvs,PD,1,D1,,ipvs|PD|antonia g|52F,52,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Antonia G\D1AGNUTGOL52F100220171046.wav,b173bb785355ba000282fd24e77bed0e
+ipvs,PD,1,D2,,ipvs|PD|antonia g|52F,52,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Antonia G\D2AGNUTGOL52F100220171046.wav,34fa4d1fee27ecd0a4e4a40f7701dca7
+ipvs,PD,1,FB1,,ipvs|PD|antonia g|52F,52,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Antonia G\FB1AGNUTGOL52F100220171059.wav,cd1aab1bd916b50d0a419b4d077ae767
+ipvs,PD,1,PR1,,ipvs|PD|antonia g|52F,52,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Antonia G\PR1AGNUTGOL52F100220171057.wav,44acd00d89b26eb67e46bc714a70e4b4
+ipvs,PD,1,VA1,a,ipvs|PD|antonia g|52F,52,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Antonia G\VA1AGNUTGOL52F100220171049.wav,bb6b6ff7e50d33515ef5b12281477bda
+ipvs,PD,1,VA2,a,ipvs|PD|antonia g|52F,52,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Antonia G\VA2AGNUTGOL52F100220171049.wav,9d5bb77ac4612b86c48de3b400cf9559
+ipvs,PD,1,VE1,e,ipvs|PD|antonia g|52F,52,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Antonia G\VE1AGNUTGOL52F100220171050.wav,d04882acd771bdb77eff4e2b8f68b6cf
+ipvs,PD,1,VE2,e,ipvs|PD|antonia g|52F,52,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Antonia G\VE2AGNUTGOL52F100220171049.wav,4ebf7eb4ab37cd525ab410c98e523ce8
+ipvs,PD,1,VI1,i,ipvs|PD|antonia g|52F,52,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Antonia G\VI1AGNUTGOL52F100220171051.wav,87dd2e0600dcc0df461d7cf389f3dfc2
+ipvs,PD,1,VI2,i,ipvs|PD|antonia g|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Antonia G\VI2AGNUTGOL63F100220171052.wav,bfc5755b67a837a069ce5e9966ef2784
+ipvs,PD,1,VO1,o,ipvs|PD|antonia g|52F,52,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Antonia G\VO1AGNUTGOL52F100220171052.wav,11a6b7246684546bcc1ebc176d08a908
+ipvs,PD,1,VO2,o,ipvs|PD|antonia g|52F,52,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Antonia G\VO2AGNUTGOL52F100220171053.wav,668b8c0830394fbefee8b903c9e42b42
+ipvs,PD,1,VU1,u,ipvs|PD|antonia g|52F,52,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Antonia G\VU1AGNUTGOL52F100220171054.wav,7cd082372b5cbb34e50f1bfef020ff43
+ipvs,PD,1,VU2,u,ipvs|PD|antonia g|52F,52,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Antonia G\VU2AGNUTGOL52F100220171054.wav,4dbb82977d6a801f9b256bdbc9001b3d
+ipvs,PD,1,B1,,ipvs|PD|daria l|37F,37,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Daria L\B1DLAARCII37F100220171111.wav,f3737b52863ae4c6ad11647498c43b17
+ipvs,PD,1,D1,,ipvs|PD|daria l|37F,37,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Daria L\D1DLAARCII37F100220171113.wav,efb22c187a55a316acdabb9534387f4e
+ipvs,PD,1,D2,,ipvs|PD|daria l|37F,37,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Daria L\D2DLAARCII37F100220171113.wav,52267e4e388742f26bf8b86d74e69f86
+ipvs,PD,1,FB1,,ipvs|PD|daria l|37F,37,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Daria L\FB1DLAARCII37F100220171125.wav,c39792367ea5f2c6504e64b319148368
+ipvs,PD,1,PR1,,ipvs|PD|daria l|37F,37,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Daria L\PR1DLAARCII37F100220171123.wav,0343f8890e991884402d67299f3bf6bd
+ipvs,PD,1,VA1,a,ipvs|PD|daria l|37F,37,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Daria L\VA1DLAARCII37F100220171114.wav,57ce15aefc8347eb1f5bde17f3984605
+ipvs,PD,1,VA2,a,ipvs|PD|daria l|37F,37,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Daria L\VA2DLAARCII37F100220171114.wav,918682d5b484a0c82b40cbf9ca3564ac
+ipvs,PD,1,VE1,e,ipvs|PD|daria l|37F,37,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Daria L\VE1DLAARCII37F100220171115.wav,5bfb1fd0d412174aeb3fa43f440ab2eb
+ipvs,PD,1,VE2,e,ipvs|PD|daria l|37F,37,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Daria L\VE2DLAARCII37F100220171115.wav,b7bebe573ca483dacb0112c41223f49c
+ipvs,PD,1,VI1,i,ipvs|PD|daria l|37F,37,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Daria L\VI1DLAARCII37F100220171116.wav,25f757e87867596a53eba5a727cd0a5b
+ipvs,PD,1,VI2,i,ipvs|PD|daria l|37F,37,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Daria L\VI2DLAARCII37F100220171117.wav,bc08d8c9fb2283056c44aeb39c3612d9
+ipvs,PD,1,VO1,o,ipvs|PD|daria l|37F,37,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Daria L\VO1DLAARCII37F100220171117.wav,bc2509d56751d209ee654d7a704f895d
+ipvs,PD,1,VO2,o,ipvs|PD|daria l|37F,37,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Daria L\VO2DLAARCII37F100220171117.wav,cddb409587ec3b1ace07860b685d8014
+ipvs,PD,1,VU1,u,ipvs|PD|daria l|37F,37,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Daria L\VU1DLAARCII37F100220171119.wav,0b00c42be38701051590001cc71f0896
+ipvs,PD,1,VU2,u,ipvs|PD|daria l|37F,37,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Daria L\VU2DLAARCII37F100220171119.wav,0eb083c29fa92d639a3f2645986ced70
+ipvs,PD,1,B1,,ipvs|PD|giovanni m|44M,44,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni M\B1GMIAOSVI44M100220170942.wav,60eab2b4e4663e0f2cff1edd2adbee3d
+ipvs,PD,1,B2,,ipvs|PD|giovanni m|44M,44,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni M\B2GMIAOSVI44M100220170944.wav,d7a01eebe2b0d0703e26792a972b52c8
+ipvs,PD,1,D1,,ipvs|PD|giovanni m|44M,44,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni M\D1GMIAOSVI44M100220170945.wav,18548e110f71e689713fe2296c484797
+ipvs,PD,1,D2,,ipvs|PD|giovanni m|44M,44,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni M\D2GMIAOSVI44M100220170945.wav,ac2a021d7542a208e67724e886a9bf23
+ipvs,PD,1,FB1,,ipvs|PD|giovanni m|44M,44,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni M\FB1GMIAOSVI44M100220170952.wav,679accc1a114c5b118fbfefa99fed947
+ipvs,PD,1,PR1,,ipvs|PD|giovanni m|44M,44,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni M\PR1GMIAOSVI44M100220170951.wav,e2c4a887313a83ac3774ed5788f581d4
+ipvs,PD,1,VA1,a,ipvs|PD|giovanni m|44M,44,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni M\VA1GMIAOSVI44M100220170946.wav,badef8a3b90b05c2955f14c69de4cc72
+ipvs,PD,1,VA2,a,ipvs|PD|giovanni m|44M,44,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni M\VA2GMIAOSVI44M100220170946.wav,3aed3374b3e56b9550bb5210de2b9713
+ipvs,PD,1,VE1,e,ipvs|PD|giovanni m|44M,44,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni M\VE1GMIAOSVI44M100220170947.wav,efcc7459702f0615676277eeb02ecfeb
+ipvs,PD,1,VE2,e,ipvs|PD|giovanni m|44M,44,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni M\VE2GMIAOSVI44M100220170947.wav,41a6523eb90614753e7bb3d3e1543dc4
+ipvs,PD,1,VI1,i,ipvs|PD|giovanni m|44M,44,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni M\VI1GMIAOSVI44M100220170948.wav,4edded7bd25e84aa92b417d119a652b3
+ipvs,PD,1,VI2,i,ipvs|PD|giovanni m|44M,44,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni M\VI2GMIAOSVI44M100220170948.wav,56e62cd7cae79d28c321f2411aaf2550
+ipvs,PD,1,VO1,o,ipvs|PD|giovanni m|44M,44,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni M\VO1GMIAOSVI44M100220170948.wav,401e2ea7e5adda0923f1e12e7aa2d846
+ipvs,PD,1,VO2,o,ipvs|PD|giovanni m|44M,44,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni M\VO2GMIAOSVI44M100220170949.wav,0c3abda87ab964c179554d3c735e610c
+ipvs,PD,1,VU1,u,ipvs|PD|giovanni m|44M,44,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni M\VU1GMIAOSVI44M100220170949.wav,9100c6cd4de1aeb7bffa4cb0480cfefd
+ipvs,PD,1,VU2,u,ipvs|PD|giovanni m|44M,44,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni M\VU2GMIAOSVI44M100220170949.wav,09eac04300eb4714f070b6f20c53b8db
+ipvs,PD,1,B1,,ipvs|PD|giovanni n|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni N\B1GNIEOGVL47M100220171213.wav,276a5f114444696b5e22582ac13cac44
+ipvs,PD,1,B2,,ipvs|PD|giovanni n|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni N\B2GNIEOGVL47M100220171214.wav,cbc8a6ce0fd43175103cdf829b9a6c25
+ipvs,PD,1,D1,,ipvs|PD|giovanni n|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni N\D1GNIEOGVL47M100220171215.wav,6ed8bf3a977aa7840371acb56333dad7
+ipvs,PD,1,D2,,ipvs|PD|giovanni n|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni N\D2GNIEOGVL47M100220171215.wav,9309403b9c59d4a8ae3fbaae7b9679eb
+ipvs,PD,1,FB1,,ipvs|PD|giovanni n|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni N\FB1GNIEOGVL47M100220171227.wav,3a46d0ba1350ea25052ab3695addd769
+ipvs,PD,1,PR1,,ipvs|PD|giovanni n|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni N\PR1GNIEOGVL47M100220171226.wav,9ab5ecb11269bd0c8e0cfeb3fcdf5508
+ipvs,PD,1,VA1,a,ipvs|PD|giovanni n|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni N\VA1GNIEOGVL47M100220171216.wav,a180a39dcae201c740463933ba76993c
+ipvs,PD,1,VA2,a,ipvs|PD|giovanni n|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni N\VA2GNIEOGVL47M100220171217.wav,6943b37628f94b663d8b5c03df8b52e9
+ipvs,PD,1,VE1,e,ipvs|PD|giovanni n|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni N\VE1GNIEOGVL47M100220171217.wav,73a28fbfb9b08ed84a53b422d1dbbda7
+ipvs,PD,1,VE2,e,ipvs|PD|giovanni n|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni N\VE2GNIEOGVL47M100220171217.wav,b8ef8ee8baf2d493aa50382605a1b8f4
+ipvs,PD,1,VI1,i,ipvs|PD|giovanni n|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni N\VI1GNIEOGVL47M100220171218.wav,40036fca18464b8ae957d79f6d73e52b
+ipvs,PD,1,VI2,i,ipvs|PD|giovanni n|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni N\VI2GNIEOGVL47M100220171219.wav,3b0ef6fc575ee429c62230c40c7dbab2
+ipvs,PD,1,VO1,o,ipvs|PD|giovanni n|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni N\VO1GNIEOGVL47M100220171223.wav,aa042a8e18789e4b9d0fe1ef1da66199
+ipvs,PD,1,VO2,o,ipvs|PD|giovanni n|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni N\VO2GNIEOGVL47M100220171224.wav,533712b0a3e612d7155d15c6a1b79649
+ipvs,PD,1,VU1,u,ipvs|PD|giovanni n|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni N\VU1GNIEOGVL47M100220171224.wav,2ccf43cf7ddeed013e4145ba248abe59
+ipvs,PD,1,VU2,u,ipvs|PD|giovanni n|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giovanni N\VU2GNIEOGVL47M100220171224.wav,e602d36e9ac3f27b8064958a22ee1df0
+ipvs,PD,1,B1,,ipvs|PD|giulia l|50F,50,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia L\B1GLIAUDLO50F100220171257.wav,e6a62f47e2e4dce0bfadb43a89818edc
+ipvs,PD,1,B2,,ipvs|PD|giulia l|50F,50,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia L\B2GLIAUDLO50F100220171259.wav,87f94411e6e80224421ebf67f79b9ed0
+ipvs,PD,1,D1,,ipvs|PD|giulia l|50F,50,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia L\D1GLIAUDLO50F100220171259.wav,60a4f1f6b05af00f26725112fa3ca39c
+ipvs,PD,1,D2,,ipvs|PD|giulia l|50F,50,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia L\D2GLIAUDLO50F100220171300.wav,70306e419b461252d60853904c4b3073
+ipvs,PD,1,FB1,,ipvs|PD|giulia l|50F,50,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia L\FB1GLIAUDLO50F100220171308.wav,6cbbd482a1e33dbae58dc2ecd29bb911
+ipvs,PD,1,PR1,,ipvs|PD|giulia l|50F,50,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia L\PR1GLIAUDLO50F100220171307.wav,fd245b3369844ce27b88440acc44965c
+ipvs,PD,1,VA1,a,ipvs|PD|giulia l|50F,50,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia L\VA1GLIAUDLO50F100220171301.wav,a5ff10914b2e6221ebe45c1bba0b028c
+ipvs,PD,1,VA2,a,ipvs|PD|giulia l|50F,50,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia L\VA2GLIAUDLO50F100220171301.wav,24e1a41007058d043bd41ea9455895e7
+ipvs,PD,1,VE1,e,ipvs|PD|giulia l|50F,50,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia L\VE1GLIAUDLO50F100220171302.wav,fa93a907403d0c15a9fb90c5b7eeb730
+ipvs,PD,1,VE2,e,ipvs|PD|giulia l|50F,50,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia L\VE2GLIAUDLO50F100220171302.wav,1c23cec707c84deaf9d555f5c44132a1
+ipvs,PD,1,VI1,i,ipvs|PD|giulia l|50F,50,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia L\VI1GLIAUDLO50F100220171303.wav,3b0ba96d1256583925499a7c0a9283b4
+ipvs,PD,1,VI2,i,ipvs|PD|giulia l|50F,50,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia L\VI2GLIAUDLO50F100220171303.wav,966b1e66663517366ba1cce2d1a0b14f
+ipvs,PD,1,VO1,o,ipvs|PD|giulia l|50F,50,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia L\VO1GLIAUDLO50F100220171304.wav,1c7b790154136666fc918c051b394b25
+ipvs,PD,1,VO2,o,ipvs|PD|giulia l|50F,50,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia L\VO2GLIAUDLO50F100220171304.wav,70263ab6724a62dce5ad36a890c34c7b
+ipvs,PD,1,VU1,u,ipvs|PD|giulia l|50F,50,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia L\VU1GLIAUDLO50F100220171305.wav,038419a33fa78389440fa661e94a3992
+ipvs,PD,1,VU2,u,ipvs|PD|giulia l|50F,50,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia L\VU2GLIAUDLO50F100220171306.wav,0a3e49a51bb9a51991ed344d47b208d9
+ipvs,PD,1,B1,,ipvs|PD|giulia p|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia P\B1GPIUUGLL63F100220171020.wav,bb2718214e94e055ead0c771a9bf8734
+ipvs,PD,1,B2,,ipvs|PD|giulia p|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia P\B2GPIUUGLL63F100220171021.wav,bb2718214e94e055ead0c771a9bf8734
+ipvs,PD,1,D1,,ipvs|PD|giulia p|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia P\D1GPIUUGLL63F100220171022.wav,77c6e22f840172ec8b04a792fee4703f
+ipvs,PD,1,D2,,ipvs|PD|giulia p|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia P\D2GPIUUGLL63F100220171022.wav,8f6c60b9a0bbf52ff0be23907091729d
+ipvs,PD,1,FB1,,ipvs|PD|giulia p|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia P\FB1GPIUUGLL63F100220171030.wav,06920f438b7c30101ecec105b6fe67e1
+ipvs,PD,1,PR1,,ipvs|PD|giulia p|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia P\PR1GPIUUGLL63F100220171029.wav,0566a2caa29a3cdf761815b88e042eb6
+ipvs,PD,1,VA1,a,ipvs|PD|giulia p|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia P\VA1GPIUUGLL63F100220171023.wav,7b1cd1afd302e67ca8891d7c22fd6df5
+ipvs,PD,1,VA2,a,ipvs|PD|giulia p|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia P\VA2GPIUUGLL63F100220171024.wav,af061c8f742a7f41203c3a13cc1736be
+ipvs,PD,1,VE1,e,ipvs|PD|giulia p|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia P\VE1GPIUUGLL63F100220171024.wav,d9433c1fb1f0990a4f444d2ef8985ce3
+ipvs,PD,1,VE2,e,ipvs|PD|giulia p|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia P\VE2GPIUUGLL63F100220171025.wav,bed951706b103417d1c63859e1161e68
+ipvs,PD,1,VI1,i,ipvs|PD|giulia p|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia P\VI1GPIUUGLL63F100220171025.wav,18a9369cf966bcade298e358ce663492
+ipvs,PD,1,VI2,i,ipvs|PD|giulia p|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia P\VI2GPIUUGLL63F100220171026.wav,f7c2a6b0fa7aa5aab8603e0f6b300247
+ipvs,PD,1,VO1,o,ipvs|PD|giulia p|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia P\VO1GPIUUGLL63F100220171026.wav,d6c4efd93a1352fb3c407a7e07bed981
+ipvs,PD,1,VO2,o,ipvs|PD|giulia p|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia P\VO2GPIUUGLL63F100220171027.wav,bb4c9ee44687fe54ebe05c7f78d6712f
+ipvs,PD,1,VU1,u,ipvs|PD|giulia p|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia P\VU1GPIUUGLL63F100220171027.wav,3b2f6ecd776b5a1e50bd4560ea30cddc
+ipvs,PD,1,VU2,u,ipvs|PD|giulia p|63F,63,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giulia P\VU2GPIUUGLL63F100220171027.wav,8320ff191f81522db1606a20eae69ca9
+ipvs,PD,1,B1,,ipvs|PD|giustina m|39F,39,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giustina M\B1GMIAUSST39F100220171156.wav,07a23f7eeb439054ceb571fe4f767a16
+ipvs,PD,1,D1,,ipvs|PD|giustina m|39F,39,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giustina M\D1GMIAUSST39F100220171157.wav,a0a0622655d1e3a100d366f17c8eee6d
+ipvs,PD,1,D2,,ipvs|PD|giustina m|39F,39,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giustina M\D2GMIAUSST39F100220171158.wav,9c9a4032ac7bb2e1742ccf8af8f72756
+ipvs,PD,1,FB1,,ipvs|PD|giustina m|39F,39,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giustina M\FB1GMIAUSST39F100220171206.wav,f2815409e9d836632b8f68deab4ee48b
+ipvs,PD,1,PR1,,ipvs|PD|giustina m|39F,39,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giustina M\PR1GMIAUSST39F100220171204.wav,45f9ca6eb945bbec8ba7babfb27a926d
+ipvs,PD,1,VA1,a,ipvs|PD|giustina m|39F,39,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giustina M\VA1GMIAUSST39F100220171159.wav,30cc2a188ddd9194d679c91d7ea851a5
+ipvs,PD,1,VE1,e,ipvs|PD|giustina m|39F,39,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giustina M\VE1GMIAUSST39F100220171159.wav,4d4dafe516e16e96d6d0ddb6e2d8b1b2
+ipvs,PD,1,VI1,i,ipvs|PD|giustina m|39F,39,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giustina M\VI1GMIAUSST39F100220171200.wav,491359a4336657e1a6d5f0b92bf7b154
+ipvs,PD,1,VO1,o,ipvs|PD|giustina m|39F,39,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giustina M\VO1GMIAUSST39F100220171200.wav,26c53c465eeca70ca67bb95707f4b231
+ipvs,PD,1,VU1,u,ipvs|PD|giustina m|39F,39,F,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Giustina M\VU1GMIAUSST39F100220171200.wav,433ebf52e96d5c0fea990d4ea48c7596
+ipvs,PD,1,B1,,ipvs|PD|mario b|45M,45,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Mario B\B1MBAUROIN45M100220171003.wav,dd2dadf193ac24d4c792e3c52599eee3
+ipvs,PD,1,B2,,ipvs|PD|mario b|45M,45,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Mario B\B2MBAUROIN45M100220171006.wav,4788ec574f3ffc8da9eb2292bd1934a1
+ipvs,PD,1,D1,,ipvs|PD|mario b|45M,45,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Mario B\D1MBAUROIN45M100220171006.wav,273cb120967cf8138dce381651a36de0
+ipvs,PD,1,D2,,ipvs|PD|mario b|45M,45,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Mario B\D2MBAUROIN45M100220171006.wav,47a27db5d54197a6f351b7a9660fc6cd
+ipvs,PD,1,FB1,,ipvs|PD|mario b|45M,45,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Mario B\FB1MBAUROIN45M100220171015.wav,b831bc929adcc2eefd0d4a3a603402ed
+ipvs,PD,1,PR1,,ipvs|PD|mario b|45M,45,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Mario B\PR1MBAUROIN45M100220171014.wav,f2d94c0f946a3c7a49647ffe2c33a26f
+ipvs,PD,1,VA1,a,ipvs|PD|mario b|45M,45,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Mario B\VA1MBAUROIN45M100220171007.wav,19b075204c8c360faeccf710142de0ca
+ipvs,PD,1,VA2,a,ipvs|PD|mario b|45M,45,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Mario B\VA2MBAUROIN45M100220171008.wav,7d41800ff05765e22fb7bb0ac327cd3c
+ipvs,PD,1,VE1,e,ipvs|PD|mario b|45M,45,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Mario B\VE1MBAUROIN45M100220171009.wav,cf642bb124ff35eee1ea242ce462c948
+ipvs,PD,1,VE2,e,ipvs|PD|mario b|45M,45,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Mario B\VE2MBAUROIN45M100220171009.wav,1b2b47c669d529ae01255beab2a9c462
+ipvs,PD,1,VI1,i,ipvs|PD|mario b|45M,45,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Mario B\VI1MBAUROIN45M100220171009.wav,8930809bc232211b5f754e49f6032fad
+ipvs,PD,1,VI2,i,ipvs|PD|mario b|45M,45,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Mario B\VI2MBAUROIN45M100220171010.wav,1b566378318bc65776900eee29edd7b9
+ipvs,PD,1,VO1,o,ipvs|PD|mario b|45M,45,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Mario B\VO1MBAUROIN45M100220171010.wav,f51b424c7ff3f34c3e9b3adce3d67b59
+ipvs,PD,1,VO2,o,ipvs|PD|mario b|45M,45,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Mario B\VO2MBAUROIN45M100220171011.wav,0ca20bbd9e6580a6ccfaec024f46ad5d
+ipvs,PD,1,VU1,u,ipvs|PD|mario b|45M,45,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Mario B\VU1MBAUROIN45M100220171011.wav,2697e5cd577d0c0cd5652fb4b9ce330d
+ipvs,PD,1,VU2,u,ipvs|PD|mario b|45M,45,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Mario B\VU2MBAUROIN45M100220171011.wav,01d136107daa8709a7762e0d3a9c781a
+ipvs,PD,1,B1,,ipvs|PD|nicola m|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicola M\B1NMIICNOO52M100220171134.wav,39f108a2547214e8373e9dab626e6b29
+ipvs,PD,1,D1,,ipvs|PD|nicola m|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicola M\D1NMIICNOO52M100220171135.wav,d81b266ac9804fec1add7084043ba24a
+ipvs,PD,1,D2,,ipvs|PD|nicola m|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicola M\D2NMIICNOO52M100220171135.wav,ad4b5d82e10f0e0b375af86476c8b946
+ipvs,PD,1,PR1,,ipvs|PD|nicola m|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicola M\PR1NMIICNOO52M100220171146.wav,2f5c9524da52e7a47d6c19dff33a803d
+ipvs,PD,1,VA1,a,ipvs|PD|nicola m|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicola M\VA1NMIICNOO52M100220171136.wav,1f7a5c377eb98caace5558ed6ce19a6b
+ipvs,PD,1,VA2,a,ipvs|PD|nicola m|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicola M\VA2NMIICNOO52M100220171137.wav,efca5a46c0dc265e887506ed1ba7aef7
+ipvs,PD,1,VE1,e,ipvs|PD|nicola m|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicola M\VE1NMIICNOO52M100220171138.wav,3048a2c98d5629d1a51eb9e460c396b1
+ipvs,PD,1,VE2,e,ipvs|PD|nicola m|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicola M\VE2NMIICNOO52M100220171139.wav,aba09f0fa5c6f94fa29d8a48618a6a70
+ipvs,PD,1,VI1,i,ipvs|PD|nicola m|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicola M\VI1NMIICNOO52M100220171139.wav,0be7780d7f88df0e594d867f7e503666
+ipvs,PD,1,VI2,i,ipvs|PD|nicola m|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicola M\VI2NMIICNOO52M100220171140.wav,ae0b81a7815c2d76951ed23e4a067a76
+ipvs,PD,1,VO1,o,ipvs|PD|nicola m|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicola M\VO1NMIICNOO52M100220171140.wav,ed8bc629b548b462eb801013c5b067b9
+ipvs,PD,1,VO2,o,ipvs|PD|nicola m|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicola M\VO2NMIICNOO52M100220171140.wav,26df21858a57165f99eff84b67233fea
+ipvs,PD,1,VU1,u,ipvs|PD|nicola m|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicola M\VU1NMIICNOO52M100220171141.wav,59e344cbc97c224aed04024bef76cefd
+ipvs,PD,1,VU2,u,ipvs|PD|nicola m|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicola M\VU2NMIICNOO52M100220171142.wav,c66fdb792c50a6309cbc2bacd89f2590
+ipvs,PD,1,B1,,ipvs|PD|nicolò c|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicolò C\B1NCIICAOC52M100220171237.wav,af00eef18fa96a18d3b54264ab8cc6ab
+ipvs,PD,1,D1,,ipvs|PD|nicolò c|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicolò C\D1NCIICAOC52M100220171238.wav,973df8df54829e2b173382e4c782206f
+ipvs,PD,1,D2,,ipvs|PD|nicolò c|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicolò C\D2NCIICAOC52M100220171239.wav,6317f363360c7cffbdd84129e16e19b2
+ipvs,PD,1,PR1,,ipvs|PD|nicolò c|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicolò C\PR1NCIICAOC52M100220171249.wav,b0fd08ead5299f03ee555b3b0586054b
+ipvs,PD,1,VA1,a,ipvs|PD|nicolò c|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicolò C\VA1NCIICAOC52M100220171239.wav,0064486a9f81ab49c226ca09f04a6e8f
+ipvs,PD,1,VA2,a,ipvs|PD|nicolò c|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicolò C\VA2NCIICAOC52M100220171240.wav,ab45dcc56f6d8a6d2baf2af61cd77988
+ipvs,PD,1,VE1,e,ipvs|PD|nicolò c|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicolò C\VE1NCIICAOC52M100220171240.wav,7e9cccd66a1181f617e47d98f5df32a2
+ipvs,PD,1,VE2,e,ipvs|PD|nicolò c|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicolò C\VE2NCIICAOC52M100220171240.wav,2c81bdb92ac010187711394abd6a7009
+ipvs,PD,1,VI1,i,ipvs|PD|nicolò c|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicolò C\VI1NCIICAOC52M100220171241.wav,7bc7f6c0cd013165b60505591f201401
+ipvs,PD,1,VI2,i,ipvs|PD|nicolò c|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicolò C\VI2NCIICAOC52M100220171241.wav,a08296c15a25f2917bbc27800e0216de
+ipvs,PD,1,VO1,o,ipvs|PD|nicolò c|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicolò C\VO1NCIICAOC52M100220171242.wav,9302399a78957d0424ccffa297f9bae8
+ipvs,PD,1,VO2,o,ipvs|PD|nicolò c|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicolò C\VO2NCIICAOC52M100220171243.wav,6de019e17206993f5323848e86a8a85a
+ipvs,PD,1,VU1,u,ipvs|PD|nicolò c|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicolò C\VU1NCIICAOC52M100220171243.wav,c67eca50932438e7281257d255d622a6
+ipvs,PD,1,VU2,u,ipvs|PD|nicolò c|52M,52,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Nicolò C\VU2NCIICAOC52M100220171244.wav,9967bca6461806244457a84f0729e740
+ipvs,PD,1,B1,,ipvs|PD|vito l|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito L\B1VLIAT OP47M100220171314.wav,c780bedeef40dbc3bd143d43524c8623
+ipvs,PD,1,B2,,ipvs|PD|vito l|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito L\B2VLIAT OP47M100220171316.wav,164ddbccb2f152e19285a7f961613446
+ipvs,PD,1,D1,,ipvs|PD|vito l|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito L\D1VLIAT OP47M100220171317.wav,ac905f87d8178982b2a2499e192421bf
+ipvs,PD,1,D2,,ipvs|PD|vito l|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito L\D2VLIAT OP47M100220171317.wav,82a3ad46a34d3cfa43803323b03f872d
+ipvs,PD,1,FB1,,ipvs|PD|vito l|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito L\FB1VLIAT OP47M100220171324.wav,9bd7f828096d598df17f3cccf6d9b117
+ipvs,PD,1,PR1,,ipvs|PD|vito l|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito L\PR1VLIAT OP47M100220171323.wav,95502585d9b2a76f13d82075c23e9102
+ipvs,PD,1,VA1,a,ipvs|PD|vito l|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito L\VA1VLIAT OP47M100220171318.wav,0b1c5e4afc36f32eb4a9150f2a00101c
+ipvs,PD,1,VA2,a,ipvs|PD|vito l|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito L\VA2VLIAT OP47M100220171318.wav,ee5848824f6e091954db012eacef94e0
+ipvs,PD,1,VE1,e,ipvs|PD|vito l|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito L\VE1VLIAT OP47M100220171319.wav,d68e24f5278a7816e1aba485092af328
+ipvs,PD,1,VE2,e,ipvs|PD|vito l|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito L\VE2VLIAT OP47M100220171319.wav,1a594771a5d1ed9d464d0f556cc3bb31
+ipvs,PD,1,VI1,i,ipvs|PD|vito l|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito L\VI1VLIAT OP47M100220171319.wav,a8dad331d89d9f73d1b690f6c71e4c80
+ipvs,PD,1,VI2,i,ipvs|PD|vito l|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito L\VI2VLIAT OP47M100220171320.wav,d1265f8ef119e027a64b5bc1a5617f57
+ipvs,PD,1,VO1,o,ipvs|PD|vito l|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito L\VO1VLIAT OP47M100220171320.wav,4f83404e73529334dfdd94472ec8ddc6
+ipvs,PD,1,VO2,o,ipvs|PD|vito l|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito L\VO2VLIAT OP47M100220171320.wav,a82a3d28a4b22c07f5232caecd5ae699
+ipvs,PD,1,VU1,u,ipvs|PD|vito l|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito L\VU1VLIAT OP47M100220171321.wav,6659c7a88e82e15b11a396be4785ec35
+ipvs,PD,1,VU2,u,ipvs|PD|vito l|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito L\VU2VLIAT OP47M100220171321.wav,3fd1d513f81febcf6d2ca0fbff5fba28
+ipvs,PD,1,B1,,ipvs|PD|vito s|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito S\B1VSIOTLOP47M100220171328.wav,7c77fa2132ae5a0b27fd483abf1160f0
+ipvs,PD,1,B2,,ipvs|PD|vito s|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito S\B2VSIOTLOP47M100220171330.wav,6f7b26c3690c984cc5fca9f558658884
+ipvs,PD,1,D1,,ipvs|PD|vito s|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito S\D1VSIOTLOP47M100220171330.wav,919914d2da4953b8f6842995225256dd
+ipvs,PD,1,D2,,ipvs|PD|vito s|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito S\D2VSIOTLOP47M100220171331.wav,58d8551892f398653dd5d99e692cdd74
+ipvs,PD,1,FB1,,ipvs|PD|vito s|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito S\FB1VSIOTLOP47M100220171338.wav,a1c6fef73b12f825171a91ab1ebc24e2
+ipvs,PD,1,PR1,,ipvs|PD|vito s|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito S\PR1VSIOTLOP47M100220171337.wav,2f55fa1657b19a6679442b1f39d2757d
+ipvs,PD,1,VA1,a,ipvs|PD|vito s|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito S\VA1VSIOTLOP47M100220171331.wav,2ef49482c2f0c7615306228406a9056e
+ipvs,PD,1,VA2,a,ipvs|PD|vito s|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito S\VA2VSIOTLOP47M100220171332.wav,fc35732311aeca856eb55291dd257502
+ipvs,PD,1,VE1,e,ipvs|PD|vito s|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito S\VE1VSIOTLOP47M100220171332.wav,fb0f381827c0572737ab0505e303f776
+ipvs,PD,1,VE2,e,ipvs|PD|vito s|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito S\VE2VSIOTLOP47M100220171333.wav,9ca462238b0a9090db47a8ce844a7a95
+ipvs,PD,1,VI1,i,ipvs|PD|vito s|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito S\VI1VSIOTLOP47M100220171334.wav,6597ce678dd7b0faa2859662eca6b0f2
+ipvs,PD,1,VI2,i,ipvs|PD|vito s|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito S\VI2VSIOTLOP47M100220171334.wav,288c476b6ebdb41f6195ed9fb1273c5d
+ipvs,PD,1,VO1,o,ipvs|PD|vito s|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito S\VO1VSIOTLOP47M100220171335.wav,6e817b94147ef6d824ae66ecfd436b46
+ipvs,PD,1,VO2,o,ipvs|PD|vito s|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito S\VO2VSIOTLOP47M100220171335.wav,74c43d68f7bb5eb73a882d742971793a
+ipvs,PD,1,VU1,u,ipvs|PD|vito s|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito S\VU1VSIOTLOP47M100220171336.wav,ac1da025f9e0df250f8c7a039c50b356
+ipvs,PD,1,VU2,u,ipvs|PD|vito s|47M,47,M,10022017,data\raw\italian_dataset\28 People with Parkinson's disease\17-28\Vito S\VU2VSIOTLOP47M100220171336.wav,4757fe16dff5a8820b11574c3eadf4ed
+ipvs,PD,1,B1,,ipvs|PD|luigi b|52M,52,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Luigi B\B1lbuairgo52M1606161810.wav,c54fd66e32e0964dc4778cae56c07ed1
+ipvs,PD,1,B2,,ipvs|PD|luigi b|52M,52,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Luigi B\B2lbuairgo52M1606161811.wav,125a8e5013b106fe8cdbf575f34fe02d
+ipvs,PD,1,D1,,ipvs|PD|luigi b|52M,52,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Luigi B\D1lbuairgo52M1606161812.wav,d69c5491b6f39eda2f95a08e0241e296
+ipvs,PD,1,D2,,ipvs|PD|luigi b|52M,52,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Luigi B\D2lbuairgo52M1606161812.wav,60e3fe41e66090cefac5f077d3dea848
+ipvs,PD,1,FB1,,ipvs|PD|luigi b|52M,52,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Luigi B\FB1lbuairgo52M1606161825.wav,5e47742dc8e22f339feae7acbdce2769
+ipvs,PD,1,PR1,,ipvs|PD|luigi b|52M,52,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Luigi B\PR1lbuairgo52M1606161824.wav,918e32b866b6f286a69719c3c7c744e4
+ipvs,PD,1,VA1,a,ipvs|PD|luigi b|52M,52,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Luigi B\VA1lbuairgo52M1606161813.wav,7217cff7dcd8f87754a291591a67e853
+ipvs,PD,1,VA2,a,ipvs|PD|luigi b|52M,52,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Luigi B\VA2lbuairgo52M1606161814.wav,3b0dcc0f8be20db798c8256bae98c5eb
+ipvs,PD,1,VE1,e,ipvs|PD|luigi b|52M,52,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Luigi B\VE1lbuairgo52M1606161815.wav,da638323fe6adcac2f7cd2a004beeffa
+ipvs,PD,1,VE2,e,ipvs|PD|luigi b|52M,52,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Luigi B\VE2lbuairgo52M1606161815.wav,c0e9a9ebd88921c9eaf3ca2fba669658
+ipvs,PD,1,VI1,i,ipvs|PD|luigi b|52M,52,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Luigi B\VI1lbuairgo52M1606161816.wav,05a52be147e47469d5fa807180d0f7fb
+ipvs,PD,1,VI2,i,ipvs|PD|luigi b|52M,52,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Luigi B\VI2lbuairgo52M1606161816.wav,5c1ee28f56afdfc868c7f3434de53aad
+ipvs,PD,1,VO1,o,ipvs|PD|luigi b|52M,52,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Luigi B\VO1lbuairgo52M1606161817.wav,fe212327a337e026ee96b3332b0115a7
+ipvs,PD,1,VO2,o,ipvs|PD|luigi b|52M,52,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Luigi B\VO2lbuairgo52M1606161817.wav,deb86adf24b7774e6b2d29c8b725f3b4
+ipvs,PD,1,VU1,u,ipvs|PD|luigi b|52M,52,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Luigi B\VU1lbuairgo52M1606161819.wav,07124e33770247933edafe71b3ef4547
+ipvs,PD,1,VU2,u,ipvs|PD|luigi b|52M,52,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Luigi B\VU2lbuairgo52M1606161820.wav,65d3dc75485b58bcf456bf3c53723f32
+ipvs,PD,1,B1,,ipvs|PD|nicola s|44M,44,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Nicola S\B1sncihcio44M1606161717.wav,84de5d510a7f7e7fc8d6c53711323475
+ipvs,PD,1,B2,,ipvs|PD|nicola s|44M,44,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Nicola S\B2sncihcio44M1606161718.wav,20218f90c7b3720c75e9bfc7292c0d7d
+ipvs,PD,1,D1,,ipvs|PD|nicola s|44M,44,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Nicola S\D1sncihcio44M1606161719.wav,28097502c21cfa799a6cafd21c083a92
+ipvs,PD,1,D2,,ipvs|PD|nicola s|44M,44,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Nicola S\D2sncihcio44M1606161719.wav,6863e321206832032ce7cdde57b735d8
+ipvs,PD,1,FB1,,ipvs|PD|nicola s|44M,44,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Nicola S\FB1sncihcio44M1606161728.wav,0e5efeea2b00d6ec5e698a38f64fcaa3
+ipvs,PD,1,PR1,,ipvs|PD|nicola s|44M,44,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Nicola S\PR1sncihcio44M1606161727.wav,aff6f9d46358acb243183b336e8f553e
+ipvs,PD,1,VA1,a,ipvs|PD|nicola s|44M,44,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Nicola S\VA1sncihcio44M1606161720.wav,5ae843cb275a608cfaf542f1595e2c4f
+ipvs,PD,1,VA2,a,ipvs|PD|nicola s|44M,44,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Nicola S\VA2sncihcio44M1606161721.wav,1f85286ce0cfd51dfe8bdaf026b83407
+ipvs,PD,1,VE1,e,ipvs|PD|nicola s|44M,44,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Nicola S\VE1sncihcio44M1606161721.wav,f47d188d5b18680422b13ffc500a813f
+ipvs,PD,1,VE2,e,ipvs|PD|nicola s|44M,44,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Nicola S\VE2sncihcio44M1606161722.wav,50977e286c14b2128b10f1c1f3a3ce71
+ipvs,PD,1,VI1,i,ipvs|PD|nicola s|44M,44,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Nicola S\VI1sncihcio44M1606161722.wav,7a0ea77adf419a00e8539a307a4d887a
+ipvs,PD,1,VI2,i,ipvs|PD|nicola s|44M,44,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Nicola S\VI2sncihcio44M1606161722.wav,54ab43da3db7637c621f7798e590bbac
+ipvs,PD,1,VO1,o,ipvs|PD|nicola s|44M,44,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Nicola S\VO1sncihcio44M1606161723.wav,410a796097f2588db74401b0c6514648
+ipvs,PD,1,VO2,o,ipvs|PD|nicola s|44M,44,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Nicola S\VO2sncihcio44M1606161723.wav,a1c6ef1cb4578fab20bd4e8e52fe4b1c
+ipvs,PD,1,VU1,u,ipvs|PD|nicola s|44M,44,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Nicola S\VU1sncihcio44M1606161724.wav,106423ac64ff382fadadfe830dbb8ca4
+ipvs,PD,1,VU2,u,ipvs|PD|nicola s|44M,44,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Nicola S\VU2sncihcio44M1606161725.wav,c1d958c3da3ef35ba0fbce13cb1c844a
+ipvs,PD,1,B1,,ipvs|PD|saverio s|61M,61,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Saverio S\B1ssacvhei61M1606161740.wav,930c646c925931d2adc7deda339bef5f
+ipvs,PD,1,B2,,ipvs|PD|saverio s|61M,61,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Saverio S\B2ssacvhei61M1606161741.wav,c3aca7a79a20526c478d61f242d9ea52
+ipvs,PD,1,D1,,ipvs|PD|saverio s|61M,61,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Saverio S\D1ssacvhei61M1606161742.wav,bf7b76a0cbc4ac180f482c4a4a5f03f0
+ipvs,PD,1,D2,,ipvs|PD|saverio s|61M,61,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Saverio S\D2ssacvhei61M1606161742.wav,f0e5b452d9d48ae2fbf349cdcab08498
+ipvs,PD,1,FB1,,ipvs|PD|saverio s|61M,61,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Saverio S\FB1ssacvhei61M1606161751.wav,30b57b873ad802001c8a4041dae6cce4
+ipvs,PD,1,PR1,,ipvs|PD|saverio s|61M,61,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Saverio S\PR1ssacvhei61M1606161750.wav,448142f5aba3bc3dcbee5032fcee1f10
+ipvs,PD,1,VA1,a,ipvs|PD|saverio s|61M,61,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Saverio S\VA1ssacvhei61M1606161744.wav,9eff8cc20fb018cc3cf23b820dda636f
+ipvs,PD,1,VA2,a,ipvs|PD|saverio s|61M,61,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Saverio S\VA2ssacvhei61M1606161744.wav,3d5f771aa92c0757f70924289ec0f67a
+ipvs,PD,1,VE1,e,ipvs|PD|saverio s|61M,61,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Saverio S\VE1ssacvhei61M1606161745.wav,979e9c2651101d40806d8cf5654318b4
+ipvs,PD,1,VE2,e,ipvs|PD|saverio s|61M,61,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Saverio S\VE2ssacvhei61M1606161745.wav,903ada502a009c9e9dca88a7ce30be09
+ipvs,PD,1,VI1,i,ipvs|PD|saverio s|61M,61,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Saverio S\VI1ssacvhei61M1606161746.wav,cadc4212ae327f1e36e8d2784837c175
+ipvs,PD,1,VI2,i,ipvs|PD|saverio s|61M,61,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Saverio S\VI2ssacvhei61M1606161746.wav,b2fe43bbc6fdb046015a6d7fdf983825
+ipvs,PD,1,VO1,o,ipvs|PD|saverio s|61M,61,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Saverio S\VO1ssacvhei61M1606161747.wav,ee1cbc4626e0b0fbe4f2e0796c896629
+ipvs,PD,1,VO2,o,ipvs|PD|saverio s|61M,61,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Saverio S\VO2ssacvhei61M1606161747.wav,1296d51a1f3064b87b568a2bec497b7c
+ipvs,PD,1,VU1,u,ipvs|PD|saverio s|61M,61,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Saverio S\VU1ssacvhei61M1606161748.wav,93f458e6a76c5392a8ec9e9f3b334f3d
+ipvs,PD,1,VU2,u,ipvs|PD|saverio s|61M,61,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Saverio S\VU2ssacvhei61M1606161748.wav,abe432011f29c93e735bacc35399b870
+ipvs,PD,1,B1,,ipvs|PD|ugo b|40M,40,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Ugo B\B1ubguot_t40M1606161755.wav,f5597325c4bcedc120e446c920788c45
+ipvs,PD,1,B2,,ipvs|PD|ugo b|40M,40,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Ugo B\B2ubguot_t40M1606161756.wav,19f03eb98d9719d0d72eb056cacaf182
+ipvs,PD,1,D1,,ipvs|PD|ugo b|40M,40,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Ugo B\D1ubguot_t40M1606161758.wav,a57fc807990d633ecfa109b4eb9d9242
+ipvs,PD,1,D2,,ipvs|PD|ugo b|40M,40,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Ugo B\D2ubguot_t40M1606161758.wav,6099101357a8ffde2f71879c2e541499
+ipvs,PD,1,FB1,,ipvs|PD|ugo b|40M,40,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Ugo B\FB1ubguot_t40M1606161807.wav,1c1027f080732aba982fa3744d3b10d8
+ipvs,PD,1,PR1,,ipvs|PD|ugo b|40M,40,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Ugo B\PR1ubguot_t40M1606161806.wav,b1c4282a079f45d593b8f49b00d1b170
+ipvs,PD,1,VA1,a,ipvs|PD|ugo b|40M,40,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Ugo B\VA1ubguot_t40M1606161759.wav,3aef074a315d37c1d247799ca46eea4a
+ipvs,PD,1,VA2,a,ipvs|PD|ugo b|40M,40,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Ugo B\VA2ubguot_t40M1606161759.wav,5765d448163c08c8b7361ab1a388a6c5
+ipvs,PD,1,VE1,e,ipvs|PD|ugo b|40M,40,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Ugo B\VE1ubguot_t40M1606161800.wav,aadd0efe9e1ec4d1d422f2935e1af789
+ipvs,PD,1,VE2,e,ipvs|PD|ugo b|40M,40,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Ugo B\VE2ubguot_t40M1606161801.wav,34b9ac93a7900e12fcd123b068ef8d92
+ipvs,PD,1,VI1,i,ipvs|PD|ugo b|40M,40,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Ugo B\VI1ubguot_t40M1606161801.wav,56de4301c1233a2c0f433088db2beaed
+ipvs,PD,1,VI2,i,ipvs|PD|ugo b|40M,40,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Ugo B\VI2ubguot_t40M1606161802.wav,dc0ae37749f46fc7214a347673c1b81a
+ipvs,PD,1,VO1,o,ipvs|PD|ugo b|40M,40,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Ugo B\VO1ubguot_t40M1606161802.wav,7f8ad0a4e852cd7d94e024281195b755
+ipvs,PD,1,VO2,o,ipvs|PD|ugo b|40M,40,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Ugo B\VO2ubguot_t40M1606161803.wav,6354f19ecd21c502d3ec51e737fe5c01
+ipvs,PD,1,VU1,u,ipvs|PD|ugo b|40M,40,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Ugo B\VU1ubguot_t40M1606161803.wav,c1f6d098ac290c75a111bd415e6ad54f
+ipvs,PD,1,VU2,u,ipvs|PD|ugo b|40M,40,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Ugo B\VU2ubguot_t40M1606161804.wav,d4fd0506bc273e05642dc8702e89607c
+ipvs,PD,1,B1,,ipvs|PD|vito s|46M,46,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Vito S\B1vsiptioz46M1606161659.wav,a56f7b69205e779c63c545f7ed6526d7
+ipvs,PD,1,B2,,ipvs|PD|vito s|46M,46,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Vito S\B2vsiptioz46M1606161701.wav,3530c875504946ea28f2ac353a6fbb4b
+ipvs,PD,1,D1,,ipvs|PD|vito s|46M,46,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Vito S\D1vsiptioz46M1606161702.wav,18461376daf43ed37f16e879887ebd63
+ipvs,PD,1,D2,,ipvs|PD|vito s|46M,46,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Vito S\D2vsiptioz46M1606161704.wav,b377a6b7cbc472608e74e4c861996a10
+ipvs,PD,1,FB1,,ipvs|PD|vito s|46M,46,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Vito S\FB1vsiptioz46M1606161712.wav,5b9465df0f25fdb2e9bfb4ced727baf1
+ipvs,PD,1,PR1,,ipvs|PD|vito s|46M,46,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Vito S\PR1vsiptioz46M1606161711.wav,d366dda213aa7f25970faf6bc5278d0c
+ipvs,PD,1,VA1,a,ipvs|PD|vito s|46M,46,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Vito S\VA1vsiptioz46M1606161705.wav,03c5ff8abb8fa83b19893203a65f2596
+ipvs,PD,1,VA2,a,ipvs|PD|vito s|46M,46,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Vito S\VA2vsiptioz46M1606161705.wav,1d6f1316c29914ae7f6d71cfae8461bc
+ipvs,PD,1,VE1,e,ipvs|PD|vito s|46M,46,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Vito S\VE1vsiptioz46M1606161706.wav,d599c15dff296cfdcd2897b05a28e357
+ipvs,PD,1,VE2,e,ipvs|PD|vito s|46M,46,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Vito S\VE2vsiptioz46M1606161706.wav,de5c5207b4ef7b31da5b5de073ca89f7
+ipvs,PD,1,VI1,i,ipvs|PD|vito s|46M,46,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Vito S\VI1vsiptioz46M1606161707.wav,c3445902c05ba2a58a50e561058c2a2f
+ipvs,PD,1,VI2,i,ipvs|PD|vito s|46M,46,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Vito S\VI2vsiptioz46M1606161707.wav,980d982f9a2e7ff394d2ad74593794b2
+ipvs,PD,1,VO1,o,ipvs|PD|vito s|46M,46,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Vito S\VO1vsiptioz46M1606161708.wav,7249dfc8b30226ee2303dcbfaa730b24
+ipvs,PD,1,VO2,o,ipvs|PD|vito s|46M,46,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Vito S\VO2vsiptioz46M1606161708.wav,8fac09bdf3f3f9bb1a0ab7899d47e07b
+ipvs,PD,1,VU1,u,ipvs|PD|vito s|46M,46,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Vito S\VU1vsiptioz46M1606161709.wav,dc6c9b00a9a31f4b26e58439c37731eb
+ipvs,PD,1,VU2,u,ipvs|PD|vito s|46M,46,M,160616,data\raw\italian_dataset\28 People with Parkinson's disease\6-10\Vito S\VU2vsiptioz46M1606161709.wav,0ef7e9f665300ce725ea673906d9303c
+phone,HC,0,VA1,a,phone|AH_064F_7AB034C9-72E4-438B-A9B3-AD7FDA1596C5,69,M,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_064F_7AB034C9-72E4-438B-A9B3-AD7FDA1596C5.wav,86189166a30b6f74f9c8a5d9c15adf1e
+phone,HC,0,VA1,a,phone|AH_114S_A89F3548-0B61-4770-B800-2E26AB3908B6,43,M,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_114S_A89F3548-0B61-4770-B800-2E26AB3908B6.wav,2cef34ec921b8b3ede7d83e780e51f79
+phone,HC,0,VA1,a,phone|AH_121A_BD5BA248-E807-4CB9-8B53-47E7FFE5F8E2,18,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_121A_BD5BA248-E807-4CB9-8B53-47E7FFE5F8E2.wav,713b34f6438c825f1f732dcbac611c61
+phone,HC,0,VA1,a,phone|AH_123G_559F0706-2238-447C-BA39-DB5933BA619D,28,M,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_123G_559F0706-2238-447C-BA39-DB5933BA619D.wav,59acef492bd1c702552d1fec8b4ab726
+phone,HC,0,VA1,a,phone|AH_195B_39DA6A45-F4CC-492A-80D4-FB79049ACC22,68,M,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_195B_39DA6A45-F4CC-492A-80D4-FB79049ACC22.wav,640a5fe1c37efea33959ae84bb69cf4e
+phone,HC,0,VA1,a,phone|AH_197T_7552379A-2310-46E1-9466-9D8045C990B8,24,M,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_197T_7552379A-2310-46E1-9466-9D8045C990B8.wav,0b4502dd54b93a6263f879708bfdfd81
+phone,HC,0,VA1,a,phone|AH_222K_FC9D2763-1836-460B-954F-37F23D6CD81D,78,M,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_222K_FC9D2763-1836-460B-954F-37F23D6CD81D.wav,631404003c31148d8084ab6fa974c991
+phone,HC,0,VA1,a,phone|AH_264Z_593C20CD-0A54-4177-B031-26EE147080A3,72,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_264Z_593C20CD-0A54-4177-B031-26EE147080A3.wav,b76b3fe64fb721b84817535e8697cad7
+phone,HC,0,VA1,a,phone|AH_292J_201CB911-31C1-4CD0-BD73-4FBA4A16C21F,57,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_292J_201CB911-31C1-4CD0-BD73-4FBA4A16C21F.wav,d2811af2c55b5745ba72755114da1d9d
+phone,HC,0,VA1,a,phone|AH_322A_C3BF5535-A11E-498E-94EB-BE7E74099FFB,44,M,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_322A_C3BF5535-A11E-498E-94EB-BE7E74099FFB.wav,b6a2f2eeb4035d460fe71a12b7410f51
+phone,HC,0,VA1,a,phone|AH_325A_3EB21DC7-C340-4D0E-AC9E-0EABF217BBEE,43,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_325A_3EB21DC7-C340-4D0E-AC9E-0EABF217BBEE.wav,b38c308e998fc9fae3d60ae52ecaa904
+phone,HC,0,VA1,a,phone|AH_325J_7F5F27AA-5A93-43CF-AB17-FC53940BF4B0,43,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_325J_7F5F27AA-5A93-43CF-AB17-FC53940BF4B0.wav,a56dd17e1a0b46a905e6255c4007bfb3
+phone,HC,0,VA1,a,phone|AH_333L_6C551A6E-CC47-410E-AA49-2DC0A86E6489,40,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_333L_6C551A6E-CC47-410E-AA49-2DC0A86E6489.wav,bd0496b57997d4af14408cd33b4bdd98
+phone,HC,0,VA1,a,phone|AH_378G_3C2A05CE-36E4-4956-8FC2-0494B27D3EA8,40,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_378G_3C2A05CE-36E4-4956-8FC2-0494B27D3EA8.wav,8f7cbb516447d6bb67ff13a097ef726b
+phone,HC,0,VA1,a,phone|AH_420J_07C96C2C-6E96-4A2F-BEC9-5CB71DB309B6,31,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_420J_07C96C2C-6E96-4A2F-BEC9-5CB71DB309B6.wav,159a68885e567c501999f5c683dbd6d8
+phone,HC,0,VA1,a,phone|AH_444B_E1586F09-1BF5-408D-A55E-96D9E8B76A43,45,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_444B_E1586F09-1BF5-408D-A55E-96D9E8B76A43.wav,12e36fa2cfae493b4a5424d8599eb1ea
+phone,HC,0,VA1,a,phone|AH_456K_CBF60DD0-82AA-430E-A5E9-E1D3AE175CCB,42,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_456K_CBF60DD0-82AA-430E-A5E9-E1D3AE175CCB.wav,9bc11d567d4aee33e399de2132d49967
+phone,HC,0,VA1,a,phone|AH_469Z_5BB05B2C-39C4-434D-9445-244E7580F840,47,M,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_469Z_5BB05B2C-39C4-434D-9445-244E7580F840.wav,97e612864da62cde4efcb920342de4f7
+phone,HC,0,VA1,a,phone|AH_473R_E4947FD3-23C1-44F1-BCE4-DC59D8269FDE,34,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_473R_E4947FD3-23C1-44F1-BCE4-DC59D8269FDE.wav,e9f392fa2dd943ed6de6a5b74cbad7a4
+phone,HC,0,VA1,a,phone|AH_501F_4BDDBB93-EA99-4B1C-AD7F-4D874F39FB0C,41,M,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_501F_4BDDBB93-EA99-4B1C-AD7F-4D874F39FB0C.wav,def80ab4909fde5fd4c627bc744336d4
+phone,HC,0,VA1,a,phone|AH_511K_DDC6D065-56B3-436B-9D08-73326C791B69,45,M,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_511K_DDC6D065-56B3-436B-9D08-73326C791B69.wav,338a51f075286199976d5b5900017eb2
+phone,HC,0,VA1,a,phone|AH_523T_66147C3C-938A-4CF9-913E-5D49D72BD8B6,51,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_523T_66147C3C-938A-4CF9-913E-5D49D72BD8B6.wav,bc03780af371275980ff7eee84c1c23e
+phone,HC,0,VA1,a,phone|AH_528T_6A746E6E-FB60-4363-842F-A7368A1E5B2C,44,M,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_528T_6A746E6E-FB60-4363-842F-A7368A1E5B2C.wav,3667285e223e98f50574cf80d44589d9
+phone,HC,0,VA1,a,phone|AH_538M_AE709CB7-1123-47F8-8BD2-000158BDBC01,44,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_538M_AE709CB7-1123-47F8-8BD2-000158BDBC01.wav,db306432520938d9ada13290a772a91c
+phone,HC,0,VA1,a,phone|AH_562E_151814F5-BB0F-44EF-9A22-FE2862FC3411,38,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_562E_151814F5-BB0F-44EF-9A22-FE2862FC3411.wav,c7aee69b9c5df47ccc457656aac917cf
+phone,HC,0,VA1,a,phone|AH_569E_B26CCA1E-29AD-48DD-9947-48DB8A56CA31,55,M,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_569E_B26CCA1E-29AD-48DD-9947-48DB8A56CA31.wav,bc944c419f8923f4bd95b005e55a35a1
+phone,HC,0,VA1,a,phone|AH_596S_BBE9779F-C440-42D3-9C96-4CD6121D1F7E,57,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_596S_BBE9779F-C440-42D3-9C96-4CD6121D1F7E.wav,1f628d34e57d40cc33ae64cc1b2c2ba8
+phone,HC,0,VA1,a,phone|AH_619B_5CF9C4CA-31AA-4F22-8E57-8E53618CC224,52,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_619B_5CF9C4CA-31AA-4F22-8E57-8E53618CC224.wav,9c2339434abb81f77aebf37c7396bc77
+phone,HC,0,VA1,a,phone|AH_621N_204CF3E2-1DA0-4908-A47F-78997B1BAFC2,50,M,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_621N_204CF3E2-1DA0-4908-A47F-78997B1BAFC2.wav,cd8f803e0b4ca8f4faf3aed453a8868d
+phone,HC,0,VA1,a,phone|AH_667J_605FB4D5-E0DB-4B9B-8F58-784561C51693,54,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_667J_605FB4D5-E0DB-4B9B-8F58-784561C51693.wav,6e49d67e9e2d1741e83603797a8d3899
+phone,HC,0,VA1,a,phone|AH_678A_2E7AFA48-34C1-4DAD-A73C-95F7ABF6B138,54,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_678A_2E7AFA48-34C1-4DAD-A73C-95F7ABF6B138.wav,46a89f30e4396da30290136b6a9231ad
+phone,HC,0,VA1,a,phone|AH_743R_66BD23F9-D685-4315-86F8-7697B5084F7B,40,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_743R_66BD23F9-D685-4315-86F8-7697B5084F7B.wav,abc8da2607fd210ef06a3c220255ee0d
+phone,HC,0,VA1,a,phone|AH_753G_073DCC32-4397-4719-A019-DDD41F30F5F1,51,M,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_753G_073DCC32-4397-4719-A019-DDD41F30F5F1.wav,614483f3098bd2a87b9bdd5dea381bea
+phone,HC,0,VA1,a,phone|AH_777G_4C8ACC89-7FE2-4174-AE3A-B21B39A0C869,71,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_777G_4C8ACC89-7FE2-4174-AE3A-B21B39A0C869.wav,b53c12819707b63964ebebcd09eb2d81
+phone,HC,0,VA1,a,phone|AH_777R_A36CF7FA-37FD-483E-98FE-040942B1DF49,56,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_777R_A36CF7FA-37FD-483E-98FE-040942B1DF49.wav,e1c8a3c2d55e8d635f2697d30eb0ca43
+phone,HC,0,VA1,a,phone|AH_789Y_20CB672C-5F66-425E-8707-BE5B7FF807E2,54,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_789Y_20CB672C-5F66-425E-8707-BE5B7FF807E2.wav,854b7fdc7a56014b0b3ddb3f1d50528f
+phone,HC,0,VA1,a,phone|AH_803T_66094C40-AE64-4AD3-AA97-B052C69DA3EF,23,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_803T_66094C40-AE64-4AD3-AA97-B052C69DA3EF.wav,ee5e9a19727164b4a32e8230b60d3c10
+phone,HC,0,VA1,a,phone|AH_821C_8F9D5EF0-18B2-4967-B36D-82E014792BC3,35,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_821C_8F9D5EF0-18B2-4967-B36D-82E014792BC3.wav,da2f2998cdea7845e848f23338c07fb1
+phone,HC,0,VA1,a,phone|AH_888A_7F1444B0-B12C-4B55-AF2A-463395DCAF3C,61,M,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_888A_7F1444B0-B12C-4B55-AF2A-463395DCAF3C.wav,dcca2fc33fa5a9b86dd09447348cfb26
+phone,HC,0,VA1,a,phone|AH_904H_85B22FC1-BA09-4A17-A374-B00B2445CD27,36,F,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_904H_85B22FC1-BA09-4A17-A374-B00B2445CD27.wav,7b85e00fb1763dbd020e5a85e7a8332c
+phone,HC,0,VA1,a,phone|AH_942A_3F7867F3-1AE2-4BE6-B5EC-AC3157D310CF,79,M,,data\raw\figshare_phone_vowel\HC_AH\HC_AH\AH_942A_3F7867F3-1AE2-4BE6-B5EC-AC3157D310CF.wav,092d4c336dcc9ab64ca95586f0c6ef01
+phone,PD,1,VA1,a,phone|AH_545616858-3A749CBC-3FEB-4D35-820E-E45C3E5B9B6A,64,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545616858-3A749CBC-3FEB-4D35-820E-E45C3E5B9B6A.wav,b773fd57a14aac63e01c8b7de33b3a93
+phone,PD,1,VA1,a,phone|AH_545622717-461DFFFE-54AF-42AF-BA78-528BD505D624,76,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545622717-461DFFFE-54AF-42AF-BA78-528BD505D624.wav,047fbbddef66c710d16dac165e7fa883
+phone,PD,1,VA1,a,phone|AH_545622718-C052AD58-5E6B-4ADC-855C-F76B66BAFA6E,72,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545622718-C052AD58-5E6B-4ADC-855C-F76B66BAFA6E.wav,d4aef21f6d36a71880dc9154069cc7be
+phone,PD,1,VA1,a,phone|AH_545622719-52C23861-6E0D-41E0-A3D8-9358C28C019B,69,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545622719-52C23861-6E0D-41E0-A3D8-9358C28C019B.wav,a6506a1c5242158b6909929e2cb45456
+phone,PD,1,VA1,a,phone|AH_545622720-E1486AF6-8C95-47EB-829B-4D62698C987A,67,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545622720-E1486AF6-8C95-47EB-829B-4D62698C987A.wav,4b23c63992867bb56b831b5d9ac3aae7
+phone,PD,1,VA1,a,phone|AH_545622722-3C79DA68-36BB-43A2-B29C-61AEF480E07E,68,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545622722-3C79DA68-36BB-43A2-B29C-61AEF480E07E.wav,b37fcb58b569820835c5f5d26f75eb8b
+phone,PD,1,VA1,a,phone|AH_545629296-C2C009C6-8C17-42EA-B6BE-362942FC4692,74,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545629296-C2C009C6-8C17-42EA-B6BE-362942FC4692.wav,389ebc3dc7d4fa8cc004aec7cb985456
+phone,PD,1,VA1,a,phone|AH_545643618-82A143AC-B643-4273-A923-C42A83AEEC5F,56,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545643618-82A143AC-B643-4273-A923-C42A83AEEC5F.wav,ecf776437b8c1f9b4723fb64a4cd722b
+phone,PD,1,VA1,a,phone|AH_545648867-CB17D873-1CEA-492A-B5B0-93C7463F516C,70,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545648867-CB17D873-1CEA-492A-B5B0-93C7463F516C.wav,52d4905d8ea0b3504ca8022dca4ae972
+phone,PD,1,VA1,a,phone|AH_545692309-EA8C4DC0-9B2A-4CC7-A490-851A2129A733,71,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545692309-EA8C4DC0-9B2A-4CC7-A490-851A2129A733.wav,22ff255a813b238b5d7c9709405e03e5
+phone,PD,1,VA1,a,phone|AH_545692315-C2972597-9AEC-4060-A186-F1F59340640C,61,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545692315-C2972597-9AEC-4060-A186-F1F59340640C.wav,b524ceb11e0a0333994288e63174f339
+phone,PD,1,VA1,a,phone|AH_545713221-1E77C030-4558-4A88-B1A2-6AB777ACAE61,73,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545713221-1E77C030-4558-4A88-B1A2-6AB777ACAE61.wav,f329b5561268b1dbe02de1ae84add45d
+phone,PD,1,VA1,a,phone|AH_545713222-DA13DC3A-F24B-454E-984F-19DF19328D39,58,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545713222-DA13DC3A-F24B-454E-984F-19DF19328D39.wav,154e91850f85c9453358402e02e3e074
+phone,PD,1,VA1,a,phone|AH_545713223-E6D59EE5-4C3F-4B40-AE8F-0657EF94DB66,67,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545713223-E6D59EE5-4C3F-4B40-AE8F-0657EF94DB66.wav,facc5181c441638466c396e69379d8cc
+phone,PD,1,VA1,a,phone|AH_545713224-1B3708B0-8792-4FEE-B03B-C7CB9CB03D58,66,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545713224-1B3708B0-8792-4FEE-B03B-C7CB9CB03D58.wav,86b99b07e70f71f33451efe4f8a1b037
+phone,PD,1,VA1,a,phone|AH_545743929-E2EAE1A3-7E46-4DCF-8DB7-37A5CA47DB9D,66,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545743929-E2EAE1A3-7E46-4DCF-8DB7-37A5CA47DB9D.wav,691c955f6c2ed9f4bede93bad24d09bd
+phone,PD,1,VA1,a,phone|AH_545753013-FCFF8F46-08FF-4C87-B443-D2039E5DA945,69,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545753013-FCFF8F46-08FF-4C87-B443-D2039E5DA945.wav,8bb55e30db1a1eb3ce2f301c638c8039
+phone,PD,1,VA1,a,phone|AH_545753014-C68926CC-AB91-49AF-90A6-BB5C434283DB,49,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545753014-C68926CC-AB91-49AF-90A6-BB5C434283DB.wav,7008dfcf90b6fae268c5a54e7bfe5b28
+phone,PD,1,VA1,a,phone|AH_545753015-58CAA743-BA9A-47E0-B9EF-CC35E9EFB839,66,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545753015-58CAA743-BA9A-47E0-B9EF-CC35E9EFB839.wav,edc08638e1b9bfcebf6c808b4700466e
+phone,PD,1,VA1,a,phone|AH_545789668-A4F6069C-5E1A-49F5-9EDC-59C6EB833E42,56,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545789668-A4F6069C-5E1A-49F5-9EDC-59C6EB833E42.wav,67a4a43f908bb2254a4ddd3799eb2cae
+phone,PD,1,VA1,a,phone|AH_545789670-C297FD53-BF71-4183-86A0-58E5E1EB0DF8,67,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545789670-C297FD53-BF71-4183-86A0-58E5E1EB0DF8.wav,a6b274010f3997639018325df34b72a9
+phone,PD,1,VA1,a,phone|AH_545789671-794D2256-DDFF-4009-8BA8-8A306C8FA14F,78,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545789671-794D2256-DDFF-4009-8BA8-8A306C8FA14F.wav,f71dcf5f092c0f4bf90e58c8ba2fad02
+phone,PD,1,VA1,a,phone|AH_545789674-53885025-35F1-48C1-9826-BAAEB8BEAF58,70,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545789674-53885025-35F1-48C1-9826-BAAEB8BEAF58.wav,c7b08344910f9e0b1ec6fa084b87dcc9
+phone,PD,1,VA1,a,phone|AH_545789675-243F18DB-4432-4C87-B12C-6EEC2D2D30D6,61,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545789675-243F18DB-4432-4C87-B12C-6EEC2D2D30D6.wav,75c19cc871423f0806abf6e4ee31b454
+phone,PD,1,VA1,a,phone|AH_545789677-D381D801-B073-4945-BE0D-E250126EA6B1,71,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545789677-D381D801-B073-4945-BE0D-E250126EA6B1.wav,3d20aa832786bdf06b0d9dbbe9997423
+phone,PD,1,VA1,a,phone|AH_545789680-7FF9D4F1-DDCC-4CB6-8668-76530D670FA5,58,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545789680-7FF9D4F1-DDCC-4CB6-8668-76530D670FA5.wav,764e3934d6eef02f51898a71b7fbda52
+phone,PD,1,VA1,a,phone|AH_545789682-7554E0C7-4E25-49C3-9E6C-04D525455E28,67,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545789682-7554E0C7-4E25-49C3-9E6C-04D525455E28.wav,3ae01e310b27596103fa373e96c0e956
+phone,PD,1,VA1,a,phone|AH_545789690-DA26461A-AF40-4A43-9662-3A93EE872359,80,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545789690-DA26461A-AF40-4A43-9662-3A93EE872359.wav,b4e43959f58c1ebc1600e6c33fbf25d1
+phone,PD,1,VA1,a,phone|AH_545806325-8A17002B-CFD3-4DCF-8854-04F0F2BFF21B,66,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545806325-8A17002B-CFD3-4DCF-8854-04F0F2BFF21B.wav,3a916f490f8ab1c1aadbb73289cc5f90
+phone,PD,1,VA1,a,phone|AH_545806326-BD0FE665-1AD5-4F55-8342-0FAB8B15680B,60,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545806326-BD0FE665-1AD5-4F55-8342-0FAB8B15680B.wav,36defe9cf46d602118b660d506aa247b
+phone,PD,1,VA1,a,phone|AH_545812844-DFBCDA22-CADB-444A-9623-16A39D45E9E7,59,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545812844-DFBCDA22-CADB-444A-9623-16A39D45E9E7.wav,8c36cdde49d8e22e58e360d9185285d1
+phone,PD,1,VA1,a,phone|AH_545812846-0C14B32A-6C50-4B62-BC89-0A815C2DEEFA,75,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545812846-0C14B32A-6C50-4B62-BC89-0A815C2DEEFA.wav,e7ba3e0db93b1f0a54961bdb1dac9754
+phone,PD,1,VA1,a,phone|AH_545834603-857E007F-1CCF-4249-8160-3A0F3F5AB58D,73,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545834603-857E007F-1CCF-4249-8160-3A0F3F5AB58D.wav,70d2e77545962e9a2be98ca2691270c2
+phone,PD,1,VA1,a,phone|AH_545841221-6FC57E6E-65B6-4859-A15A-55856D7E75C0,85,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545841221-6FC57E6E-65B6-4859-A15A-55856D7E75C0.wav,c6b5209e8a2a3f543d8c5700e1e9c4f3
+phone,PD,1,VA1,a,phone|AH_545841222-DE5AEF27-7F4E-45A4-BF7D-9E87E7A786AE,72,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545841222-DE5AEF27-7F4E-45A4-BF7D-9E87E7A786AE.wav,b7d8a2a59196653cd246438616b3e873
+phone,PD,1,VA1,a,phone|AH_545841223-24FB0419-5BAE-4F9C-8EBC-CD62DA6590D2,57,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545841223-24FB0419-5BAE-4F9C-8EBC-CD62DA6590D2.wav,3bcb426143a2ec7249c9ae7097b2c881
+phone,PD,1,VA1,a,phone|AH_545841226-C699FC9E-1E0C-474D-A12A-936DD92B8980,72,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545841226-C699FC9E-1E0C-474D-A12A-936DD92B8980.wav,2fad92dc6f4f09fb0f974451a98a8b8b
+phone,PD,1,VA1,a,phone|AH_545841227-5C77713A-66F1-49D0-BC8A-702C152E668D,43,F,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545841227-5C77713A-66F1-49D0-BC8A-702C152E668D.wav,a775fa18f28674b10280849bafbec3cd
+phone,PD,1,VA1,a,phone|AH_545847410-D1BA3BB4-1F61-44CA-ACDE-455A8E97E04B,48,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545847410-D1BA3BB4-1F61-44CA-ACDE-455A8E97E04B.wav,c5ff111917a6f96e2faab1be6f2ec5cc
+phone,PD,1,VA1,a,phone|AH_545880204-EE87D3E2-0D4C-4EAA-ACD7-C3F177AFF62F,80,M,,data\raw\figshare_phone_vowel\PD_AH\PD_AH\AH_545880204-EE87D3E2-0D4C-4EAA-ACD7-C3F177AFF62F.wav,a60be43dc7cd2b4c96633dea6e2501e1

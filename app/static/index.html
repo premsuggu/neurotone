@@ -2,191 +2,332 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NeuroTone — Voice check</title>
-<meta name="description" content="A research prototype that listens to a sustained “aaah” and estimates whether the voice resembles Parkinson's reference patterns.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e7c86'/%3E%3Cpath d='M5 16h3l2-6 4 12 4-16 3 10h6' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NeuroTone · A one-minute voice check</title>
+<meta name="description" content="Hold a steady “aaah” for a few seconds. NeuroTone measures how steady and clear your voice is and explains what it found. Research prototype, not a diagnosis.">
+<meta name="theme-color" content="#1c1737">
+<link rel="icon" href="/static/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/static/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NeuroTone · A one-minute voice check">
+<meta property="og:description" content="Say “aaah” for five seconds and see how steady and clear your voice is. Research prototype, not a diagnosis.">
+<meta property="og:url" content="https://neurotone-chi.vercel.app/">
+<meta property="og:image" content="https://neurotone-chi.vercel.app/static/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/static/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/static/style.css">
 </head>
-<body>
+<body data-view="intro">
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g-brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4166b6"/><stop offset="1" stop-color="#3e2f8e"/></linearGradient>
+  </defs>
+  <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></symbol>
+  <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+  <symbol id="i-clipboard" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></symbol>
+  <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+  <symbol id="i-volume" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></symbol>
+  <symbol id="i-wind" viewBox="0 0 24 24"><path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></symbol>
+  <symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15.5-6.3L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.3L3 16"/><path d="M3 21v-5h5"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="m21.7 18-8-14a2 2 0 0 0-3.4 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+</svg>
+
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap header-row">
     <a class="brand" href="/" aria-label="NeuroTone home">
-      <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--primary)"/><path d="M5 16h3l2-6 4 12 4-16 3 10h6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span>NeuroTone</span>
+      <span class="brand-mark"><img src="/static/img/logo.png" alt="" width="22" height="34"></span>
+      <span class="brand-name">Neuro<span>Tone</span></span>
     </a>
+    <nav class="landing-nav" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#measures">What we measure</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="btn primary sm header-cta js-start">Start check</button>
     <ol class="stepper" aria-label="Progress">
-      <li data-s="1" class="on"><span>1</span>Prepare</li>
-      <li data-s="2"><span>2</span>Record</li>
-      <li data-s="3"><span>3</span>Results</li>
+      <li data-s="1"><span>1</span><em>Prepare</em></li>
+      <li data-s="2"><span>2</span><em>Record</em></li>
+      <li data-s="3"><span>3</span><em>Results</em></li>
     </ol>
+  </div>
+  <div class="notice" role="note">
+    <div class="wrap"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>
+      <span><strong>Research prototype.</strong> Not a medical device and not a diagnosis. <a href="#faq" class="notice-link">Read about its limits</a></span>
+    </div>
   </div>
 </header>
 
-<div class="banner" role="note">
-  <div class="wrap">
-    <strong>Research prototype.</strong> Not a medical device and not a diagnosis. It was trained on a small dataset and has not been validated for clinical use.
-  </div>
-</div>
+<main id="main">
 
-<main id="main" class="wrap">
-
-  <!-- 1. INTRO -->
+  <!-- ============ LANDING ============ -->
   <section id="view-intro" class="view active" aria-labelledby="intro-title">
+
     <div class="hero">
-      <p class="eyebrow">Voice screening prototype</p>
-      <h1 id="intro-title">Check your voice<br>in under a minute</h1>
-      <p class="lede">Hold a steady “aaah” for a few seconds. NeuroTone measures how steady and clear your voice is and tells you what it sees, with plain-language next steps.</p>
-      <div class="cta-row">
-        <button class="btn primary lg" id="btn-start">Start voice check
-          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-        <button class="btn ghost lg" id="btn-upload-intro">Upload a recording instead</button>
-      </div>
-      <p class="privacy"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.2 8.2-7 10-3.8-1.8-7-5-7-10V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
-        Your recording is analysed and deleted straight away. Nothing is stored.</p>
-    </div>
-
-    <ul class="tiles">
-      <li><div class="ico">1</div><h3>Record</h3><p>Say “aaah” steadily for about 5 seconds into your phone or laptop.</p></li>
-      <li><div class="ico">2</div><h3>We measure</h3><p>Pitch steadiness, loudness steadiness and voice clarity are measured from the sound.</p></li>
-      <li><div class="ico">3</div><h3>You get guidance</h3><p>A simple result and what to do next. Never a diagnosis.</p></li>
-    </ul>
-
-    <div class="info-grid">
-      <details class="card">
-        <summary>How does it work?</summary>
-        <p>When you hold a vowel, a healthy voice is very steady. Parkinson's can cause tiny shakes in pitch and volume and a breathier sound, often before other signs. NeuroTone measures these (jitter, shimmer, voice clarity and a few related values) and compares them with recordings of healthy people and people with Parkinson's.</p>
-      </details>
-      <details class="card">
-        <summary>What are its limits?</summary>
-        <ul class="plain">
-          <li>It learned from a small set of Italian recordings (about 47 speakers) made on specific equipment.</li>
-          <li>In our own tests it did <strong>not</strong> carry over reliably to recordings from a different dataset, so results from your device may be off.</li>
-          <li>Colds, tiredness, age, background noise and the microphone all change the numbers.</li>
-          <li>A “low” result does not rule anything out, and an “elevated” one is not a diagnosis.</li>
-        </ul>
-      </details>
-    </div>
-  </section>
-
-  <!-- 2. RECORD -->
-  <section id="view-record" class="view" aria-labelledby="rec-title">
-    <div class="split">
-      <div class="card prep">
-        <h2 id="rec-title">Get ready</h2>
-        <ul class="checks">
-          <li><span class="tick">✓</span>Sit somewhere quiet. Turn off fans, TV and music.</li>
-          <li><span class="tick">✓</span>Hold the phone about a hand-span (15–20 cm) from your mouth.</li>
-          <li><span class="tick">✓</span>Sit upright, take a normal breath, then say a smooth <strong>“aaah”</strong> at your normal pitch until the ring fills.</li>
-        </ul>
-        <fieldset class="seg" id="sex-group">
-          <legend>Which best describes your voice pitch?</legend>
-          <label><input type="radio" name="sex" value="M"><span>Lower<small>typically male</small></span></label>
-          <label><input type="radio" name="sex" value="F"><span>Higher<small>typically female</small></span></label>
-        </fieldset>
-        <p class="hint" id="sex-hint">This only sets the pitch range we look in. Choose one to continue.</p>
-      </div>
-
-      <div class="card recorder" aria-live="polite">
-        <div class="ring-wrap">
-          <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
-            <circle class="ring-bg" cx="100" cy="100" r="90"/>
-            <circle class="ring-fg" id="ring-fg" cx="100" cy="100" r="90" pathLength="100"/>
-          </svg>
-          <button class="rec-btn" id="btn-record" disabled aria-label="Start recording">
-            <span class="rec-ico" id="rec-ico"></span>
-          </button>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="pill"><span class="dot"></span>Voice screening prototype</p>
+          <h1 id="intro-title">A one-minute <span class="grad">voice check</span></h1>
+          <p class="lede">Hold a steady “aaah” for five seconds. NeuroTone measures how steady and clear your voice is, then explains what it found in plain language, with clear next steps.</p>
+          <div class="cta-row">
+            <button class="btn primary lg js-start" id="btn-start">Start voice check
+              <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <button class="btn ghost lg" id="btn-upload-intro"><svg class="ic" aria-hidden="true"><use href="#i-upload"/></svg>Upload a recording</button>
+          </div>
+          <ul class="trust">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>About a minute</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-trash"/></svg>Recording deleted after analysis</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg>No sign-up</li>
+          </ul>
         </div>
-        <p class="rec-status" id="rec-status">Choose your voice pitch to begin</p>
-        <p class="rec-time" id="rec-time" aria-hidden="true">0.0 s</p>
-        <canvas id="wave" width="640" height="90" aria-hidden="true"></canvas>
-        <div class="level" aria-hidden="true"><i id="level-fill"></i></div>
-        <button class="link" id="btn-upload">or upload an audio file</button>
-        <input type="file" id="file-input" accept="audio/*,.wav,.flac,.ogg,.mp3" hidden>
-      </div>
-    </div>
-  </section>
 
-  <!-- 2b. REVIEW -->
-  <section id="view-review" class="view" aria-labelledby="rev-title">
-    <div class="card narrow center">
-      <h2 id="rev-title">Happy with this recording?</h2>
-      <p class="muted">Listen back. You should hear one smooth, steady sound.</p>
-      <audio id="player" controls></audio>
-      <ul class="notes" id="review-notes"></ul>
-      <div class="cta-row">
-        <button class="btn primary" id="btn-analyze">Analyse my voice</button>
-        <button class="btn ghost" id="btn-redo">Record again</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- 2c. LOADING -->
-  <section id="view-loading" class="view" aria-live="polite">
-    <div class="card narrow center">
-      <div class="spinner" aria-hidden="true"></div>
-      <h2>Listening closely…</h2>
-      <p class="muted" id="loading-msg">Finding the steady part of your voice</p>
-    </div>
-  </section>
-
-  <!-- 3. RESULT -->
-  <section id="view-result" class="view" aria-labelledby="res-title">
-    <div class="result" id="result-root">
-      <div class="card result-hero" id="res-hero">
-        <span class="badge" id="res-badge"></span>
-        <h2 id="res-title"></h2>
-        <p class="lede sm" id="res-summary"></p>
-
-        <div class="meter" role="img" id="meter" aria-label="">
-          <div class="meter-track"><i class="z low"></i><i class="z mod"></i><i class="z high"></i><b id="meter-pin"></b></div>
-          <div class="meter-labels"><span>Low</span><span>Inconclusive</span><span>Elevated</span></div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="blob b1"></div><div class="blob b2"></div>
+          <div class="preview">
+            <div class="preview-top">
+              <span class="preview-logo"><img src="/static/img/logo.png" alt=""></span>
+              <div><b>Voice check</b><small>Sustained “aaah” · 5 s</small></div>
+            </div>
+            <div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <ul class="preview-list">
+              <li><svg class="ic"><use href="#i-activity"/></svg>Pitch steadiness<span class="meter-s"><i style="width:64%"></i></span></li>
+              <li><svg class="ic"><use href="#i-volume"/></svg>Loudness steadiness<span class="meter-s"><i style="width:52%"></i></span></li>
+              <li><svg class="ic"><use href="#i-wind"/></svg>Voice clarity<span class="meter-s"><i style="width:76%"></i></span></li>
+            </ul>
+            <p class="preview-note">Illustration</p>
+          </div>
         </div>
-        <p class="fine" id="res-score"></p>
       </div>
+    </div>
 
-      <div class="card" id="warn-card" hidden>
-        <h3>Things that may affect accuracy</h3>
-        <ul class="notes" id="res-warnings"></ul>
+    <section id="how" class="band" aria-labelledby="how-title">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">Three steps, about a minute</h2>
+        <ol class="steps-grid">
+          <li><span class="step-ic"><svg class="ic"><use href="#i-mic"/></svg></span><h3>Record</h3><p>Find a quiet spot and say a smooth “aaah” for five seconds into your phone or laptop.</p></li>
+          <li><span class="step-ic"><svg class="ic"><use href="#i-activity"/></svg></span><h3>We measure</h3><p>We find the steadiest part of the sound and measure tiny wobbles in pitch and loudness, and how clear the tone is.</p></li>
+          <li><span class="step-ic"><svg class="ic"><use href="#i-clipboard"/></svg></span><h3>You get guidance</h3><p>A simple result, what each measurement means, and sensible next steps. Never a diagnosis.</p></li>
+        </ol>
       </div>
+    </section>
 
-      <div class="card">
-        <h3>What to do next</h3>
-        <ol class="steps" id="res-steps"></ol>
+    <section id="measures" class="band alt" aria-labelledby="m-title">
+      <div class="wrap split-2">
+        <div>
+          <p class="eyebrow">What we measure</p>
+          <h2 id="m-title">Why a simple “aaah”?</h2>
+          <p class="body-lg">Holding one vowel is the most consistent sound a person can make, which makes small changes easier to see. Conditions that affect fine muscle control, including Parkinson's disease, can change the voice: a little less steady, a little quieter, a little breathier.</p>
+          <p class="body-lg">NeuroTone compares these measurements with recordings from people with and without Parkinson's disease.</p>
+        </div>
+        <div class="measure-cards">
+          <div class="mcard"><svg class="ic"><use href="#i-music"/></svg><h3>Pitch</h3><p>How high or low your voice sits.</p></div>
+          <div class="mcard"><svg class="ic"><use href="#i-activity"/></svg><h3>Pitch steadiness</h3><p>Tiny wobbles in pitch from one vibration to the next (jitter).</p></div>
+          <div class="mcard"><svg class="ic"><use href="#i-volume"/></svg><h3>Loudness steadiness</h3><p>Tiny wobbles in volume between vibrations (shimmer).</p></div>
+          <div class="mcard"><svg class="ic"><use href="#i-wind"/></svg><h3>Voice clarity</h3><p>Clean tone versus breathiness or noise (harmonics-to-noise ratio).</p></div>
+        </div>
       </div>
+    </section>
 
-      <div class="card">
-        <h3>What we measured</h3>
-        <p class="muted sm">From <span id="res-seconds"></span> seconds of steady voice. For context only: these values are not compared with “normal” ranges because they depend on your microphone.</p>
-        <div class="measures" id="res-measures"></div>
+    <section id="privacy" class="band" aria-labelledby="p-title">
+      <div class="wrap split-2">
+        <div>
+          <p class="eyebrow">Privacy</p>
+          <h2 id="p-title">Your recording isn't kept</h2>
+          <p class="body-lg">Your recording is only used to produce your result. It is never saved to a database, never used to train the model and never shared.</p>
+        </div>
+        <ul class="privacy-list">
+          <li><svg class="ic"><use href="#i-lock"/></svg><div><b>Encrypted in transit</b><span>The recording travels over HTTPS to our server for analysis.</span></div></li>
+          <li><svg class="ic"><use href="#i-trash"/></svg><div><b>Deleted straight after analysis</b><span>It exists in a temporary file for a few seconds while we measure it, then it is removed.</span></div></li>
+          <li><svg class="ic"><use href="#i-user"/></svg><div><b>No account, no profile</b><span>We don't ask who you are. Your voice-pitch choice is only used to set the analysis range.</span></div></li>
+          <li><svg class="ic"><use href="#i-shield"/></svg><div><b>Standard server logs only</b><span>Our hosting provider keeps routine technical logs (for example, when a page was requested). They never contain your audio.</span></div></li>
+        </ul>
       </div>
+    </section>
 
-      <div class="cta-row center no-print">
-        <button class="btn primary" id="btn-again">Record again</button>
-        <button class="btn ghost" id="btn-print">Save or print summary</button>
+    <section id="faq" class="band alt" aria-labelledby="f-title">
+      <div class="wrap faq-wrap">
+        <p class="eyebrow">Questions</p>
+        <h2 id="f-title">Good to know before you start</h2>
+        <div class="faq">
+          <details><summary>Is this a diagnosis?</summary><p>No. NeuroTone is a research prototype. It cannot diagnose Parkinson's disease or any other condition, and a result should never replace a conversation with a doctor.</p></details>
+          <details><summary>How accurate is it?</summary><p>We don't know yet, and we want to be upfront about that. The model learned from a small set of Italian recordings (about 47 speakers) made on specific equipment. In our own tests it did <strong>not</strong> carry over reliably to recordings from a different dataset, so results from your device may be off. Colds, tiredness, age, background noise and the microphone all change the numbers.</p></details>
+          <details><summary>What do the results mean?</summary><p>You get one of three results: <strong>Low</strong> (your voice resembles the healthy reference group), <strong>Inconclusive</strong>, or <strong>Elevated</strong> (some measures resemble the Parkinson's reference group). A low result doesn't rule anything out, and an elevated one is not a diagnosis.</p></details>
+          <details><summary>I'm worried about my health. What should I do?</summary><p>Talk to a GP or neurologist, whatever this tool says. Tremor, stiffness, slowness, changes in handwriting, balance or sleep, or a quieter voice are all worth mentioning.</p></details>
+          <details><summary>What happens to my recording?</summary><p>It is sent securely to our server, analysed, and deleted within seconds. Nothing is stored and nothing is used for training. See <a href="#privacy">Privacy</a>.</p></details>
+        </div>
       </div>
-      <p class="disclaimer">NeuroTone is an experimental research tool. It does not diagnose Parkinson's disease or any other condition and must not be used to make medical decisions. If you are worried about your health, speak to a doctor.</p>
+    </section>
+
+    <section class="cta-band">
+      <div class="wrap cta-inner">
+        <div><h2>Ready when you are</h2><p>Find a quiet spot. It takes about a minute.</p></div>
+        <button class="btn light lg js-start">Start voice check <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </div>
+    </section>
+  </section>
+
+  <!-- ============ RECORD ============ -->
+  <section id="view-record" class="view flow" aria-labelledby="rec-title">
+    <div class="wrap">
+      <div class="flow-head">
+        <h2 id="rec-title">Record your voice</h2>
+        <p class="muted">Get set up, choose your voice pitch, then press the button.</p>
+      </div>
+      <div class="split">
+        <div class="card prep">
+          <h3>Before you start</h3>
+          <ul class="checks">
+            <li><span class="tick"><svg class="ic"><use href="#i-check"/></svg></span><span>Sit somewhere quiet. Turn off fans, TV and music.</span></li>
+            <li><span class="tick"><svg class="ic"><use href="#i-check"/></svg></span><span>Hold the phone about a hand-span (15–20 cm) from your mouth.</span></li>
+            <li><span class="tick"><svg class="ic"><use href="#i-check"/></svg></span><span>Sit upright, take a normal breath, then say a smooth <strong>“aaah”</strong> at your normal pitch until the ring fills.</span></li>
+          </ul>
+          <fieldset class="seg" id="sex-group">
+            <legend>Which best describes your voice pitch?</legend>
+            <label><input type="radio" name="sex" value="M"><span><b>Lower</b><small>typically male</small></span></label>
+            <label><input type="radio" name="sex" value="F"><span><b>Higher</b><small>typically female</small></span></label>
+          </fieldset>
+          <p class="hint" id="sex-hint">This only sets the pitch range we look in. Choose one to continue.</p>
+        </div>
+
+        <div class="card recorder" aria-live="polite">
+          <div class="ring-wrap">
+            <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
+              <defs><linearGradient id="g-ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4166b6"/><stop offset="1" stop-color="#3e2f8e"/></linearGradient></defs>
+              <circle class="ring-bg" cx="100" cy="100" r="90"/>
+              <circle class="ring-fg" id="ring-fg" cx="100" cy="100" r="90" pathLength="100"/>
+            </svg>
+            <button class="rec-btn" id="btn-record" disabled aria-label="Start recording">
+              <span class="rec-ico" id="rec-ico"></span>
+            </button>
+          </div>
+          <p class="rec-status" id="rec-status">Choose your voice pitch to begin</p>
+          <p class="rec-time" id="rec-time" aria-hidden="true">0.0 s</p>
+          <canvas id="wave" width="640" height="90" aria-hidden="true"></canvas>
+          <div class="level" aria-hidden="true"><i id="level-fill"></i></div>
+          <button class="link" id="btn-upload"><svg class="ic" aria-hidden="true"><use href="#i-upload"/></svg>or upload an audio file</button>
+          <input type="file" id="file-input" accept="audio/*,.wav,.flac,.ogg,.mp3" hidden>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ERROR -->
-  <section id="view-error" class="view" role="alert">
-    <div class="card narrow center">
-      <div class="err-ico" aria-hidden="true">!</div>
-      <h2 id="err-title">We couldn't use that recording</h2>
-      <p class="muted" id="err-msg"></p>
-      <div class="cta-row">
-        <button class="btn primary" id="btn-err-retry">Try again</button>
+  <!-- ============ REVIEW ============ -->
+  <section id="view-review" class="view flow" aria-labelledby="rev-title">
+    <div class="wrap">
+      <div class="card narrow center">
+        <span class="badge-ic"><svg class="ic"><use href="#i-mic"/></svg></span>
+        <h2 id="rev-title">Happy with this recording?</h2>
+        <p class="muted">Listen back. You should hear one smooth, steady sound.</p>
+        <audio id="player" controls></audio>
+        <ul class="notes" id="review-notes"></ul>
+        <div class="cta-row center">
+          <button class="btn primary" id="btn-analyze">Analyse my voice <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <button class="btn ghost" id="btn-redo"><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg>Record again</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOADING ============ -->
+  <section id="view-loading" class="view flow" aria-live="polite">
+    <div class="wrap">
+      <div class="card narrow center">
+        <div class="loader" aria-hidden="true"><img src="/static/img/logo.png" alt=""></div>
+        <h2>Listening closely…</h2>
+        <p class="muted" id="loading-msg">Finding the steady part of your voice</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESULT ============ -->
+  <section id="view-result" class="view flow" aria-labelledby="res-title">
+    <div class="wrap">
+      <div class="result" id="result-root">
+        <div class="card result-hero" id="res-hero">
+          <span class="badge" id="res-badge"></span>
+          <h2 id="res-title"></h2>
+          <p class="lede sm" id="res-summary"></p>
+          <div class="meter" role="img" id="meter" aria-label="">
+            <div class="meter-track"><i class="z low"></i><i class="z mod"></i><i class="z high"></i><b id="meter-pin"></b></div>
+            <div class="meter-labels"><span>Low</span><span>Inconclusive</span><span>Elevated</span></div>
+          </div>
+          <p class="fine" id="res-score"></p>
+        </div>
+
+        <div class="card" id="warn-card" hidden>
+          <h3>Things that may affect accuracy</h3>
+          <ul class="notes" id="res-warnings"></ul>
+        </div>
+
+        <div class="card">
+          <h3>What to do next</h3>
+          <ol class="next-steps" id="res-steps"></ol>
+        </div>
+
+        <div class="card">
+          <h3>What we measured</h3>
+          <p class="muted sm">From <span id="res-seconds"></span> seconds of steady voice. For context only: these values are not compared with “normal” ranges because they depend on your microphone.</p>
+          <div class="measures" id="res-measures"></div>
+        </div>
+
+        <div class="cta-row center no-print">
+          <button class="btn primary" id="btn-again"><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg>Record again</button>
+          <button class="btn ghost" id="btn-print"><svg class="ic" aria-hidden="true"><use href="#i-printer"/></svg>Save or print summary</button>
+          <a class="btn ghost" href="/"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg>Home</a>
+        </div>
+        <p class="disclaimer">NeuroTone is an experimental research tool. It does not diagnose Parkinson's disease or any other condition and must not be used to make medical decisions. If you are worried about your health, speak to a doctor.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ERROR ============ -->
+  <section id="view-error" class="view flow" role="alert">
+    <div class="wrap">
+      <div class="card narrow center">
+        <span class="badge-ic warn"><svg class="ic"><use href="#i-alert"/></svg></span>
+        <h2 id="err-title">We couldn't use that recording</h2>
+        <p class="muted" id="err-msg"></p>
+        <div class="cta-row center">
+          <button class="btn primary" id="btn-err-retry"><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg>Try again</button>
+        </div>
       </div>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">NeuroTone · research prototype · v0.1 · Not for clinical use</div>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="/"><span class="brand-mark"><img src="/static/img/logo.png" alt="" width="22" height="34"></span><span class="brand-name">Neuro<span>Tone</span></span></a>
+      <p>A one-minute voice check that measures how steady and clear your voice is.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="#how">How it works</a>
+      <a href="#measures">What we measure</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <p class="footer-legal">Research prototype (v0.2). Not a medical device and not a diagnosis. If you are worried about your health, speak to a doctor.<br>© 2026 NeuroTone</p>
+  </div>
 </footer>
 
 <script src="/static/wav.js"></script>

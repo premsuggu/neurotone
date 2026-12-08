@@ -22,6 +22,7 @@
   function show(name) {
     views.forEach((v) => $('view-' + v).classList.toggle('active', v === name));
     const s = stepOf[name];
+    document.body.dataset.view = name; // header swaps landing nav <-> progress stepper
     document.querySelectorAll('.stepper li').forEach((li) => {
       const n = +li.dataset.s;
       li.classList.toggle('on', n === s);
@@ -45,6 +46,11 @@
       $('btn-record').disabled = false;
       $('rec-status').textContent = 'Press the button when you are ready';
       $('sex-hint').textContent = 'Great. You can start whenever you like.';
+      $('sex-hint').style.color = '';
+      // On narrow screens the recorder sits below this card: bring it into view.
+      if (window.matchMedia('(max-width: 860px)').matches) {
+        setTimeout(() => document.querySelector('.recorder').scrollIntoView({ behavior: 'smooth', block: 'center' }), 150);
+      }
     })
   );
 
@@ -243,7 +249,8 @@
     const f = e.target.files[0];
     e.target.value = '';
     if (!f) return;
-    if (f.size > 24 * 1024 * 1024) { showError('That file is too large. Please use a recording under 24 MB.'); return; }
+    // Hosting limits request bodies to ~4.5 MB; a few seconds of audio is far smaller than that.
+    if (f.size > 4 * 1024 * 1024) { showError('That file is too large. Please use a recording under 4 MB (a few seconds of audio is plenty).', 'File too large'); return; }
     setBlob(f, null);
   });
 
@@ -323,7 +330,16 @@
   }
 
   /* ---------- wiring ---------- */
-  $('btn-start').addEventListener('click', () => { resetRecorderUI(); show('record'); });
+  document.querySelectorAll('.js-start').forEach((b) => b.addEventListener('click', () => { resetRecorderUI(); show('record'); }));
+  // In-page links (#how, #faq, ...) point at landing sections; from any other screen, go back to the landing page first.
+  document.querySelectorAll('a[href^="#"]').forEach((a) => a.addEventListener('click', (e) => {
+    const target = document.getElementById(a.getAttribute('href').slice(1));
+    if (!target || !$('view-intro').contains(target)) return;
+    e.preventDefault();
+    if (!$('view-intro').classList.contains('active')) { teardown(); show('intro'); }
+    setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 30);
+    if (target.tagName === 'DETAILS') target.open = true;
+  }));
   $('btn-analyze').addEventListener('click', analyse);
   $('btn-redo').addEventListener('click', () => { resetRecorderUI(); show('record'); });
   $('btn-again').addEventListener('click', () => { resetRecorderUI(); show('record'); });

@@ -5,6 +5,7 @@ Run from the repo root:  .venv/Scripts/python -m app.server   ->  http://127.0.0
 POST /api/analyze  (multipart: audio=<file>, sex=M|F)  ->  JSON result.
 Recordings are written to a temp file, analysed and deleted immediately; nothing is stored.
 """
+import mimetypes
 import os
 import pathlib
 import tempfile
@@ -19,6 +20,8 @@ from src.features import extract_features
 BASE = pathlib.Path(__file__).parent.parent
 STATIC = pathlib.Path(__file__).parent / "static"
 MODEL_PATH = BASE / "models" / "neurotone_v2.joblib"
+
+mimetypes.add_type("font/woff2", ".woff2")  # not in every platform's default table
 
 app = Flask(__name__, static_folder=None)
 app.config["MAX_CONTENT_LENGTH"] = 25 * 1024 * 1024  # 25 MB
@@ -195,6 +198,11 @@ def index():
 @app.get("/static/<path:name>")
 def static_files(name):
     return send_from_directory(STATIC, name)
+
+
+@app.get("/favicon.ico")
+def favicon():
+    return send_from_directory(STATIC, "favicon.ico")
 
 
 if __name__ == "__main__":

@@ -2,7 +2,7 @@
 
 The live task list for NeuroTone. **Keep this file up to date:** tick items when done (add the date), add new items as they come up, and log meaningful changes at the bottom. Context and findings live in `docs/report.md`; this file is only about what to do next.
 
-_Last updated: 2026-12-08_
+_Last updated: 2026-12-08 (website redesign)_
 
 **Legend:** `[ ]` to do · `[x]` done · **P1** do first · **P2** next · **P3** later · 🔒 blocked on someone or something outside the code
 
@@ -43,6 +43,10 @@ _Last updated: 2026-12-08_
 - [ ] Privacy and consent text reviewed before showing it to anyone outside the team
 - [ ] Server tests (API errors, size limits, bad files) and rate limiting
 - [ ] Accessibility pass with a screen reader
+- [ ] Get a **vector (SVG) or high-resolution PNG of the logo**: the current assets are cut from a 335 px JPEG and look soft above ~120 px on high-density screens
+- [ ] Redeploy to Vercel after the redesign and check the link preview (Open Graph image) on WhatsApp / Slack / LinkedIn
+- [ ] P3: if the site moves to a custom domain, update `og:url` and `og:image` in `app/static/index.html` (they point at neurotone-chi.vercel.app)
+- [ ] P3: optional `Cache-Control: no-store` on `/api/analyze` and fully in-memory audio processing (no temp file)
 - [ ] P3: decide hosting **only after** validity is shown; do not deploy before then
 - [ ] P3: update the app model when the core-only decision is made
 
@@ -65,9 +69,11 @@ _Last updated: 2026-12-08_
 - [x] 2026-12: Calibration, triage cut-points, `predict_audio`
 - [x] 2026-12: PPE/DFA ablation and DFA validation (three checks)
 - [x] 2026-12: Web app, tested end to end in a real browser; captioned walkthrough video
+- [x] 2026-12-08: Website redesign: logo and brand palette, new landing page (how it works, what we measure, privacy, FAQ), favicons and link-preview image, self-hosted font, dark mode, mobile fixes, 4 MB upload limit for Vercel
 - [x] 2026-12-08: Documentation rewritten for v2; single report (`docs/report.md` and `.pdf`); research publication removed; this TODO added
 
 ---
 
 ## Changelog
+- 2026-12-08: Website redesign (see Done). Brand assets generated from `logo.jpeg` into `app/static/img/`.
 - 2026-12-08: Created. Removed `docs/research_publication.*`, `src/generate_publication_pdf.py`, `reports/PIPELINE_REPORT.md` and `reports/FEATURE_CHECKS.md`; all of their content now lives in `docs/report.md`.
